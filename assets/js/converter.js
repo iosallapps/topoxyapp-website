@@ -11,7 +11,7 @@
     labLat: "Latitudine, grade zecimale", labLon: "Longitudine, grade zecimale",
     empty: "Introdu ambele valori.", nan: "Valorile trebuie să fie numere, de exemplu 326763,93.",
     outside: "Punctul iese în afara României. Verifică dacă X și Y nu sunt inversate.",
-    swapped: "Valorile par inversate: în Stereo 70, X este Nord (circa 215000 - 772000) și Y este Est (circa 116000 - 1019000). Am convertit cu ele inversate.",
+    swapped: "Valorile par inversate: în Stereo 70, X este Nord (între circa 215000 și 772000), iar Y este Est (între circa 116000 și 1019000). Am convertit cu ele inversate.",
     wgsSwapped: "Valorile par inversate (latitudinea în România e între 43,6 și 48,3). Am convertit cu ele inversate.",
     copied: "Copiat.", name: "Punct", none: "Nicio linie validă.",
     done: function (ok, bad) { return (ok === 1 ? "1 punct convertit" : ok + " puncte convertite") + (bad ? ", " + (bad === 1 ? "1 linie ignorată" : bad + " linii ignorate") : "") + "."; }
@@ -21,7 +21,7 @@
     labLat: "Latitude, decimal degrees", labLon: "Longitude, decimal degrees",
     empty: "Enter both values.", nan: "Values must be numbers, for example 326763.93.",
     outside: "The point lands outside Romania. Check that X and Y are not swapped.",
-    swapped: "The values look swapped: in Stereo 70, X is the northing (about 215000 - 772000) and Y the easting (about 116000 - 1019000). Converted with them swapped.",
+    swapped: "The values look swapped: in Stereo 70, X is the northing (about 215000 to 772000) and Y the easting (about 116000 to 1019000). Converted with them swapped.",
     wgsSwapped: "The values look swapped (latitude in Romania is between 43.6 and 48.3). Converted with them swapped.",
     copied: "Copied.", name: "Point", none: "No valid lines.",
     done: function (ok, bad) { return (ok === 1 ? "1 point converted" : ok + " points converted") + (bad ? ", " + (bad === 1 ? "1 line skipped" : bad + " lines skipped") : "") + "."; }
