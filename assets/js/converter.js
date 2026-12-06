@@ -98,7 +98,7 @@
   function parseLine(line) {
     var t = line.trim();
     if (!t) { return null; }
-    var parts = /[\t;]/.test(t) ? t.split(/[\t;]+/) : (/\s/.test(t) ? t.split(/\s+/) : t.split(","));
+    var parts = /[\t;]/.test(t) ? t.split(/[\t;]+/) : (/\s/.test(t) ? t.split(/,?\s+/) : t.split(","));
     parts = parts.map(function (p) { return p.trim(); }).filter(Boolean);
     if (parts.length < 2) { return { bad: true }; }
     var name = "", a, b;
@@ -172,7 +172,10 @@
   /* Pasting "X Y" or "X;Y" into the first field fills both. */
   $("in-a").addEventListener("paste", function (e) {
     var text = (e.clipboardData || window.clipboardData).getData("text");
-    var p = parseLine(text.split(/\r?\n/)[0] || "");
+    var first = (text.split(/\r?\n/)[0] || "").trim();
+    /* A lone "326763,93" is one number with a decimal comma, not two values. */
+    var twoValues = /[\t;\s]/.test(first) || (first.split(",").length === 2 && first.split(",").every(function (x) { return x.indexOf(".") >= 0; }));
+    var p = twoValues ? parseLine(first) : null;
     if (p && !p.bad) { e.preventDefault(); $("in-a").value = String(p.a); $("in-b").value = String(p.b); }
   });
 
