@@ -9,6 +9,8 @@ Free to download with ads; TopoXY Pro (weekly or monthly subscription, lifetime 
 ## Pages
 - [Home (English)](https://topoxyapp.com/)
 - [Acasă (Română)](https://topoxyapp.com/ro/)
+- [Free online Stereo 70 to WGS 84 converter](https://topoxyapp.com/stereo-70-converter.html)
+- [Convertor Stereo 70 în WGS 84 online (Română)](https://topoxyapp.com/ro/stereo-70-converter.html)
 - [About](https://topoxyapp.com/about.html)
 - [Support](https://topoxyapp.com/support.html)
 - [Privacy Policy](https://topoxyapp.com/privacy.html)

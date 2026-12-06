@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en" data-lang-fixed="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-itunes-app" content="app-id=6758582908">
+    <title data-en="Stereo 70 to WGS 84 converter, free and online | TopoXY" data-ro="Convertor Stereo 70 în WGS 84 (GPS) online, gratuit | TopoXY">Stereo 70 to WGS 84 converter, free and online | TopoXY</title>
+
+    <!-- SEO -->
+    <meta name="description" content="Convert Stereo 70 coordinates (EPSG:3844) to WGS 84 latitude and longitude and back, one point or a whole list, then open the point in Google Maps. Free, runs in your browser." data-ro="Transformă coordonate Stereo 70 (EPSG:3844) în latitudine și longitudine WGS 84 (GPS) și invers, un punct sau o listă întreagă, apoi deschide punctul în Google Maps. Gratuit, rulează în browser.">
+    <meta name="author" content="Visto Apps">
+    <meta name="robots" content="index, follow">
+
+    <!-- Canonical & alternates -->
+    <meta name="twitter:title" content="Stereo 70 to WGS 84 converter" data-ro="Convertor Stereo 70 în WGS 84">
+    <meta name="twitter:description" content="Free online Stereo 70 and WGS 84 conversion, single points or lists." data-ro="Conversie gratuită Stereo 70 și WGS 84 online, puncte individuale sau liste.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://topoxyapp.com/og-image.jpg">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:locale:alternate" content="ro_RO">
+    <link rel="canonical" href="https://topoxyapp.com/stereo-70-converter.html">
+    <link rel="alternate" hreflang="en" href="https://topoxyapp.com/stereo-70-converter.html">
+    <link rel="alternate" hreflang="ro" href="https://topoxyapp.com/ro/stereo-70-converter.html">
+    <link rel="alternate" hreflang="x-default" href="https://topoxyapp.com/stereo-70-converter.html">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Stereo 70 to WGS 84 converter" data-ro="Convertor Stereo 70 în WGS 84">
+    <meta property="og:description" content="Free online Stereo 70 and WGS 84 conversion, single points or lists." data-ro="Conversie gratuită Stereo 70 și WGS 84 online, puncte individuale sau liste.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://topoxyapp.com/stereo-70-converter.html">
+    <meta property="og:site_name" content="TopoXY">
+    <meta property="og:image" content="https://topoxyapp.com/og-image.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#0d3e3e" data-scrolled="#061318">
+    <meta name="apple-mobile-web-app-title" content="TopoXY">
+
+    <link rel="preload" href="assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles.css?v=20261206c">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Stereo 70 to WGS 84 converter",
+        "url": "https://topoxyapp.com/stereo-70-converter.html",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+        "description": "Converts Romanian Stereo 70 (EPSG:3844) coordinates to WGS 84 and back with the EPSG transformation Pulkovo 1942(58) to WGS 84, accuracy about 3 m.",
+        "publisher": { "@type": "Organization", "name": "Visto Apps", "url": "https://vistoapps.com" }
+    }
+    </script>
+    <script type="application/ld+json" data-gen="faq">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I put Stereo 70 coordinates on Google Maps?", "acceptedAnswer": {"@type": "Answer", "text": "Google Maps only understands latitude and longitude (WGS 84). Enter X and Y above, press Convert, then press Open in Google Maps. You can also copy the decimal latitude and longitude and paste them into the Google Maps search box."}}, {"@type": "Question", "name": "How accurate is this converter?", "acceptedAnswer": {"@type": "Answer", "text": "About 3 m. It uses the EPSG transformation Pulkovo 1942(58) to WGS 84 (seven Helmert parameters), the same pinned operation as the TopoXY app, and reproduces PROJ, the library behind QGIS, to the millimetre over the whole country. Agreeing with PROJ is not the same as being right on the ground: the 3 m is the accuracy of the transformation itself. That is fine for orientation, GIS and finding a parcel, not for cadastral work."}}, {"@type": "Question", "name": "Can I use it instead of TransDatRO?", "acceptedAnswer": {"@type": "Answer", "text": "Not for official work. TransDatRO is ANCPI's software with a national correction grid, and it is the reference for cadastre and legal documents. This converter and the TopoXY app use the standard transformation without that grid, so expect differences of a few metres compared with TransDatRO."}}, {"@type": "Question", "name": "How do I convert a list of coordinates from Excel?", "acceptedAnswer": {"@type": "Answer", "text": "Select the columns in Excel (name, X, Y or just X, Y), copy them and paste them into the list box above. Press Convert list, then Copy for Excel and paste the result back into a new sheet, or download it as a CSV file."}}, {"@type": "Question", "name": "Which is X and which is Y in Stereo 70?", "acceptedAnswer": {"@type": "Answer", "text": "In Romanian practice X is the northing (north-south) and Y is the easting (west-east). Many GIS programs use the opposite order (easting first), which is the most common reason a point lands in the wrong place."}}, {"@type": "Question", "name": "Are my coordinates sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The conversion runs entirely in your browser. Nothing is uploaded or stored, and the page works offline once loaded. Only the Google Maps button sends the converted point to Google, and only when you press it."}}]}</script>
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg" aria-hidden="true">
+    </div>
+
+    <a href="#main" class="skip-link" data-en="Skip to main content" data-ro="Sari la conținutul principal">Skip to main content</a>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo"><img src="img/icon.webp" alt="" width="38" height="38">TopoXY</a>
+            <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <nav aria-label="Main">
+            <ul class="nav-links">
+                <li><a href="index.html#features" data-en="Features" data-ro="Funcții">Features</a></li>
+                <li><a href="stereo-70-converter.html" aria-current="page" data-en="Converter" data-ro="Convertor">Converter</a></li>
+                <li><a href="index.html#countries" data-en="Countries" data-ro="Țări">Countries</a></li>
+                <li><a href="index.html#faq" data-en="FAQ" data-ro="Întrebări">FAQ</a></li>
+                <li><a href="about.html" data-en="About" data-ro="Despre">About</a></li>
+                <li><a href="privacy.html" data-en="Privacy" data-ro="Confidențialitate">Privacy</a></li>
+                <li><a href="terms.html" data-en="Terms" data-ro="Termeni">Terms</a></li>
+                <li><a href="support.html" data-en="Support" data-ro="Suport">Support</a></li>
+                <li><button id="lang-toggle" class="lang-btn" aria-label="Switch language">RO</button></li>
+            </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <div class="legal-page conv-page">
+            <h1 data-en="Stereo 70 to WGS 84 converter" data-ro="Convertor Stereo 70 în WGS 84 (GPS)">Stereo 70 to WGS 84 converter</h1>
+            <p class="conv-lead" data-en="Turn Romanian Stereo 70 coordinates (EPSG:3844) into GPS latitude and longitude, or the other way round. Paste one point or a whole list from Excel. Everything is calculated in your browser: no coordinates leave your device." data-ro="Transformă coordonatele românești Stereo 70 (EPSG:3844) în latitudine și longitudine GPS, sau invers. Lipește un punct sau o listă întreagă din Excel. Totul se calculează în browser: nicio coordonată nu pleacă de pe dispozitivul tău.">Turn Romanian Stereo 70 coordinates (EPSG:3844) into GPS latitude and longitude, or the other way round. Paste one point or a whole list from Excel. Everything is calculated in your browser: no coordinates leave your device.</p>
+
+            <section class="conv-card" aria-labelledby="conv-title">
+                <h2 id="conv-title" class="visually-hidden" data-en="Convert a point" data-ro="Convertește un punct">Convert a point</h2>
+                <div class="conv-switch" role="group" aria-label="Direction">
+                    <button type="button" class="conv-dir is-on" data-dir="s2w" aria-pressed="true" data-en="Stereo 70 → WGS 84" data-ro="Stereo 70 → WGS 84">Stereo 70 → WGS 84</button>
+                    <button type="button" class="conv-dir" data-dir="w2s" aria-pressed="false" data-en="WGS 84 → Stereo 70" data-ro="WGS 84 → Stereo 70">WGS 84 → Stereo 70</button>
+                </div>
+
+                <form id="conv-form" class="conv-form" novalidate>
+                    <div class="conv-field">
+                        <label for="in-a" id="lab-a" data-en="X (northing), metres" data-ro="X (Nord), metri">X (northing), metres</label>
+                        <input id="in-a" name="a" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="326763.93">
+                    </div>
+                    <div class="conv-field">
+                        <label for="in-b" id="lab-b" data-en="Y (easting), metres" data-ro="Y (Est), metri">Y (easting), metres</label>
+                        <input id="in-b" name="b" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="587533.19">
+                    </div>
+                    <button type="submit" class="btn-glow conv-go" data-en="Convert" data-ro="Convertește">Convert</button>
+                </form>
+
+                <div id="conv-out" class="conv-out" aria-live="polite" hidden>
+                    <div class="conv-result">
+                        <div><span class="conv-k" id="out-ka">Latitude</span><output id="out-a"></output></div>
+                        <div><span class="conv-k" id="out-kb">Longitude</span><output id="out-b"></output></div>
+                    </div>
+                    <p class="conv-dms" id="out-dms"></p>
+                    <div class="conv-actions">
+                        <button type="button" class="btn-store" id="btn-copy" data-en="Copy" data-ro="Copiază">Copy</button>
+                        <a class="btn-store" id="btn-map" href="https://www.google.com/maps" target="_blank" rel="noopener" data-en="Open in Google Maps" data-ro="Deschide în Google Maps">Open in Google Maps</a>
+                    </div>
+                </div>
+                <p id="conv-msg" class="conv-msg" role="alert"></p>
+                <p class="conv-acc" data-en="Accuracy about 3 m: the standard EPSG transformation, the same one the TopoXY app uses." data-ro="Precizie de circa 3 m: transformarea standard EPSG, aceeași pe care o folosește aplicația TopoXY.">Accuracy about 3 m: the standard EPSG transformation, the same one the TopoXY app uses.</p>
+            </section>
+
+            <section class="conv-card" aria-labelledby="batch-title">
+                <h2 id="batch-title" data-en="Convert a list of points" data-ro="Convertește o listă de puncte">Convert a list of points</h2>
+                <p data-en="One point per line, in the direction chosen above. Columns can be separated by a tab (pasted from Excel), a semicolon or spaces, and an optional point name can come first. Decimal comma or dot both work." data-ro="Un punct pe linie, în direcția aleasă mai sus. Coloanele pot fi separate prin tab (lipite din Excel), punct și virgulă sau spații, iar numele punctului poate fi în prima coloană. Merge și virgula, și punctul zecimal.">One point per line, in the direction chosen above. Columns can be separated by a tab (pasted from Excel), a semicolon or spaces, and an optional point name can come first. Decimal comma or dot both work.</p>
+                <label for="batch-in" class="visually-hidden" data-en="Points to convert" data-ro="Puncte de convertit">Points to convert</label>
+                <textarea id="batch-in" rows="6" spellcheck="false" placeholder="P1&#9;326763,93&#9;587533,19&#10;P2&#9;398420,50&#9;620115,75"></textarea>
+                <div class="conv-actions">
+                    <button type="button" class="btn-glow" id="batch-go" data-en="Convert list" data-ro="Convertește lista">Convert list</button>
+                    <button type="button" class="btn-store" id="batch-copy" hidden data-en="Copy for Excel" data-ro="Copiază pentru Excel">Copy for Excel</button>
+                    <button type="button" class="btn-store" id="batch-csv" hidden data-en="Download CSV" data-ro="Descarcă CSV">Download CSV</button>
+                </div>
+                <p id="batch-msg" class="conv-msg" role="status"></p>
+                <div class="table-wrap" id="batch-wrap" hidden>
+                    <table class="legal-table" id="batch-table"></table>
+                </div>
+            </section>
+
+            <section class="conv-app" aria-labelledby="app-title">
+                <h2 id="app-title" data-en="In the field, use the app" data-ro="Pe teren, folosește aplicația">In the field, use the app</h2>
+                <p data-en="TopoXY does the same conversion on your iPhone or Android phone, without signal or account: convert your current GPS position, see points on a satellite map, measure distance, bearing and area, and import point lists from text files." data-ro="TopoXY face aceeași conversie pe iPhone sau Android, fără semnal și fără cont: convertește poziția ta GPS curentă, vezi punctele pe harta din satelit, măsoară distanța, orientarea și suprafața, și importă liste de puncte din fișiere text.">TopoXY does the same conversion on your iPhone or Android phone, without signal or account: convert your current GPS position, see points on a satellite map, measure distance, bearing and area, and import point lists from text files.</p>
+                <div class="cta-buttons">
+                    <a href="https://apps.apple.com/app/id6758582908" class="btn-glow" rel="noopener">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M18.71 19.5C17.88 20.74 17 21.95 15.66 21.97C14.32 22 13.89 21.18 12.37 21.18C10.84 21.18 10.37 21.95 9.1 22C7.79 22.05 6.8 20.68 5.96 19.47C4.25 17 2.94 12.45 4.7 9.39C5.57 7.87 7.13 6.91 8.82 6.88C10.1 6.86 11.32 7.75 12.11 7.75C12.89 7.75 14.37 6.68 15.92 6.84C16.57 6.87 18.39 7.1 19.56 8.82C19.47 8.88 17.39 10.1 17.41 12.63C17.44 15.65 20.06 16.66 20.09 16.67C20.06 16.74 19.67 18.11 18.71 19.5ZM13 3.5C13.73 2.67 14.94 2.04 15.94 2C16.07 3.17 15.6 4.35 14.9 5.19C14.21 6.04 13.07 6.7 11.95 6.61C11.8 5.46 12.36 4.26 13 3.5Z"/>
+                        </svg>
+                        <span data-en="Get TopoXY for iPhone" data-ro="Descarcă TopoXY pentru iPhone">Get TopoXY for iPhone</span>
+                    </a>
+                    <a href="https://play.google.com/store/apps/details?id=com.iosallapps.topox_android" class="btn-store" rel="noopener">
+                        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M3.6 1.8a1 1 0 0 0-.6.9v18.6a1 1 0 0 0 .6.9L13.8 12 3.6 1.8z" fill="#00A0FF"/>
+                            <path d="M17.7 8.7 5 1.7c-.5-.3-1-.2-1.4.1L13.8 12l3.9-3.3z" fill="#00C853"/>
+                            <path d="M17.7 15.3 13.8 12l-10.2 10.2c.4.3.9.4 1.4.1l12.7-7z" fill="#FF3A44"/>
+                            <path d="M17.7 8.7 13.8 12l3.9 3.3 3.7-2.1c.9-.5.9-1.9 0-2.4l-3.7-2.1z" fill="#FFCE00"/>
+                        </svg>
+                        <span data-en="Get TopoXY for Android" data-ro="Descarcă TopoXY pentru Android">Get TopoXY for Android</span>
+                    </a>
+                </div>
+            </section>
+
+            <h2 data-en="How to read Stereo 70 coordinates" data-ro="Cum citești coordonatele Stereo 70">How to read Stereo 70 coordinates</h2>
+            <p data-en="Stereo 70 is Romania's national projected system (EPSG:3844), on the Krassovsky 1940 ellipsoid and the Pulkovo 1942(58) datum. Romanian surveyors write X first and Y second: X is the northing and Y is the easting, both in metres. A point in Bucharest is about X 327000, Y 587000. Inside Romania, X runs from about 215000 to 772000 and Y from about 116000 to 1019000, so if a result lands outside the country, the two values are probably swapped." data-ro="Stereo 70 este sistemul de proiecție național al României (EPSG:3844), pe elipsoidul Krasovski 1940 și datumul Pulkovo 1942(58). Topografii români scriu întâi X și apoi Y: X este coordonata Nord, iar Y coordonata Est, ambele în metri. Un punct din București are circa X 327000, Y 587000. În România, X merge de la circa 215000 la 772000, iar Y de la circa 116000 la 1019000, deci dacă rezultatul iese în afara țării, cele două valori sunt probabil inversate.">Stereo 70 is Romania's national projected system (EPSG:3844), on the Krassovsky 1940 ellipsoid and the Pulkovo 1942(58) datum. Romanian surveyors write X first and Y second: X is the northing and Y is the easting, both in metres. A point in Bucharest is about X 327000, Y 587000. Inside Romania, X runs from about 215000 to 772000 and Y from about 116000 to 1019000, so if a result lands outside the country, the two values are probably swapped.</p>
+
+            <h2 data-en="Frequently asked questions" data-ro="Întrebări frecvente">Frequently asked questions</h2>
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary data-en="How do I put Stereo 70 coordinates on Google Maps?" data-ro="Cum pun coordonate Stereo 70 pe Google Maps?">How do I put Stereo 70 coordinates on Google Maps?</summary>
+                    <p data-en="Google Maps only understands latitude and longitude (WGS 84). Enter X and Y above, press Convert, then press Open in Google Maps. You can also copy the decimal latitude and longitude and paste them into the Google Maps search box." data-ro="Google Maps înțelege doar latitudine și longitudine (WGS 84). Introdu X și Y mai sus, apasă Convertește, apoi Deschide în Google Maps. Poți și să copiezi latitudinea și longitudinea zecimale și să le lipești în căutarea din Google Maps.">Google Maps only understands latitude and longitude (WGS 84). Enter X and Y above, press Convert, then press Open in Google Maps. You can also copy the decimal latitude and longitude and paste them into the Google Maps search box.</p>
+                </details>
+                <details class="faq-item">
+                    <summary data-en="How accurate is this converter?" data-ro="Cât de precis este convertorul?">How accurate is this converter?</summary>
+                    <p data-en="About 3 m. It uses the EPSG transformation Pulkovo 1942(58) to WGS 84 (seven Helmert parameters), the same pinned operation as the TopoXY app, and reproduces PROJ, the library behind QGIS, to the millimetre over the whole country. Agreeing with PROJ is not the same as being right on the ground: the 3 m is the accuracy of the transformation itself. That is fine for orientation, GIS and finding a parcel, not for cadastral work." data-ro="Circa 3 m. Folosește transformarea EPSG Pulkovo 1942(58) în WGS 84 (șapte parametri Helmert), aceeași operație fixă ca aplicația TopoXY, și reproduce PROJ, biblioteca din spatele QGIS, la milimetru pe toată țara. Acordul cu PROJ nu înseamnă corectitudine pe teren: cei 3 m sunt precizia transformării înseși. E suficient pentru orientare, GIS și găsirea unei parcele, nu pentru lucrări de cadastru.">About 3 m. It uses the EPSG transformation Pulkovo 1942(58) to WGS 84 (seven Helmert parameters), the same pinned operation as the TopoXY app, and reproduces PROJ, the library behind QGIS, to the millimetre over the whole country. Agreeing with PROJ is not the same as being right on the ground: the 3 m is the accuracy of the transformation itself. That is fine for orientation, GIS and finding a parcel, not for cadastral work.</p>
+                </details>
+                <details class="faq-item">
+                    <summary data-en="Can I use it instead of TransDatRO?" data-ro="Pot să-l folosesc în loc de TransDatRO?">Can I use it instead of TransDatRO?</summary>
+                    <p data-en="Not for official work. TransDatRO is ANCPI's software with a national correction grid, and it is the reference for cadastre and legal documents. This converter and the TopoXY app use the standard transformation without that grid, so expect differences of a few metres compared with TransDatRO." data-ro="Nu pentru lucrări oficiale. TransDatRO este programul ANCPI cu grilă națională de corecție și este referința pentru cadastru și documente cu valoare juridică. Acest convertor și aplicația TopoXY folosesc transformarea standard fără acea grilă, deci te poți aștepta la diferențe de câțiva metri față de TransDatRO.">Not for official work. TransDatRO is ANCPI's software with a national correction grid, and it is the reference for cadastre and legal documents. This converter and the TopoXY app use the standard transformation without that grid, so expect differences of a few metres compared with TransDatRO.</p>
+                </details>
+                <details class="faq-item">
+                    <summary data-en="How do I convert a list of coordinates from Excel?" data-ro="Cum convertesc o listă de coordonate din Excel?">How do I convert a list of coordinates from Excel?</summary>
+                    <p data-en="Select the columns in Excel (name, X, Y or just X, Y), copy them and paste them into the list box above. Press Convert list, then Copy for Excel and paste the result back into a new sheet, or download it as a CSV file." data-ro="Selectează coloanele în Excel (nume, X, Y sau doar X, Y), copiază-le și lipește-le în caseta pentru listă de mai sus. Apasă Convertește lista, apoi Copiază pentru Excel și lipește rezultatul într-o foaie nouă, sau descarcă-l ca fișier CSV.">Select the columns in Excel (name, X, Y or just X, Y), copy them and paste them into the list box above. Press Convert list, then Copy for Excel and paste the result back into a new sheet, or download it as a CSV file.</p>
+                </details>
+                <details class="faq-item">
+                    <summary data-en="Which is X and which is Y in Stereo 70?" data-ro="Care este X și care este Y în Stereo 70?">Which is X and which is Y in Stereo 70?</summary>
+                    <p data-en="In Romanian practice X is the northing (north-south) and Y is the easting (west-east). Many GIS programs use the opposite order (easting first), which is the most common reason a point lands in the wrong place." data-ro="În practica românească X este coordonata Nord (nord-sud), iar Y coordonata Est (vest-est). Multe programe GIS folosesc ordinea inversă (Est întâi), iar asta este cea mai frecventă cauză pentru care un punct apare în alt loc.">In Romanian practice X is the northing (north-south) and Y is the easting (west-east). Many GIS programs use the opposite order (easting first), which is the most common reason a point lands in the wrong place.</p>
+                </details>
+                <details class="faq-item">
+                    <summary data-en="Are my coordinates sent anywhere?" data-ro="Coordonatele mele sunt trimise undeva?">Are my coordinates sent anywhere?</summary>
+                    <p data-en="No. The conversion runs entirely in your browser. Nothing is uploaded or stored, and the page works offline once loaded. Only the Google Maps button sends the converted point to Google, and only when you press it." data-ro="Nu. Conversia rulează în întregime în browser. Nimic nu este încărcat sau salvat, iar pagina merge și fără internet după ce s-a încărcat. Doar butonul Google Maps trimite punctul convertit către Google, și doar când îl apeși.">No. The conversion runs entirely in your browser. Nothing is uploaded or stored, and the page works offline once loaded. Only the Google Maps button sends the converted point to Google, and only when you press it.</p>
+                </details>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TopoXY</h3>
+                    <p data-en="Coordinate conversion for six EU national grids." data-ro="Conversie de coordonate pentru șase grile naționale UE.">Coordinate conversion for six EU national grids.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Product" data-ro="Produs">Product</h4>
+                    <ul>
+                        <li><a href="index.html#features" data-en="Features" data-ro="Funcții">Features</a></li>
+                        <li><a href="stereo-70-converter.html" aria-current="page" data-en="Stereo 70 converter" data-ro="Convertor Stereo 70">Stereo 70 converter</a></li>
+                        <li><a href="index.html#faq" data-en="FAQ" data-ro="Întrebări">FAQ</a></li>
+                        <li><a href="about.html" data-en="About" data-ro="Despre">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Legal" data-ro="Legal">Legal</h4>
+                    <ul>
+                        <li><a href="privacy.html" data-en="Privacy Policy" data-ro="Politica de Confidențialitate">Privacy Policy</a></li>
+                        <li><a href="terms.html" data-en="Terms of Service" data-ro="Termeni și Condiții">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Support" data-ro="Suport">Support</h4>
+                    <ul>
+                        <li><a href="support.html" data-en="Help Center" data-ro="Centru de Ajutor">Help Center</a></li>
+                        <li><a href="mailto:iosallapps@gmail.com">iosallapps@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-en="© 2026 Visto Apps, the brand of Darius Cirjan. All rights reserved." data-ro="© 2026 Visto Apps, marca lui Darius Cirjan. Toate drepturile rezervate.">© 2026 Visto Apps, the brand of Darius Cirjan. All rights reserved.</p>
+                <p data-en="Made by &lt;a href=&quot;https://vistoapps.com&quot;&gt;Visto Apps&lt;/a&gt;. &lt;a href=&quot;https://vistoapps.com/apps.html&quot;&gt;More apps&lt;/a&gt;" data-ro="Făcută de &lt;a href=&quot;https://vistoapps.com/ro/&quot;&gt;Visto Apps&lt;/a&gt;. &lt;a href=&quot;https://vistoapps.com/ro/apps.html&quot;&gt;Alte aplicații&lt;/a&gt;">Made by <a href="https://vistoapps.com">Visto Apps</a>. <a href="https://vistoapps.com/apps.html">More apps</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="animations.js?v=20261116s" defer></script>
+    <script src="assets/js/stereo70.js?v=20261206" defer></script>
+    <script src="assets/js/converter.js?v=20261206" defer></script>
+</body>
+</html>
