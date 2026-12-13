@@ -84,4 +84,116 @@
     <xhtml:link rel="alternate" hreflang="ro" href="https://topoxyapp.com/ro/terms.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://topoxyapp.com/terms.html"/>
   </url>
+  <url>
+    <loc>https://topoxyapp.com/guides/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://topoxyapp.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://topoxyapp.com/ro/ghiduri/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://topoxyapp.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://topoxyapp.com/ro/ghiduri/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://topoxyapp.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://topoxyapp.com/ro/ghiduri/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://topoxyapp.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://topoxyapp.com/guides/gps-coordinates-iphone/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://topoxyapp.com/guides/gps-coordinates-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://topoxyapp.com/ro/ghiduri/coordonate-gps-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://topoxyapp.com/guides/gps-coordinates-iphone/"/>
+  </url>
+  <url>
+    <loc>https://topoxyapp.com/ro/ghiduri/coordonate-gps-iphone/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://topoxyapp.com/guides/gps-coordinates-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://topoxyapp.com/ro/ghiduri/coordonate-gps-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://topoxyapp.com/guides/gps-coordinates-iphone/"/>
+  </url>
+  <url>
+    <loc>https://topoxyapp.com/guides/elevation-iphone/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://topoxyapp.com/guides/elevation-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://topoxyapp.com/ro/ghiduri/altitudine-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://topoxyapp.com/guides/elevation-iphone/"/>
+  </url>
+  <url>
+    <loc>https://topoxyapp.com/ro/ghiduri/altitudine-iphone/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://topoxyapp.com/guides/elevation-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://topoxyapp.com/ro/ghiduri/altitudine-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://topoxyapp.com/guides/elevation-iphone/"/>
+  </url>
+  <url>
+    <loc>https://topoxyapp.com/guides/land-area-from-coordinates/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://topoxyapp.com/guides/land-area-from-coordinates/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://topoxyapp.com/ro/ghiduri/calcul-suprafata-teren-coordonate/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://topoxyapp.com/guides/land-area-from-coordinates/"/>
+  </url>
+  <url>
+    <loc>https://topoxyapp.com/ro/ghiduri/calcul-suprafata-teren-coordonate/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://topoxyapp.com/guides/land-area-from-coordinates/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://topoxyapp.com/ro/ghiduri/calcul-suprafata-teren-coordonate/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://topoxyapp.com/guides/land-area-from-coordinates/"/>
+  </url>
+  <url>
+    <loc>https://topoxyapp.com/guides/lat-long-to-utm/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://topoxyapp.com/guides/lat-long-to-utm/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://topoxyapp.com/ro/ghiduri/conversie-coordonate-utm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://topoxyapp.com/guides/lat-long-to-utm/"/>
+  </url>
+  <url>
+    <loc>https://topoxyapp.com/ro/ghiduri/conversie-coordonate-utm/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://topoxyapp.com/guides/lat-long-to-utm/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://topoxyapp.com/ro/ghiduri/conversie-coordonate-utm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://topoxyapp.com/guides/lat-long-to-utm/"/>
+  </url>
+  <url>
+    <loc>https://topoxyapp.com/guides/dms-to-decimal-degrees/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://topoxyapp.com/guides/dms-to-decimal-degrees/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://topoxyapp.com/ro/ghiduri/grade-minute-secunde-in-zecimale/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://topoxyapp.com/guides/dms-to-decimal-degrees/"/>
+  </url>
+  <url>
+    <loc>https://topoxyapp.com/ro/ghiduri/grade-minute-secunde-in-zecimale/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://topoxyapp.com/guides/dms-to-decimal-degrees/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://topoxyapp.com/ro/ghiduri/grade-minute-secunde-in-zecimale/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://topoxyapp.com/guides/dms-to-decimal-degrees/"/>
+  </url>
+  <url>
+    <loc>https://topoxyapp.com/guides/stereo-70-coordinates-google-maps/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://topoxyapp.com/guides/stereo-70-coordinates-google-maps/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://topoxyapp.com/ro/ghiduri/coordonate-stereo-70-google-maps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://topoxyapp.com/guides/stereo-70-coordinates-google-maps/"/>
+  </url>
+  <url>
+    <loc>https://topoxyapp.com/ro/ghiduri/coordonate-stereo-70-google-maps/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://topoxyapp.com/guides/stereo-70-coordinates-google-maps/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://topoxyapp.com/ro/ghiduri/coordonate-stereo-70-google-maps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://topoxyapp.com/guides/stereo-70-coordinates-google-maps/"/>
+  </url>
+  <url>
+    <loc>https://topoxyapp.com/guides/gps-to-stereo-70/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://topoxyapp.com/guides/gps-to-stereo-70/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://topoxyapp.com/ro/ghiduri/coordonate-gps-in-stereo-70/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://topoxyapp.com/guides/gps-to-stereo-70/"/>
+  </url>
+  <url>
+    <loc>https://topoxyapp.com/ro/ghiduri/coordonate-gps-in-stereo-70/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://topoxyapp.com/guides/gps-to-stereo-70/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://topoxyapp.com/ro/ghiduri/coordonate-gps-in-stereo-70/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://topoxyapp.com/guides/gps-to-stereo-70/"/>
+  </url>
 </urlset>

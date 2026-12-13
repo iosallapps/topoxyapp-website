@@ -1,0 +1,86 @@
+            <p class="guide-answer"><strong>Short answer:</strong> UTM divides the world into 60 zones, each 6° of longitude wide. Find the zone with zone = floor((longitude + 180) / 6) + 1, add N or S for the hemisphere, then project the point to get an easting and a northing in metres. The projection itself needs software, a GIS or an app like TopoXY; the zone you can work out by hand. Bucharest (44.4353, 26.098) is zone 35N, easting 428214, northing 4920618.</p>
+
+            <nav class="guide-toc" aria-label="On this page">
+                <ol>
+                    <li><a href="#what">What a UTM coordinate is</a></li>
+                    <li><a href="#zone">Find the zone</a></li>
+                    <li><a href="#example">A worked example</a></li>
+                    <li><a href="#back">UTM back to lat long</a></li>
+                    <li><a href="#iphone">On iPhone with TopoXY</a></li>
+                    <li><a href="#faq">Questions</a></li>
+                </ol>
+            </nav>
+
+            <section id="what">
+                <h2>What a UTM coordinate is</h2>
+                <p>Latitude and longitude are angles. UTM (Universal Transverse Mercator) turns them into flat coordinates in metres, which is what you want for distances, areas and plans. A full UTM coordinate has four parts:</p>
+                <ul>
+                    <li><strong>Zone number,</strong> 1 to 60, each covering 6° of longitude.</li>
+                    <li><strong>Hemisphere,</strong> N or S.</li>
+                    <li><strong>Easting,</strong> metres from the zone's central meridian, which is given the value 500000 so that eastings stay positive.</li>
+                    <li><strong>Northing,</strong> metres from the equator. In the southern hemisphere the equator counts as 10000000.</li>
+                </ul>
+                <p>UTM covers latitudes from 80° S to 84° N. Beyond that, polar systems take over.</p>
+            </section>
+
+            <section id="zone">
+                <h2>Find the zone</h2>
+                <ol class="guide-steps" data-howto="How to convert latitude and longitude to UTM">
+                    <li><h3>Write longitude in decimal degrees</h3><p>West is negative. If you have degrees, minutes and seconds, convert them first (see <a href="/guides/dms-to-decimal-degrees/">degrees, minutes and seconds to decimal</a>).</p></li>
+                    <li><h3>Compute the zone</h3><p>Add 180 to the longitude, divide by 6, drop the decimals and add 1.</p></li>
+                    <li><h3>Note the hemisphere</h3><p>N if the latitude is positive, S if it is negative.</p></li>
+                    <li><h3>Project the point</h3><p>Enter latitude, longitude and the zone in a converter to get the easting and northing in metres.</p></li>
+                </ol>
+                <p>Two exceptions: southwest Norway uses a widened zone 32, and around Svalbard zones 32, 34 and 36 are not used. Good converters handle both for you.</p>
+            </section>
+
+            <section id="example">
+                <h2>A worked example</h2>
+                <p>Central Bucharest: latitude 44.4353, longitude 26.098.</p>
+                <p class="guide-formula">zone = floor((26.098 + 180) / 6) + 1 = floor(34.35) + 1 = 35<br>latitude is positive, so the hemisphere is N<br>UTM: 35N  E 428214  N 4920618</p>
+                <p>The easting is below 500000 because Bucharest lies west of zone 35's central meridian, which runs along 27° E.</p>
+            </section>
+
+            <section id="back">
+                <h2>UTM back to lat long</h2>
+                <p>Converting back works the same way in reverse, with one catch: you need the zone and hemisphere. An easting and northing on their own exist once in every zone, so "428214, 4920618" without "35N" could be in sixty places. Always keep the zone with the numbers.</p>
+                <div class="guide-note"><p>Not every UTM is WGS 84. Many countries use UTM on their own datum, such as ETRS89 in Europe. The numbers look the same but can differ at the metre level, so check which one a plan uses.</p></div>
+            </section>
+
+            <section id="iphone">
+                <h2>On iPhone with TopoXY</h2>
+                <p>iPhone has no built-in UTM converter. In TopoXY:</p>
+                <ol class="guide-steps">
+                    <li><h3>Choose Global UTM / MGRS</h3><p>Tap the country at the top of the screen and pick Global UTM / MGRS. TopoXY picks the zone from your position. If your country has its own grid or its own UTM, pick the country instead.</p></li>
+                    <li><h3>Enter the point</h3><p>In the Convert tab, with WGS 84 under From, type or paste the latitude and longitude, in decimal degrees or in degrees, minutes and seconds. Or tap Location to use where you are.</p></li>
+                    <li><h3>Tap Convert</h3><p>You get the easting and northing, and the MGRS reference of the same point.</p></li>
+                    <li><h3>Many points at once</h3><p>Switch to Point list to type or import a list of UTM points and convert them all to latitude and longitude.</p></li>
+                </ol>
+                <p>Tap the swap button between From and To to go from UTM back to latitude and longitude. Conversions run on the phone, without signal. WGS 84 to UTM is a projection only, so the result is as accurate as the position you put in. Conversions are a paid feature in TopoXY.</p>
+            </section>
+
+            <section id="faq">
+                <h2>Questions</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>How do I know which UTM zone I am in?</summary>
+                        <p>Add 180 to your longitude in decimal degrees, divide by 6, drop the decimals and add 1. Then add N for a positive latitude or S for a negative one.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Can I convert lat long to UTM in Excel?</summary>
+                        <p>The zone, yes, with =INT((longitude+180)/6)+1. The easting and northing need a long series of formulas, so a converter or a GIS is less error prone.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>What is the difference between UTM and MGRS?</summary>
+                        <p>MGRS is UTM written with letters: the zone, a latitude band letter and a 100 km square code, then shorter easting and northing digits. It describes the same position.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Why is my UTM easting negative or above 1000000?</summary>
+                        <p>The point was projected in the wrong zone. Eastings normally stay between about 160000 and 840000; values far outside mean the zone does not match the longitude.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Is UTM accurate enough for land surveying?</summary>
+                        <p>The projection is exact; the accuracy depends on the coordinates you put in. Phone GPS is good to a few metres, so for boundaries use the grid and data your national cadastre requires.</p>
+                    </details>
+                </div>
+            </section>

@@ -1,0 +1,83 @@
+            <p class="guide-answer"><strong>Short answer:</strong> decimal degrees = degrees + minutes / 60 + seconds / 3600. Make the result negative for south latitudes and west longitudes. Example: 44° 26′ 07.08″ N is 44 + 26/60 + 7.08/3600 = 44.4353. To go back, the whole number is the degrees, the decimal part times 60 gives the minutes, and what is left times 60 gives the seconds.</p>
+
+            <nav class="guide-toc" aria-label="On this page">
+                <ol>
+                    <li><a href="#formats">Three ways to write the same point</a></li>
+                    <li><a href="#to-decimal">DMS to decimal degrees</a></li>
+                    <li><a href="#to-dms">Decimal degrees to DMS</a></li>
+                    <li><a href="#signs">North, south, east, west</a></li>
+                    <li><a href="#iphone">On iPhone</a></li>
+                    <li><a href="#faq">Questions</a></li>
+                </ol>
+            </nav>
+
+            <section id="formats">
+                <h2>Three ways to write the same point</h2>
+                <ul>
+                    <li><strong>DMS, degrees minutes seconds:</strong> 44° 26′ 07.08″ N, 26° 05′ 52.80″ E</li>
+                    <li><strong>DM, degrees and decimal minutes:</strong> 44° 26.118′ N, 26° 05.880′ E</li>
+                    <li><strong>DD, decimal degrees:</strong> 44.4353, 26.098</li>
+                </ul>
+                <p>A degree has 60 minutes and a minute has 60 seconds, like an hour on a clock. Maps on the web and most GPS files use decimal degrees; older maps, aviation and the iPhone Compass app use degrees, minutes and seconds.</p>
+            </section>
+
+            <section id="to-decimal">
+                <h2>DMS to decimal degrees</h2>
+                <ol class="guide-steps" data-howto="How to convert degrees, minutes and seconds to decimal degrees">
+                    <li><h3>Divide the minutes by 60</h3><p>26 ÷ 60 = 0.433333</p></li>
+                    <li><h3>Divide the seconds by 3600</h3><p>7.08 ÷ 3600 = 0.001967</p></li>
+                    <li><h3>Add them to the degrees</h3><p>44 + 0.433333 + 0.001967 = 44.4353</p></li>
+                    <li><h3>Set the sign</h3><p>Keep it positive for N and E, make it negative for S and W.</p></li>
+                </ol>
+                <p class="guide-formula">DD = D + M/60 + S/3600<br>Excel: =A2+B2/60+C2/3600 (degrees in A, minutes in B, seconds in C)</p>
+                <p>For degrees and decimal minutes, there are no seconds: DD = D + M/60. So 26° 05.880′ is 26 + 5.88/60 = 26.098.</p>
+            </section>
+
+            <section id="to-dms">
+                <h2>Decimal degrees to DMS</h2>
+                <p class="guide-formula">26.098<br>degrees = 26<br>0.098 × 60 = 5.88 → minutes = 5<br>0.88 × 60 = 52.8 → seconds = 52.8<br>= 26° 05′ 52.8″ E</p>
+                <p>Work with the number without its sign, then add the letter back: a negative longitude such as -73.9857 becomes 73° 59′ 08.52″ W.</p>
+                <p>Keep enough decimals. In decimal degrees, the fourth decimal is about 11 m on the ground and the sixth about 11 cm; in DMS, a whole second is about 31 m of latitude. Rounding seconds to whole numbers can move a point by tens of metres.</p>
+            </section>
+
+            <section id="signs">
+                <h2>North, south, east, west</h2>
+                <ul>
+                    <li>Latitude runs from -90 (south pole) to 90 (north pole). N is positive, S is negative.</li>
+                    <li>Longitude runs from -180 to 180. E is positive, W is negative.</li>
+                    <li>Use either a letter or a minus sign, never both: "-45° S" is ambiguous.</li>
+                    <li>Latitude usually comes first. Some files, such as GeoJSON, put longitude first, which is a common cause of points landing in the sea.</li>
+                </ul>
+            </section>
+
+            <section id="iphone">
+                <h2>On iPhone</h2>
+                <p>The Compass app shows your own position in degrees, minutes and seconds, and you can convert it by hand with the steps above. For points you type or paste, TopoXY reads all three formats in the Convert tab: decimal degrees, degrees and decimal minutes, or degrees, minutes and seconds, with N, S, E, W letters or a minus sign, and with a decimal comma or a point. It tells you when it had to guess, for example when the values look swapped.</p>
+                <p>After a conversion, the result can be shown as DD, DM or DMS with one tap. Conversions are a paid feature in TopoXY; for Romanian Stereo 70 points, the free <a href="/stereo-70-converter.html">online Stereo 70 converter</a> shows the latitude and longitude in both decimal degrees and DMS.</p>
+            </section>
+
+            <section id="faq">
+                <h2>Questions</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>How do you convert degrees minutes seconds to decimal?</summary>
+                        <p>Add the degrees, the minutes divided by 60 and the seconds divided by 3600. Make the result negative for south or west. 44° 26′ 07.08″ N is 44.4353.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>How do I convert decimal degrees to degrees minutes seconds?</summary>
+                        <p>The whole number is the degrees. Multiply the decimal part by 60: the whole number is the minutes. Multiply what is left by 60 again for the seconds.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>What does a negative coordinate mean?</summary>
+                        <p>A negative latitude is south of the equator, a negative longitude is west of Greenwich. In DMS the same thing is written with S or W instead of the minus sign.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>How many decimals do GPS coordinates need?</summary>
+                        <p>Five decimals is about 1 m, six about 11 cm. Phone GPS is only good to a few metres, so five or six decimals are plenty.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Which format does Google Maps use?</summary>
+                        <p>Decimal degrees, latitude first, for example 44.4353, 26.098. It also accepts degrees, minutes and seconds typed in the search box.</p>
+                    </details>
+                </div>
+            </section>

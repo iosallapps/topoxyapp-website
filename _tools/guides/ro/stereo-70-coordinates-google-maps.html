@@ -1,0 +1,83 @@
+            <p class="guide-answer"><strong>Pe scurt:</strong> Google Maps înțelege doar latitudine și longitudine (WGS 84), așa că X și Y din Stereo 70 trebuie transformate mai întâi. Introdu X și Y în <a href="/stereo-70-converter.html">convertorul Stereo 70</a> gratuit de pe acest site, apasă Convertește, apoi Deschide în Google Maps. Pe teren, aplicația TopoXY face aceeași conversie pe iPhone, fără semnal, și deschide punctul pentru navigare.</p>
+
+            <nav class="guide-toc" aria-label="Pe această pagină">
+                <ol>
+                    <li><a href="#read">Citește X și Y de pe plan</a></li>
+                    <li><a href="#web">Pune un punct pe Google Maps</a></li>
+                    <li><a href="#parcel">Toate colțurile unei parcele</a></li>
+                    <li><a href="#field">Găsește terenul pe teren</a></li>
+                    <li><a href="#wrong">Punctul apare în alt loc?</a></li>
+                    <li><a href="#faq">Întrebări</a></li>
+                </ol>
+            </nav>
+
+            <section id="read">
+                <h2>Citește X și Y de pe plan</h2>
+                <p>Planurile de amplasament și delimitare și documentațiile cadastrale din România dau punctele de contur ale parcelei în Stereo 70 (EPSG:3844), de obicei într-un inventar de coordonate: numărul punctului, apoi X și Y în metri. În practica românească <strong>X este coordonata Nord</strong> (nord-sud), iar <strong>Y coordonata Est</strong> (vest-est).</p>
+                <p>O verificare rapidă: în România, X merge de la aproximativ 215000 la 772000, iar Y de la aproximativ 116000 la 1019000. Un punct din centrul Bucureștiului are cam X 326764, Y 587533. Dacă numerele tale nu se încadrează, sunt inversate sau sunt în alt sistem.</p>
+            </section>
+
+            <section id="web">
+                <h2>Pune un punct pe Google Maps</h2>
+                <ol class="guide-steps" data-howto="Cum pui coordonate Stereo 70 pe Google Maps">
+                    <li><h3>Deschide convertorul</h3><p>Deschide <a href="/stereo-70-converter.html">convertorul Stereo 70</a> gratuit și lasă direcția pe Stereo 70 → WGS 84.</p></li>
+                    <li><h3>Introdu X și Y</h3><p>Scrie X (Nord) în primul câmp și Y (Est) în al doilea. Merge și virgula, și punctul zecimal.</p></li>
+                    <li><h3>Apasă Convertește</h3><p>Primești latitudinea și longitudinea în grade zecimale și în grade, minute și secunde.</p></li>
+                    <li><h3>Deschide în Google Maps</h3><p>Apasă Deschide în Google Maps. Sau copiază latitudinea și longitudinea și lipește-le în căutarea din Google Maps.</p></li>
+                </ol>
+                <p>Conversia rulează în browser: nicio coordonată nu este trimisă nicăieri. Doar butonul Google Maps trimite punctul convertit către Google, și doar când îl apeși.</p>
+            </section>
+
+            <section id="parcel">
+                <h2>Toate colțurile unei parcele</h2>
+                <p>Pentru o parcelă întreagă, copiază inventarul de coordonate din Excel (nume, X, Y sau doar X și Y) și lipește-l în caseta pentru listă a convertorului. Apasă Convertește lista, apoi Copiază pentru Excel ca să lipești latitudinile și longitudinile înapoi într-o foaie, sau descarcă-le ca fișier CSV.</p>
+                <p>Ca să vezi conturul, pune punctele pe o hartă care poate desena un poligon, sau folosește aplicația TopoXY, care arată pe hartă toate punctele dintr-o listă.</p>
+            </section>
+
+            <section id="field">
+                <h2>Găsește terenul pe teren</h2>
+                <p>La marginea satului, cu semnal slab și cu planul pe hârtie, aplicația TopoXY e mai rapidă decât un browser:</p>
+                <ol class="guide-steps">
+                    <li><h3>Alege România</h3><p>Alege România la prima deschidere a aplicației TopoXY sau atinge țara din partea de sus a ecranului. Stereo 70 devine sistemul pentru toate punctele.</p></li>
+                    <li><h3>Introdu colțurile</h3><p>În fila Conversie, scrie X și Y pentru un punct, sau treci la Listă de puncte și importă un fișier text cu un punct pe rând.</p></li>
+                    <li><h3>Convertește</h3><p>Atinge Conversie. Conversia rulează pe telefon, fără semnal.</p></li>
+                    <li><h3>Mergi acolo</h3><p>Atinge Hartă ca să vezi punctul pe hartă, sau Vezi rute ca să-l deschizi în Apple Maps sau Google Maps pentru indicații.</p></li>
+                </ol>
+                <p>În aplicație, conversiile sunt o funcție plătită; convertorul web de pe acest site rămâne gratuit.</p>
+            </section>
+
+            <section id="wrong">
+                <h2>Punctul apare în alt loc?</h2>
+                <ul>
+                    <li><strong>La sute de kilometri:</strong> X și Y sunt inversate. Multe programe GIS scriu întâi coordonata Est.</li>
+                    <li><strong>Departe, dar tot în România:</strong> o cifră e greșită sau coordonatele sunt în alt sistem, nu în Stereo 70.</li>
+                    <li><strong>La câțiva metri:</strong> e normal. Transformarea standard folosită aici are o precizie de circa 3 m, iar GPS-ul telefonului adaugă și el câțiva metri.</li>
+                </ul>
+                <div class="guide-note"><p>E suficient ca să găsești o parcelă, nu ca să-i marchezi hotarul. Pentru cadastru și documente cu valoare juridică, referința este TransDatRO, programul ANCPI cu grilă națională de corecție, iar lucrarea o face un topograf autorizat.</p></div>
+            </section>
+
+            <section id="faq">
+                <h2>Întrebări</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Cum pun coordonate Stereo 70 pe Google Maps?</summary>
+                        <p>Transformă-le mai întâi în latitudine și longitudine, de exemplu cu convertorul Stereo 70 gratuit de pe acest site, apoi apasă Deschide în Google Maps sau lipește rezultatul în căutarea din Google Maps.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Care este X și care este Y în Stereo 70?</summary>
+                        <p>X este coordonata Nord (nord-sud), iar Y coordonata Est (vest-est). În București X e cam 327000, iar Y cam 587000.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Cum identific un teren după coordonatele Stereo 70?</summary>
+                        <p>Transformă punctele de contur în latitudine și longitudine, deschide-le pe hartă și mergi la ele. Pe teren, ține cont de câțiva metri de diferență din cauza GPS-ului telefonului și a transformării.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Cât de precisă este conversia?</summary>
+                        <p>Circa 3 m, precizia transformării EPSG standard între Pulkovo 1942(58) și WGS 84, fără grilă de corecție. E suficientă pentru orientare și GIS, nu pentru lucrări de cadastru.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Acceptă Google Maps direct coordonate Stereo 70?</summary>
+                        <p>Nu. Google Maps caută doar după latitudine și longitudine. Dacă scrii X și Y, nu găsește nimic sau găsește alt loc.</p>
+                    </details>
+                </div>
+            </section>

@@ -1,0 +1,89 @@
+            <p class="guide-answer"><strong>Pe scurt:</strong> deschide aplicația Busolă. Coordonatele tale (latitudine și longitudine) și altitudinea apar pe ecran, iar dacă atingi coordonatele, locația ta se deschide în Hărți. Pentru orice alt loc, ține apăsat pe hartă în Hărți până apare un reper, apoi glisează în sus pe fișa lui până la Coordonate. Ambele au nevoie de Servicii de localizare activate.</p>
+
+            <nav class="guide-toc" aria-label="Pe această pagină">
+                <ol>
+                    <li><a href="#compass">Coordonatele tale în Busolă</a></li>
+                    <li><a href="#maps">Orice loc în Hărți</a></li>
+                    <li><a href="#accuracy">Cât de precise sunt</a></li>
+                    <li><a href="#formats">Cum citești numerele</a></li>
+                    <li><a href="#topoxy">Coordonate pe teren cu TopoXY</a></li>
+                    <li><a href="#faq">Întrebări</a></li>
+                </ol>
+            </nav>
+
+            <section id="compass">
+                <h2>Coordonatele tale în Busolă</h2>
+                <ol class="guide-steps" data-howto="Cum afli coordonatele GPS pe iPhone">
+                    <li><h3>Activează Servicii de localizare</h3><p>Mergi la Configurări, Intimitate și securitate, Servicii de localizare și verifică să fie activat. Fără el, Busolă nu îți poate arăta poziția.</p></li>
+                    <li><h3>Deschide Busolă</h3><p>Busolă e una dintre aplicațiile care vin cu iPhone-ul. Dacă nu o vezi pe ecranul principal, glisează în jos pe ecranul principal și caută Busolă.</p></li>
+                    <li><h3>Citește coordonatele</h3><p>Orientarea, coordonatele și altitudinea apar pe ecran. Prima valoare e latitudinea (N sau S), a doua e longitudinea (E sau V).</p></li>
+                    <li><h3>Atinge-le ca să deschizi Hărți</h3><p>Dacă atingi coordonatele, locația ta se deschide în Hărți, de unde o poți trimite cuiva.</p></li>
+                </ol>
+            </section>
+
+            <section id="maps">
+                <h2>Orice loc în Hărți</h2>
+                <p>Busolă îți arată doar unde ești tu. Pentru un punct pe care îl vezi pe hartă, de exemplu poarta unui teren sau o parcelă la care vrei să ajungi, folosește un reper în Hărți:</p>
+                <ol class="guide-steps">
+                    <li><h3>Plasează un reper</h3><p>În Hărți, ține apăsat pe hartă până apare un reper.</p></li>
+                    <li><h3>Glisează în sus până la Coordonate</h3><p>Glisează în sus pe fișa reperului. Latitudinea și longitudinea apar la Coordonate.</p></li>
+                    <li><h3>Copiază-le</h3><p>Ține apăsat pe coordonate, apoi atinge Copiați. Le poți lipi într-un mesaj, într-o notiță sau într-o altă hartă.</p></li>
+                </ol>
+                <p>Merge și invers: scrie sau lipește coordonate ca <code>44.4353, 26.098</code> în câmpul de căutare din Hărți și îți arată punctul.</p>
+            </section>
+
+            <section id="accuracy">
+                <h2>Cât de precise sunt</h2>
+                <p>iPhone-ul combină GPS-ul cu date din rețelele Wi-Fi și mobile. Afară, cu cerul liber deasupra, poziția e de obicei bună la câțiva metri. Între blocuri înalte, sub copaci sau în casă poate fi mult mai slabă, iar punctul se plimbă chiar dacă stai pe loc.</p>
+                <p>O setare contează mult: <strong>Localizare precisă</strong>. Dacă e dezactivată pentru o aplicație, aceasta primește doar o poziție aproximativă, cu o eroare de până la câțiva kilometri. O verifici în Configurări, Intimitate și securitate, Servicii de localizare, apoi atingi aplicația.</p>
+                <div class="guide-note"><p>GPS-ul telefonului e bun ca să găsești un loc și să ajungi la el. Nu e de nivel topografic: nu-l folosi ca să marchezi hotarul unei proprietăți.</p></div>
+            </section>
+
+            <section id="formats">
+                <h2>Cum citești numerele</h2>
+                <p>Același punct se poate scrie în trei feluri. Busolă îl arată în grade, minute și secunde, iar multe hărți folosesc grade zecimale:</p>
+                <ul>
+                    <li><strong>Grade zecimale:</strong> 44.4353, 26.098</li>
+                    <li><strong>Grade și minute zecimale:</strong> 44° 26.118′ N, 26° 05.880′ E</li>
+                    <li><strong>Grade, minute și secunde:</strong> 44° 26′ 07″ N, 26° 05′ 53″ E</li>
+                </ul>
+                <p>Latitudinile sudice și longitudinile vestice sunt negative în forma zecimală. Ca să treci de la un format la altul, vezi <a href="/guides/dms-to-decimal-degrees/">grade, minute și secunde în grade zecimale</a>.</p>
+            </section>
+
+            <section id="topoxy">
+                <h2>Coordonate pe teren cu TopoXY</h2>
+                <p>Busolă îți dă un număr. Când ai nevoie să știi cât de bun e acel număr sau îl vrei în Stereo 70, TopoXY te ajută:</p>
+                <ol class="guide-steps">
+                    <li><h3>Deschide poziția GPS</h3><p>În fila Conversie, atinge Locație. Ecranul Poziție GPS arată precizia în timp real, în metri, de cât timp e actualizată poziția și o notă: Bună, Medie sau Slabă.</p></li>
+                    <li><h3>Așteaptă o poziție bună</h3><p>Ieși afară și așteaptă să se stabilizeze precizia. Dacă Localizare precisă e dezactivată, TopoXY îți spune.</p></li>
+                    <li><h3>Folosește această poziție</h3><p>Atinge Folosește această poziție. Latitudinea și longitudinea ta completează câmpurile de la Din, cu precizia afișată sub ele.</p></li>
+                    <li><h3>Convertește, dacă ai nevoie de Stereo 70</h3><p>Alege sistemul la În, de exemplu Stereo 70 sau UTM, și atinge Conversie.</p></li>
+                </ol>
+                <p>În fila Hartă poți atinge orice loc ca să plasezi un punct și să-i citești latitudinea și longitudinea WGS 84. TopoXY se descarcă gratuit: poziția GPS, precizia ei și latitudinea și longitudinea unui punct plasat sunt gratuite, iar conversia în Stereo 70 sau alt sistem, medierea poziției, măsurătorile și exportul de fișiere sunt funcții plătite.</p>
+            </section>
+
+            <section id="faq">
+                <h2>Întrebări</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Cum văd coordonatele GPS pe iPhone?</summary>
+                        <p>Deschide aplicația Busolă. Coordonatele și altitudinea apar pe ecran. Dacă lipsesc, activează Servicii de localizare din Configurări, Intimitate și securitate.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Cum aflu coordonatele unui loc în Hărți?</summary>
+                        <p>Ține apăsat pe hartă până apare un reper, apoi glisează în sus pe fișa lui până la Coordonate. Ține apăsat pe coordonate și atinge Copiați ca să le lipești în altă parte.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>De ce nu sunt precise coordonatele de pe telefon?</summary>
+                        <p>Clădirile, copacii și faptul că ești în casă slăbesc semnalul GPS. Verifică și ca Localizare precisă să fie activată pentru aplicație, altfel primește doar o poziție aproximativă. Afară, cu cerul liber, te poți aștepta la câțiva metri.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Pot introduce coordonate GPS pe iPhone ca să găsesc un loc?</summary>
+                        <p>Da. Scrie-le sau lipește-le în câmpul de căutare din Hărți, de exemplu 44.4353, 26.098, și Hărți îți arată punctul.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Merge Busolă fără date mobile?</summary>
+                        <p>De obicei, da. GPS-ul nu are nevoie de conexiune la internet, deși prima poziție poate dura mai mult fără ea. Ca să deschizi poziția în Hărți, harta trebuie să se încarce.</p>
+                    </details>
+                </div>
+            </section>

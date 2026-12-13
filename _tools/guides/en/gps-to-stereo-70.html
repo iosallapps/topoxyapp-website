@@ -1,0 +1,75 @@
+            <p class="guide-answer"><strong>Short answer:</strong> get the latitude and longitude of the point (from Google Maps, Apple Maps or your phone's GPS), open the free <a href="/stereo-70-converter.html">Stereo 70 converter</a>, switch the direction to WGS 84 → Stereo 70, paste the two values and press Convert. You get X (northing) and Y (easting) in metres. On iPhone, TopoXY does the same from a tap on the map or from where you stand.</p>
+
+            <nav class="guide-toc" aria-label="On this page">
+                <ol>
+                    <li><a href="#latlon">Get the latitude and longitude</a></li>
+                    <li><a href="#convert">Convert to Stereo 70 for free</a></li>
+                    <li><a href="#field">Your own position, on site</a></li>
+                    <li><a href="#accuracy">How accurate the result is</a></li>
+                    <li><a href="#faq">Questions</a></li>
+                </ol>
+            </nav>
+
+            <section id="latlon">
+                <h2>Get the latitude and longitude</h2>
+                <ul>
+                    <li><strong>Google Maps:</strong> touch and hold a spot on the map that has no label. A red pin drops and its coordinates appear in the search box, for example 44.4353, 26.098.</li>
+                    <li><strong>Apple Maps:</strong> touch and hold the map until a pin appears, swipe up on its card to Coordinates, then touch and hold them and tap Copy.</li>
+                    <li><strong>Where you stand:</strong> the iPhone Compass app shows your coordinates on the screen. See <a href="/guides/gps-coordinates-iphone/">how to find GPS coordinates on iPhone</a>.</li>
+                </ul>
+                <p>These are all WGS 84, the system GPS uses, so they can go straight into the converter.</p>
+            </section>
+
+            <section id="convert">
+                <h2>Convert to Stereo 70 for free</h2>
+                <ol class="guide-steps" data-howto="How to convert GPS coordinates to Stereo 70">
+                    <li><h3>Open the converter</h3><p>Open the free <a href="/stereo-70-converter.html">Stereo 70 converter</a> on this site.</p></li>
+                    <li><h3>Switch the direction</h3><p>Press WGS 84 → Stereo 70. The fields change to latitude and longitude.</p></li>
+                    <li><h3>Paste the coordinates</h3><p>Paste "44.4353, 26.098" into the first field: both values are filled in. Or type latitude and longitude separately, in decimal degrees.</p></li>
+                    <li><h3>Press Convert</h3><p>You get X (northing) and Y (easting) in metres. For the example above that is about X 326764, Y 587533.</p></li>
+                </ol>
+                <p>For many points, paste a list from Excel into the list box, one point per line, and press Convert list. Everything is calculated in your browser.</p>
+            </section>
+
+            <section id="field">
+                <h2>Your own position, on site</h2>
+                <p>When you stand on the spot and need its Stereo 70 coordinates, TopoXY on iPhone saves the copying:</p>
+                <ol class="guide-steps">
+                    <li><h3>Set Romania</h3><p>Choose Romania when you first open TopoXY, or tap the country at the top of the screen.</p></li>
+                    <li><h3>Take your GPS position</h3><p>In the Convert tab, tap Location. Wait until the accuracy settles, then tap Use this position.</p></li>
+                    <li><h3>Convert</h3><p>With Stereo 70 under To, tap Convert. The GPS accuracy stays shown with the point, and you can save it to a project.</p></li>
+                </ol>
+                <p>For a place you can see on the map instead, open the Map tab and tap it: the dropped point shows its WGS 84 latitude and longitude right away, and its Stereo 70 values with one more tap. The GPS position and the WGS 84 of a dropped point are free; conversions are a paid feature.</p>
+            </section>
+
+            <section id="accuracy">
+                <h2>How accurate the result is</h2>
+                <p>Two things add up. The transformation from WGS 84 to Stereo 70 used here, the standard EPSG one without a correction grid, is accurate to about 3 m. A phone's GPS position is good to a few metres outdoors, and worse near buildings or under trees.</p>
+                <div class="guide-note"><p>That is enough to find a parcel or check roughly where a point is, not to set out a boundary. For cadastre, the reference is TransDatRO from ANCPI and an authorised surveyor with survey grade equipment.</p></div>
+            </section>
+
+            <section id="faq">
+                <h2>Questions</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>How do I convert Google Maps coordinates to Stereo 70?</summary>
+                        <p>Copy the latitude and longitude from Google Maps, open the free Stereo 70 converter, choose WGS 84 → Stereo 70, paste them and press Convert.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Is WGS 84 the same as GPS coordinates?</summary>
+                        <p>Yes, for this purpose. GPS receivers, phones and Google Maps all give latitude and longitude in WGS 84.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Which is X and which is Y in the result?</summary>
+                        <p>X is the northing and Y the easting, as Romanian plans write them. In Bucharest X is about 327000 and Y about 587000.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Can I use the result in a cadastral file?</summary>
+                        <p>No. The conversion is accurate to about 3 m, without the national correction grid. Official work needs TransDatRO and an authorised surveyor.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Can I convert a whole list of GPS points?</summary>
+                        <p>Yes. Paste them into the list box of the free converter, one point per line, and press Convert list. You can copy the result back to Excel or download it as CSV.</p>
+                    </details>
+                </div>
+            </section>

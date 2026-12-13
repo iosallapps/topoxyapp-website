@@ -1,0 +1,90 @@
+{
+  "order": [
+    "stereo-70-coordinates-google-maps",
+    "gps-to-stereo-70",
+    "land-area-from-coordinates",
+    "gps-coordinates-iphone",
+    "elevation-iphone",
+    "dms-to-decimal-degrees",
+    "lat-long-to-utm"
+  ],
+  "ui": {
+    "skip": "Sari la conținutul principal",
+    "updated": "Actualizat",
+    "date": "13 decembrie 2026",
+    "cta_h2": "Coordonate pe teren, <em>pe iPhone.</em>",
+    "cta_lede": "TopoXY convertește și măsoară coordonate pe iPhone, fără cont. Descărcarea este gratuită.",
+    "download": "Descarcă din App Store",
+    "more_guides": "Alte ghiduri",
+    "read_guide": "Citește ghidul",
+    "crumb_guides": "Ghiduri",
+    "crumb_aria": "Fir de navigare",
+    "langs_label": "Și în",
+    "langs_aria": "Limbi",
+    "nav": "Ghiduri",
+    "og_alt": "Aplicația TopoXY pe un iPhone."
+  },
+  "index": {
+    "title": "Ghiduri TopoXY: coordonate GPS, Stereo 70, suprafață",
+    "desc": "Ghiduri pas cu pas: coordonate Stereo 70 în Google Maps, GPS în Stereo 70, coordonate GPS pe iPhone, altitudine, calcul suprafață teren și UTM.",
+    "h1": "Ghiduri de coordonate și teren",
+    "lede": "Răspunsuri clare, pas cu pas, la întrebările despre coordonate pe care oamenii le caută cel mai des. Fiecare ghid începe cu ce poate face deja iPhone-ul sau un instrument gratuit, apoi arată cum face TopoXY același lucru pe teren."
+  },
+  "home_section": {
+    "eyebrow": "GHIDURI",
+    "h2": "Întrebări despre coordonate, <em>cu răspuns.</em>",
+    "lede": "Ajutor pas cu pas pentru cele mai căutate întrebări despre coordonate și teren, cu varianta gratuită mai întâi.",
+    "all": "Toate ghidurile"
+  },
+  "guides": {
+    "gps-coordinates-iphone": {
+      "slug": "coordonate-gps-iphone",
+      "title": "Cum afli coordonatele GPS pe iPhone",
+      "desc": "Vezi coordonatele GPS pe telefon cu aplicațiile Busolă și Hărți, copiază-le și verifică cât de precisă e poziția înainte să te bazezi pe ea.",
+      "h1": "Cum afli coordonatele GPS pe iPhone",
+      "card": "Busolă și Hărți îți arată gratuit latitudinea și longitudinea. Iată unde și cât te poți baza pe ele."
+    },
+    "elevation-iphone": {
+      "slug": "altitudine-iphone",
+      "title": "Cum vezi altitudinea pe iPhone",
+      "desc": "Vezi altitudinea pe iPhone în aplicația Busolă, citește altitudinea oricărui punct de pe hartă și află de ce înălțimea GPS e mai puțin precisă.",
+      "h1": "Cum vezi altitudinea pe iPhone",
+      "card": "Altitudinea ta în aplicația Busolă, altitudinea oricărui loc de pe hartă și cât de exactă e fiecare."
+    },
+    "land-area-from-coordinates": {
+      "slug": "calcul-suprafata-teren-coordonate",
+      "title": "Calcul suprafață teren din coordonate",
+      "desc": "Calculează suprafața unui teren din coordonatele colțurilor, cu formula lui Gauss, pe hârtie sau pe telefon, și evită greșelile care o strică.",
+      "h1": "Cum calculezi suprafața unui teren din coordonate",
+      "card": "Formula pentru colțurile unei parcele, un exemplu rezolvat în Stereo 70 și varianta pe iPhone."
+    },
+    "lat-long-to-utm": {
+      "slug": "conversie-coordonate-utm",
+      "title": "Conversie coordonate GPS în UTM și invers",
+      "desc": "Transformă latitudinea și longitudinea în coordonate UTM: află zona, citește Est și Nord, vezi un exemplu rezolvat și conversia inversă.",
+      "h1": "Cum transformi latitudinea și longitudinea în UTM",
+      "card": "Află zona UTM, citește coordonatele Est și Nord și fă conversia și în sens invers."
+    },
+    "dms-to-decimal-degrees": {
+      "slug": "grade-minute-secunde-in-zecimale",
+      "title": "Grade, minute, secunde în grade zecimale",
+      "desc": "Transformă coordonatele din grade, minute și secunde în grade zecimale și invers: formula, un exemplu rezolvat și regulile pentru semn.",
+      "h1": "Cum transformi grade, minute și secunde în grade zecimale",
+      "card": "Formula în ambele sensuri, un exemplu rezolvat și unde se pune semnul minus."
+    },
+    "stereo-70-coordinates-google-maps": {
+      "slug": "coordonate-stereo-70-google-maps",
+      "title": "Coordonate Stereo 70 în Google Maps: găsește terenul",
+      "desc": "Pune coordonatele Stereo 70 X și Y pe Google Maps: transformă-le gratuit în latitudine și longitudine, deschide punctul și găsește terenul.",
+      "h1": "Cum pui coordonate Stereo 70 pe Google Maps",
+      "card": "Transformă X și Y de pe planul cadastral într-un punct pe Google Maps și mergi la el."
+    },
+    "gps-to-stereo-70": {
+      "slug": "coordonate-gps-in-stereo-70",
+      "title": "Transformare coordonate GPS în Stereo 70",
+      "desc": "Transformă coordonate GPS sau din Google Maps în Stereo 70 X și Y: ia latitudinea și longitudinea, convertește gratuit online sau pe iPhone.",
+      "h1": "Cum transformi coordonate GPS în Stereo 70",
+      "card": "Dintr-un punct din Google Maps sau din poziția ta, în coordonate Stereo 70 X și Y."
+    }
+  }
+}

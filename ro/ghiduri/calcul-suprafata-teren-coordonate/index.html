@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ro" data-lang-fixed="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-itunes-app" content="app-id=6758582908">
+    <title>Calcul suprafață teren din coordonate</title>
+    <meta name="description" content="Calculează suprafața unui teren din coordonatele colțurilor, cu formula lui Gauss, pe hârtie sau pe telefon, și evită greșelile care o strică.">
+    <meta name="author" content="Visto Apps">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://topoxyapp.com/ro/ghiduri/calcul-suprafata-teren-coordonate/">
+    <link rel="alternate" hreflang="en" href="https://topoxyapp.com/guides/land-area-from-coordinates/">
+    <link rel="alternate" hreflang="ro" href="https://topoxyapp.com/ro/ghiduri/calcul-suprafata-teren-coordonate/">
+    <link rel="alternate" hreflang="x-default" href="https://topoxyapp.com/guides/land-area-from-coordinates/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TopoXY">
+    <meta property="og:title" content="Calcul suprafață teren din coordonate">
+    <meta property="og:description" content="Calculează suprafața unui teren din coordonatele colțurilor, cu formula lui Gauss, pe hârtie sau pe telefon, și evită greșelile care o strică.">
+    <meta property="og:url" content="https://topoxyapp.com/ro/ghiduri/calcul-suprafata-teren-coordonate/">
+    <meta property="og:image" content="https://topoxyapp.com/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Aplicația TopoXY pe un iPhone.">
+    <meta property="og:locale" content="ro_RO">
+    <meta property="og:locale:alternate" content="en_GB">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Calcul suprafață teren din coordonate">
+    <meta name="twitter:description" content="Calculează suprafața unui teren din coordonatele colțurilor, cu formula lui Gauss, pe hârtie sau pe telefon, și evită greșelile care o strică.">
+    <meta name="twitter:image" content="https://topoxyapp.com/og-image.jpg">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta name="theme-color" content="#0d3e3e">
+    <link rel="preload" href="/assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/styles.css?v=20261213g">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://topoxyapp.com/ro/ghiduri/calcul-suprafata-teren-coordonate/#article", "headline": "Cum calculezi suprafața unui teren din coordonate", "description": "Calculează suprafața unui teren din coordonatele colțurilor, cu formula lui Gauss, pe hârtie sau pe telefon, și evită greșelile care o strică.", "inLanguage": "ro", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "mainEntityOfPage": "https://topoxyapp.com/ro/ghiduri/calcul-suprafata-teren-coordonate/", "image": "https://topoxyapp.com/og-image.jpg", "author": {"@id": "https://vistoapps.com/#org"}, "publisher": {"@id": "https://vistoapps.com/#org"}, "about": {"@type": "MobileApplication", "name": "TopoXY", "operatingSystem": "iOS", "applicationCategory": "UtilitiesApplication", "installUrl": "https://apps.apple.com/app/id6758582908", "url": "https://topoxyapp.com/"}}, {"@type": "HowTo", "@id": "https://topoxyapp.com/ro/ghiduri/calcul-suprafata-teren-coordonate/#howto", "name": "Cum calculezi suprafața unui teren din coordonate", "inLanguage": "ro", "step": [{"@type": "HowToStep", "position": 1, "name": "Ia coordonatele colțurilor", "text": "Le găsești pe planul de amplasament și delimitare sau pe planul cadastral, care are de obicei un tabel cu toate punctele de contur ale parcelei și coordonatele lor X și Y."}, {"@type": "HowToStep", "position": 2, "name": "Pune-le în ordine", "text": "Mergi pe contur, în sensul acelor de ceasornic sau invers, fără să sari peste un colț și fără să traversezi terenul."}, {"@type": "HowToStep", "position": 3, "name": "Înmulțește în cruce", "text": "Pentru fiecare colț, înmulțește X-ul lui cu Y-ul colțului următor și scade X-ul colțului următor înmulțit cu Y-ul lui."}, {"@type": "HowToStep", "position": 4, "name": "Adună și împarte la 2", "text": "Adună toate rezultatele, ignoră semnul minus dacă apare și împarte la 2. Asta e suprafața în metri pătrați."}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Cum calculezi suprafața unui teren din coordonate?", "acceptedAnswer": {"@type": "Answer", "text": "Scrie colțurile în ordine pe contur, într-un sistem în metri, și folosește formula lui Gauss: aduni, pentru fiecare colț, X înmulțit cu Y-ul următor minus X-ul următor înmulțit cu Y, apoi împarți valoarea absolută la 2. Rezultatul e în metri pătrați."}}, {"@type": "Question", "name": "Pot calcula suprafața din latitudine și longitudine?", "acceptedAnswer": {"@type": "Answer", "text": "Nu direct. Gradele nu sunt o unitate de lungime, așa că transformă mai întâi punctele într-un sistem proiectat, ca Stereo 70 sau UTM, apoi aplică formula."}}, {"@type": "Question", "name": "Câți metri pătrați are un hectar?", "acceptedAnswer": {"@type": "Answer", "text": "10.000 de metri pătrați. Un ar are 100 de metri pătrați, deci un hectar are 100 de ari."}}, {"@type": "Question", "name": "Pot măsura un teren cu telefonul?", "acceptedAnswer": {"@type": "Answer", "text": "Nu cu aplicațiile încorporate. O aplicație precum TopoXY calculează suprafața din coordonatele colțurilor pe care le scrii sau le imporți, în unitatea pe care o alegi."}}, {"@type": "Question", "name": "De ce îmi iese altă suprafață decât în cartea funciară?", "acceptedAnswer": {"@type": "Answer", "text": "Verifică ordinea colțurilor și ca X și Y să nu fie inversate. Diferențe mici pot veni din rotunjiri sau din diferența dintre valoarea în rețea și dimensiunea reală; valoarea din cartea funciară este cea oficială."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "TopoXY", "item": "https://topoxyapp.com/ro/"}, {"@type": "ListItem", "position": 2, "name": "Ghiduri", "item": "https://topoxyapp.com/ro/ghiduri/"}, {"@type": "ListItem", "position": 3, "name": "Cum calculezi suprafața unui teren din coordonate", "item": "https://topoxyapp.com/ro/ghiduri/calcul-suprafata-teren-coordonate/"}]}, {"@type": "Organization", "@id": "https://vistoapps.com/#org", "name": "Visto Apps", "url": "https://vistoapps.com"}]}</script>
+</head>
+<body>
+    <div class="animated-bg" aria-hidden="true">
+    </div>
+
+    <a href="#main" class="skip-link">Sari la conținutul principal</a>
+
+    <header>
+        <div class="container">
+            <a href="/ro/" class="logo"><img src="/img/icon.webp" alt="" width="38" height="38">TopoXY</a>
+            <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <nav aria-label="Main">
+            <ul class="nav-links">
+                <li><a href="/ro/#features" data-en="Features" data-ro="Funcții">Funcții</a></li>
+                <li><a href="/ro/stereo-70-converter.html" data-en="Converter" data-ro="Convertor">Convertor</a></li>
+                <li><a href="/ro/ghiduri/" data-guides data-en="Guides" data-ro="Ghiduri">Ghiduri</a></li>
+                <li><a href="/ro/#countries" data-en="Countries" data-ro="Țări">Țări</a></li>
+                <li><a href="/ro/#faq" data-en="FAQ" data-ro="Întrebări">Întrebări</a></li>
+                <li><a href="/ro/about.html" data-en="About" data-ro="Despre">Despre</a></li>
+                <li><a href="/ro/privacy.html" data-en="Privacy" data-ro="Confidențialitate">Confidențialitate</a></li>
+                <li><a href="/ro/terms.html" data-en="Terms" data-ro="Termeni">Termeni</a></li>
+                <li><a href="/ro/support.html" data-en="Support" data-ro="Suport">Suport</a></li>
+                <li><button id="lang-toggle" class="lang-btn" title="Switch language · Schimbă limba">RO</button></li>
+            </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <article class="legal-page guide">
+            <nav class="crumbs" aria-label="Fir de navigare"><ol><li><a href="/ro/">TopoXY</a></li><li><a href="/ro/ghiduri/">Ghiduri</a></li><li aria-current="page">Cum calculezi suprafața unui teren din coordonate</li></ol></nav>
+            <h1>Cum calculezi suprafața unui teren din coordonate</h1>
+            <p class="last-updated">Actualizat <time datetime="2026-12-13">13 decembrie 2026</time></p>
+            <nav class="guide-langs" aria-label="Limbi"><span>Și în</span><ul><li><a href="/guides/land-area-from-coordinates/" hreflang="en" lang="en">English</a></li></ul></nav>
+<p class="guide-answer"><strong>Pe scurt:</strong> scrie colțurile terenului în ordine, de jur împrejurul hotarului, cu coordonate în metri (un sistem național ca Stereo 70, sau UTM), și aplică formula lui Gauss: înmulțești X-ul fiecărui colț cu Y-ul colțului următor, scazi produsul invers, aduni totul și împarți la 2. Nu folosi direct latitudinea și longitudinea: gradele nu sunt metri. Pe iPhone, TopoXY face calculul din colțurile pe care le scrii sau le imporți.</p>
+
+            <nav class="guide-toc" aria-label="Pe această pagină">
+                <ol>
+                    <li><a href="#formula">Formula lui Gauss</a></li>
+                    <li><a href="#example">Un exemplu rezolvat</a></li>
+                    <li><a href="#mistakes">Greșeli care strică suprafața</a></li>
+                    <li><a href="#iphone">Pe iPhone cu TopoXY</a></li>
+                    <li><a href="#gps">Poți măsura terenul mergând cu GPS-ul?</a></li>
+                    <li><a href="#faq">Întrebări</a></li>
+                </ol>
+            </nav>
+
+            <section id="formula">
+                <h2>Formula lui Gauss</h2>
+                <p>Pentru un teren cu colțurile 1, 2, 3 ... n, luate în ordine pe contur, suprafața este:</p>
+                <p class="guide-formula">S = ½ × | (X1·Y2 - X2·Y1) + (X2·Y3 - X3·Y2) + ... + (Xn·Y1 - X1·Yn) |</p>
+                <p>Ultimul termen închide conturul, de la ultimul colț înapoi la primul. Rezultatul e în metri pătrați când coordonatele sunt în metri. Împarte la 10.000 ca să obții hectare.</p>
+                <ol class="guide-steps" data-howto="Cum calculezi suprafața unui teren din coordonate">
+                    <li><h3>Ia coordonatele colțurilor</h3><p>Le găsești pe planul de amplasament și delimitare sau pe planul cadastral, care are de obicei un tabel cu toate punctele de contur ale parcelei și coordonatele lor X și Y.</p></li>
+                    <li><h3>Pune-le în ordine</h3><p>Mergi pe contur, în sensul acelor de ceasornic sau invers, fără să sari peste un colț și fără să traversezi terenul.</p></li>
+                    <li><h3>Înmulțește în cruce</h3><p>Pentru fiecare colț, înmulțește X-ul lui cu Y-ul colțului următor și scade X-ul colțului următor înmulțit cu Y-ul lui.</p></li>
+                    <li><h3>Adună și împarte la 2</h3><p>Adună toate rezultatele, ignoră semnul minus dacă apare și împarte la 2. Asta e suprafața în metri pătrați.</p></li>
+                </ol>
+            </section>
+
+            <section id="example">
+                <h2>Un exemplu rezolvat</h2>
+                <p>Patru colțuri ale unui teren din București, în Stereo 70 (X este coordonata Nord, Y coordonata Est, în metri):</p>
+                <ul>
+                    <li>P1: X 326700, Y 587500</li>
+                    <li>P2: X 326700, Y 587560</li>
+                    <li>P3: X 326740, Y 587555</li>
+                    <li>P4: X 326735, Y 587505</li>
+                </ul>
+                <p>Numerele mari fac produsele greu de calculat, așa că scazi mai întâi aceeași valoare din toate colțurile (aici X 326700 și Y 587500). Dacă muți tot terenul, suprafața nu se schimbă. Colțurile devin (0, 0), (0, 60), (40, 55) și (35, 5).</p>
+                <p class="guide-formula">(0·60 - 0·0) + (0·55 - 40·60) + (40·5 - 35·55) + (35·0 - 0·5)<br>= 0 - 2400 - 1725 + 0 = -4125<br>S = 4125 / 2 = 2062,5 m² = 0,206 ha</p>
+                <p>Perimetrul e suma laturilor, fiecare egală cu rădăcina pătrată din ΔX² + ΔY². Aici iese aproximativ 185,9 m.</p>
+            </section>
+
+            <section id="mistakes">
+                <h2>Greșeli care strică suprafața</h2>
+                <ul>
+                    <li><strong>Colțuri în altă ordine.</strong> Dacă sari peste teren, conturul se intersectează cu el însuși, iar formula scade o parte din suprafață.</li>
+                    <li><strong>Latitudine și longitudine folosite ca metri.</strong> Un grad de longitudine are altă lungime la fiecare latitudine. Transformă mai întâi punctele într-un sistem proiectat (vezi <a href="/ro/ghiduri/conversie-coordonate-utm/">conversia în UTM</a>).</li>
+                    <li><strong>X și Y inversate pe unele rânduri.</strong> Planurile românești scriu întâi X (Nord); multe fișiere GIS pun întâi Est-ul. Rândurile amestecate dau un rezultat fără sens.</li>
+                    <li><strong>Două sisteme diferite.</strong> Colțuri din sisteme diferite sau din zone UTM diferite nu se pot amesteca.</li>
+                </ul>
+            </section>
+
+            <section id="iphone">
+                <h2>Pe iPhone cu TopoXY</h2>
+                <p>iPhone-ul nu are un instrument încorporat pentru suprafața unui teren. Aplicația de măsurare a telefonului folosește camera pentru obiecte și camere aflate aproape de tine, nu pentru un teren. TopoXY lucrează în schimb cu coordonate:</p>
+                <ol class="guide-steps">
+                    <li><h3>Alege sistemul</h3><p>Atinge țara din partea de sus a ecranului și alege-o pe a ta, de exemplu România pentru Stereo 70.</p></li>
+                    <li><h3>Introdu colțurile</h3><p>În fila Măsurare, deschide Puncte. Scrie cele două coordonate ale primului colț, atinge butonul plus pentru următorul și repetă. Sau atinge Importă fișier și alege un fișier text cu două numere pe rând, separate prin spațiu, tab sau virgulă.</p></li>
+                    <li><h3>Atinge Suprafață</h3><p>Cu cel puțin trei colțuri, atinge Suprafață. Perimetru merge la fel; Distanță și Orientare folosesc două puncte.</p></li>
+                    <li><h3>Alege unitatea</h3><p>Alege unitatea de suprafață: metri pătrați sau hectare. Poți adăuga și o unitate locală, de exemplu arul, dacă îi dai mărimea în metri pătrați.</p></li>
+                </ol>
+                <p>Rezultatul arată o valoare în <strong>Rețea</strong> și una <strong>Elipsoidal</strong>. Proiecțiile cartografice deformează ușor distanțele: valoarea din rețea corespunde planurilor și cadastrului în acel sistem, cea elipsoidală e dimensiunea reală pe modelul Pământului. Punctele apar și pe hartă, ca să vezi dacă conturul arată corect. Suprafața, perimetrul, distanța și orientarea sunt funcții plătite în TopoXY.</p>
+            </section>
+
+            <section id="gps">
+                <h2>Poți măsura terenul mergând cu GPS-ul?</h2>
+                <p>Poți sta în fiecare colț și să-i citești poziția, dar GPS-ul telefonului e bun la câțiva metri, în cel mai bun caz. Pe un teren mic, câțiva metri la fiecare colț schimbă vizibil suprafața. E suficient pentru o idee aproximativă despre o tarla mare, nu pentru o vânzare, un litigiu sau o autorizație de construire. Pentru acestea folosește coordonatele din documentația cadastrală sau apelează la un topograf autorizat.</p>
+            </section>
+
+            <section id="faq">
+                <h2>Întrebări</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Cum calculezi suprafața unui teren din coordonate?</summary>
+                        <p>Scrie colțurile în ordine pe contur, într-un sistem în metri, și folosește formula lui Gauss: aduni, pentru fiecare colț, X înmulțit cu Y-ul următor minus X-ul următor înmulțit cu Y, apoi împarți valoarea absolută la 2. Rezultatul e în metri pătrați.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Pot calcula suprafața din latitudine și longitudine?</summary>
+                        <p>Nu direct. Gradele nu sunt o unitate de lungime, așa că transformă mai întâi punctele într-un sistem proiectat, ca Stereo 70 sau UTM, apoi aplică formula.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Câți metri pătrați are un hectar?</summary>
+                        <p>10.000 de metri pătrați. Un ar are 100 de metri pătrați, deci un hectar are 100 de ari.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Pot măsura un teren cu telefonul?</summary>
+                        <p>Nu cu aplicațiile încorporate. O aplicație precum TopoXY calculează suprafața din coordonatele colțurilor pe care le scrii sau le imporți, în unitatea pe care o alegi.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>De ce îmi iese altă suprafață decât în cartea funciară?</summary>
+                        <p>Verifică ordinea colțurilor și ca X și Y să nu fie inversate. Diferențe mici pot veni din rotunjiri sau din diferența dintre valoarea în rețea și dimensiunea reală; valoarea din cartea funciară este cea oficială.</p>
+                    </details>
+                </div>
+            </section>
+
+            <section class="guide-cta" aria-labelledby="cta-title">
+                <h2 id="cta-title">Coordonate pe teren, <em>pe iPhone.</em></h2>
+                <p>TopoXY convertește și măsoară coordonate pe iPhone, fără cont. Descărcarea este gratuită.</p>
+                <a class="btn-glow" href="https://apps.apple.com/app/apple-store/id6758582908?pt=127986706&amp;ct=g-land-area-ro&amp;mt=8" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5C17.88 20.74 17 21.95 15.66 21.97C14.32 22 13.89 21.18 12.37 21.18C10.84 21.18 10.37 21.95 9.1 22C7.79 22.05 6.8 20.68 5.96 19.47C4.25 17 2.94 12.45 4.7 9.39C5.57 7.87 7.13 6.91 8.82 6.88C10.1 6.86 11.32 7.75 12.11 7.75C12.89 7.75 14.37 6.68 15.92 6.84C16.57 6.87 18.39 7.1 19.56 8.82C19.47 8.88 17.39 10.1 17.41 12.63C17.44 15.65 20.06 16.66 20.09 16.67C20.06 16.74 19.67 18.11 18.71 19.5ZM13 3.5C13.73 2.67 14.94 2.04 15.94 2C16.07 3.17 15.6 4.35 14.9 5.19C14.21 6.04 13.07 6.7 11.95 6.61C11.8 5.46 12.36 4.26 13 3.5Z"/></svg><span>Descarcă din App Store</span></a>
+            </section>
+            <section class="guide-related" aria-labelledby="more-title">
+                <h2 id="more-title">Alte ghiduri</h2>
+            <div class="guide-cards">
+                <a class="guide-card" href="/ro/ghiduri/coordonate-gps-iphone/"><h3>Cum afli coordonatele GPS pe iPhone</h3><p>Busolă și Hărți îți arată gratuit latitudinea și longitudinea. Iată unde și cât te poți baza pe ele.</p><span class="guide-more" aria-hidden="true">Citește ghidul</span></a>
+                <a class="guide-card" href="/ro/ghiduri/altitudine-iphone/"><h3>Cum vezi altitudinea pe iPhone</h3><p>Altitudinea ta în aplicația Busolă, altitudinea oricărui loc de pe hartă și cât de exactă e fiecare.</p><span class="guide-more" aria-hidden="true">Citește ghidul</span></a>
+                <a class="guide-card" href="/ro/ghiduri/grade-minute-secunde-in-zecimale/"><h3>Cum transformi grade, minute și secunde în grade zecimale</h3><p>Formula în ambele sensuri, un exemplu rezolvat și unde se pune semnul minus.</p><span class="guide-more" aria-hidden="true">Citește ghidul</span></a>
+                <a class="guide-card" href="/ro/ghiduri/conversie-coordonate-utm/"><h3>Cum transformi latitudinea și longitudinea în UTM</h3><p>Află zona UTM, citește coordonatele Est și Nord și fă conversia și în sens invers.</p><span class="guide-more" aria-hidden="true">Citește ghidul</span></a>
+                <a class="guide-card" href="/ro/ghiduri/coordonate-stereo-70-google-maps/"><h3>Cum pui coordonate Stereo 70 pe Google Maps</h3><p>Transformă X și Y de pe planul cadastral într-un punct pe Google Maps și mergi la el.</p><span class="guide-more" aria-hidden="true">Citește ghidul</span></a>
+                <a class="guide-card" href="/ro/ghiduri/coordonate-gps-in-stereo-70/"><h3>Cum transformi coordonate GPS în Stereo 70</h3><p>Dintr-un punct din Google Maps sau din poziția ta, în coordonate Stereo 70 X și Y.</p><span class="guide-more" aria-hidden="true">Citește ghidul</span></a>
+            </div>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TopoXY</h3>
+                    <p data-en="Coordinate conversion for six EU national grids." data-ro="Conversie de coordonate pentru șase grile naționale UE.">Conversie de coordonate pentru șase grile naționale UE.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Product" data-ro="Produs">Produs</h4>
+                    <ul>
+                        <li><a href="/ro/#features" data-en="Features" data-ro="Funcții">Funcții</a></li>
+                        <li><a href="/ro/stereo-70-converter.html" data-en="Stereo 70 converter" data-ro="Convertor Stereo 70">Convertor Stereo 70</a></li>
+                        <li><a href="/ro/ghiduri/" data-guides data-en="Guides" data-ro="Ghiduri">Ghiduri</a></li>
+                        <li><a href="/ro/#faq" data-en="FAQ" data-ro="Întrebări">Întrebări</a></li>
+                        <li><a href="/ro/about.html" data-en="About" data-ro="Despre">Despre</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Legal" data-ro="Legal">Legal</h4>
+                    <ul>
+                        <li><a href="/ro/privacy.html" data-en="Privacy Policy" data-ro="Politica de Confidențialitate">Politica de Confidențialitate</a></li>
+                        <li><a href="/ro/terms.html" data-en="Terms of Service" data-ro="Termeni și Condiții">Termeni și Condiții</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Support" data-ro="Suport">Suport</h4>
+                    <ul>
+                        <li><a href="/ro/support.html" data-en="Help Center" data-ro="Centru de Ajutor">Centru de Ajutor</a></li>
+                        <li><a href="mailto:iosallapps@gmail.com">iosallapps@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-en="© 2026 Visto Apps, the brand of Darius Cirjan. All rights reserved." data-ro="© 2026 Visto Apps, marca lui Darius Cirjan. Toate drepturile rezervate.">© 2026 Visto Apps, marca lui Darius Cirjan. Toate drepturile rezervate.</p>
+                <p data-en="Made by &lt;a href=&quot;https://vistoapps.com&quot;&gt;Visto Apps&lt;/a&gt;. &lt;a href=&quot;https://vistoapps.com/apps.html&quot;&gt;More apps&lt;/a&gt;" data-ro="Făcută de &lt;a href=&quot;https://vistoapps.com/ro/&quot;&gt;Visto Apps&lt;/a&gt;. &lt;a href=&quot;https://vistoapps.com/ro/apps.html&quot;&gt;Alte aplicații&lt;/a&gt;">Făcută de <a href="https://vistoapps.com/ro/">Visto Apps</a>. <a href="https://vistoapps.com/ro/apps.html">Alte aplicații</a></p>
+            </div>
+        </div>
+    </footer>
+    <script src="/animations.js?v=20261213g" defer></script>
+</body>
+</html>

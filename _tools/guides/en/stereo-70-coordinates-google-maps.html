@@ -1,0 +1,83 @@
+            <p class="guide-answer"><strong>Short answer:</strong> Google Maps only understands latitude and longitude (WGS 84), so Stereo 70 X and Y have to be converted first. Enter X and Y in the free <a href="/stereo-70-converter.html">Stereo 70 converter</a> on this site, press Convert, then Open in Google Maps. On site, the TopoXY app does the same conversion on your iPhone, without signal, and opens the point for directions.</p>
+
+            <nav class="guide-toc" aria-label="On this page">
+                <ol>
+                    <li><a href="#read">Read the X and Y from your plan</a></li>
+                    <li><a href="#web">Put a point on Google Maps</a></li>
+                    <li><a href="#parcel">All corners of a parcel</a></li>
+                    <li><a href="#field">Find the parcel on site</a></li>
+                    <li><a href="#wrong">Point in the wrong place?</a></li>
+                    <li><a href="#faq">Questions</a></li>
+                </ol>
+            </nav>
+
+            <section id="read">
+                <h2>Read the X and Y from your plan</h2>
+                <p>Romanian cadastral and survey plans list the corner points of a parcel in Stereo 70 (EPSG:3844), usually in a table of point numbers with X and Y in metres. In Romanian practice <strong>X is the northing</strong> (north and south) and <strong>Y is the easting</strong> (west and east).</p>
+                <p>A quick check: inside Romania, X runs from about 215000 to 772000 and Y from about 116000 to 1019000. A point in central Bucharest is about X 326764, Y 587533. If your numbers do not fit, they are swapped or in another system.</p>
+            </section>
+
+            <section id="web">
+                <h2>Put a point on Google Maps</h2>
+                <ol class="guide-steps" data-howto="How to put Stereo 70 coordinates on Google Maps">
+                    <li><h3>Open the converter</h3><p>Open the free <a href="/stereo-70-converter.html">Stereo 70 converter</a> and leave the direction on Stereo 70 → WGS 84.</p></li>
+                    <li><h3>Enter X and Y</h3><p>Type X (northing) in the first field and Y (easting) in the second. A decimal comma or a point both work.</p></li>
+                    <li><h3>Press Convert</h3><p>You get the latitude and longitude in decimal degrees and in degrees, minutes and seconds.</p></li>
+                    <li><h3>Open in Google Maps</h3><p>Press Open in Google Maps. Or copy the latitude and longitude and paste them into the Google Maps search box.</p></li>
+                </ol>
+                <p>The conversion runs in your browser: no coordinates are uploaded. Only the Google Maps button sends the converted point to Google, when you press it.</p>
+            </section>
+
+            <section id="parcel">
+                <h2>All corners of a parcel</h2>
+                <p>For a whole parcel, copy the table of points from Excel (name, X, Y, or just X and Y) and paste it into the list box of the converter. Press Convert list, then Copy for Excel to paste the latitudes and longitudes back into a sheet, or download them as a CSV file.</p>
+                <p>To see the outline, add the points in a map that can draw a polygon, or use the TopoXY app, which puts all the points of a list on a map.</p>
+            </section>
+
+            <section id="field">
+                <h2>Find the parcel on site</h2>
+                <p>At the edge of a village, with a weak signal and a paper plan, the TopoXY app is quicker than a browser:</p>
+                <ol class="guide-steps">
+                    <li><h3>Set Romania</h3><p>Choose Romania when you first open TopoXY, or tap the country at the top of the screen. Stereo 70 becomes the grid for every point.</p></li>
+                    <li><h3>Enter the corners</h3><p>In the Convert tab, type X and Y for one point, or switch to Point list and import a text file with one point per line.</p></li>
+                    <li><h3>Convert</h3><p>Tap Convert. The conversion runs on the phone, without signal.</p></li>
+                    <li><h3>Go there</h3><p>Tap Map to see the point on the map, or Drive to open it in Apple Maps or Google Maps for directions.</p></li>
+                </ol>
+                <p>Conversions are a paid feature in the app; the web converter on this site stays free.</p>
+            </section>
+
+            <section id="wrong">
+                <h2>Point in the wrong place?</h2>
+                <ul>
+                    <li><strong>Hundreds of kilometres off:</strong> X and Y are swapped. Many GIS programs write the easting first.</li>
+                    <li><strong>Far off but in Romania:</strong> a digit is wrong, or the coordinates are in another system, not Stereo 70.</li>
+                    <li><strong>A few metres off:</strong> that is normal. The standard transformation used here is accurate to about 3 m, and a phone's GPS adds a few metres of its own.</li>
+                </ul>
+                <div class="guide-note"><p>This is good for finding a parcel, not for marking its boundary. For cadastre and legal documents the reference is TransDatRO, ANCPI's software with a national correction grid, and the work belongs to an authorised surveyor.</p></div>
+            </section>
+
+            <section id="faq">
+                <h2>Questions</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>How do I put Stereo 70 coordinates on Google Maps?</summary>
+                        <p>Convert them to latitude and longitude first, for example with the free Stereo 70 converter on this site, then press Open in Google Maps or paste the result into the Google Maps search box.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Which is X and which is Y in Stereo 70?</summary>
+                        <p>X is the northing (north and south) and Y is the easting (west and east). In Bucharest X is about 327000 and Y about 587000.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Can I find a parcel by its Stereo 70 coordinates on my phone?</summary>
+                        <p>Yes. Convert the corner points to latitude and longitude, open them on a map and navigate to them. On site, expect a few metres of difference from the phone GPS and the transformation.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>How accurate is the conversion?</summary>
+                        <p>About 3 m, the accuracy of the standard EPSG transformation between Pulkovo 1942(58) and WGS 84 without a correction grid. Fine for orientation and GIS, not for cadastral work.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Does Google Maps accept Stereo 70 directly?</summary>
+                        <p>No. Google Maps searches latitude and longitude only. Typing X and Y finds nothing or the wrong place.</p>
+                    </details>
+                </div>
+            </section>

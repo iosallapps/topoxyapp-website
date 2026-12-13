@@ -1,0 +1,83 @@
+            <p class="guide-answer"><strong>Pe scurt:</strong> grade zecimale = grade + minute / 60 + secunde / 3600. Rezultatul devine negativ pentru latitudini sudice și longitudini vestice. Exemplu: 44° 26′ 07,08″ N înseamnă 44 + 26/60 + 7,08/3600 = 44,4353. Invers, partea întreagă sunt gradele, partea zecimală înmulțită cu 60 dă minutele, iar ce rămâne, înmulțit din nou cu 60, dă secundele.</p>
+
+            <nav class="guide-toc" aria-label="Pe această pagină">
+                <ol>
+                    <li><a href="#formats">Trei feluri de a scrie același punct</a></li>
+                    <li><a href="#to-decimal">Din grade, minute, secunde în grade zecimale</a></li>
+                    <li><a href="#to-dms">Din grade zecimale în grade, minute, secunde</a></li>
+                    <li><a href="#signs">Nord, sud, est, vest</a></li>
+                    <li><a href="#iphone">Pe iPhone</a></li>
+                    <li><a href="#faq">Întrebări</a></li>
+                </ol>
+            </nav>
+
+            <section id="formats">
+                <h2>Trei feluri de a scrie același punct</h2>
+                <ul>
+                    <li><strong>DMS, grade minute secunde:</strong> 44° 26′ 07,08″ N, 26° 05′ 52,80″ E</li>
+                    <li><strong>DM, grade și minute zecimale:</strong> 44° 26,118′ N, 26° 05,880′ E</li>
+                    <li><strong>DD, grade zecimale:</strong> 44.4353, 26.098</li>
+                </ul>
+                <p>Un grad are 60 de minute, iar un minut are 60 de secunde, ca la ceas. Hărțile de pe internet și majoritatea fișierelor GPS folosesc grade zecimale, scrise cu punct zecimal; hărțile mai vechi, aviația și aplicația Busolă de pe iPhone folosesc grade, minute și secunde.</p>
+            </section>
+
+            <section id="to-decimal">
+                <h2>Din grade, minute, secunde în grade zecimale</h2>
+                <ol class="guide-steps" data-howto="Cum transformi grade, minute și secunde în grade zecimale">
+                    <li><h3>Împarte minutele la 60</h3><p>26 ÷ 60 = 0,433333</p></li>
+                    <li><h3>Împarte secundele la 3600</h3><p>7,08 ÷ 3600 = 0,001967</p></li>
+                    <li><h3>Adună-le la grade</h3><p>44 + 0,433333 + 0,001967 = 44,4353</p></li>
+                    <li><h3>Pune semnul</h3><p>Rămâne pozitiv pentru N și E, devine negativ pentru S și V.</p></li>
+                </ol>
+                <p class="guide-formula">DD = G + M/60 + S/3600<br>Excel: =A2+B2/60+C2/3600 (gradele în A, minutele în B, secundele în C)</p>
+                <p>În Google Maps scrii rezultatul cu punct zecimal: 44.4353. Pentru grade și minute zecimale nu există secunde: DD = G + M/60. Deci 26° 05,880′ înseamnă 26 + 5,88/60 = 26,098.</p>
+            </section>
+
+            <section id="to-dms">
+                <h2>Din grade zecimale în grade, minute, secunde</h2>
+                <p class="guide-formula">26,098<br>grade = 26<br>0,098 × 60 = 5,88 → minute = 5<br>0,88 × 60 = 52,8 → secunde = 52,8<br>= 26° 05′ 52,8″ E</p>
+                <p>Lucrează cu numărul fără semn, apoi pune litera la loc: o longitudine negativă ca -73,9857 devine 73° 59′ 08,52″ V.</p>
+                <p>Păstrează destule zecimale. În grade zecimale, a patra zecimală înseamnă cam 11 m pe teren, iar a șasea cam 11 cm; în DMS, o secundă întreagă înseamnă cam 31 m pe latitudine. Dacă rotunjești secundele la numere întregi, punctul se poate muta cu zeci de metri.</p>
+            </section>
+
+            <section id="signs">
+                <h2>Nord, sud, est, vest</h2>
+                <ul>
+                    <li>Latitudinea merge de la -90 (polul sud) la 90 (polul nord). N e pozitiv, S e negativ.</li>
+                    <li>Longitudinea merge de la -180 la 180. E e pozitiv, V (W în engleză) e negativ.</li>
+                    <li>Folosește fie o literă, fie semnul minus, nu amândouă: „-45° S” e ambiguu.</li>
+                    <li>De obicei latitudinea vine prima. Unele fișiere, de exemplu GeoJSON, pun întâi longitudinea, o cauză frecventă pentru puncte care ajung în mare.</li>
+                </ul>
+            </section>
+
+            <section id="iphone">
+                <h2>Pe iPhone</h2>
+                <p>Aplicația Busolă îți arată poziția în grade, minute și secunde, iar tu o poți transforma de mână cu pașii de mai sus. Pentru punctele pe care le scrii sau le lipești, TopoXY citește toate cele trei formate în fila Conversie: grade zecimale, grade și minute zecimale sau grade, minute și secunde, cu literele N, S, E, W sau cu semnul minus, cu virgulă sau cu punct zecimal. Îți spune când a trebuit să ghicească, de exemplu când valorile par inversate.</p>
+                <p>După conversie, rezultatul poate fi afișat ca DD, DM sau DMS dintr-o atingere. Conversiile sunt o funcție plătită în TopoXY; pentru punctele Stereo 70, <a href="/stereo-70-converter.html">convertorul Stereo 70 online</a>, gratuit, îți dă latitudinea și longitudinea atât în grade zecimale, cât și în grade, minute și secunde.</p>
+            </section>
+
+            <section id="faq">
+                <h2>Întrebări</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Cum transform grade, minute și secunde în grade zecimale?</summary>
+                        <p>Aduni gradele, minutele împărțite la 60 și secundele împărțite la 3600. Pentru sud sau vest, rezultatul devine negativ. 44° 26′ 07,08″ N înseamnă 44,4353.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Cum transform coordonate zecimale în grade, minute și secunde?</summary>
+                        <p>Partea întreagă sunt gradele. Înmulțește partea zecimală cu 60: partea întreagă sunt minutele. Înmulțește ce rămâne din nou cu 60 și obții secundele.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Ce înseamnă o coordonată negativă?</summary>
+                        <p>O latitudine negativă e la sud de ecuator, o longitudine negativă e la vest de Greenwich. În DMS se scrie la fel, dar cu S sau V în loc de minus.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Câte zecimale trebuie să aibă coordonatele GPS?</summary>
+                        <p>Cinci zecimale înseamnă cam 1 m, șase cam 11 cm. GPS-ul telefonului e bun doar la câțiva metri, așa că cinci sau șase zecimale sunt de ajuns.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Ce format folosește Google Maps?</summary>
+                        <p>Grade zecimale cu punct zecimal, întâi latitudinea, de exemplu 44.4353, 26.098. Acceptă și grade, minute și secunde scrise în caseta de căutare.</p>
+                    </details>
+                </div>
+            </section>

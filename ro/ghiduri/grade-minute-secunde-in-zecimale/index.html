@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ro" data-lang-fixed="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-itunes-app" content="app-id=6758582908">
+    <title>Grade, minute, secunde în grade zecimale</title>
+    <meta name="description" content="Transformă coordonatele din grade, minute și secunde în grade zecimale și invers: formula, un exemplu rezolvat și regulile pentru semn.">
+    <meta name="author" content="Visto Apps">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://topoxyapp.com/ro/ghiduri/grade-minute-secunde-in-zecimale/">
+    <link rel="alternate" hreflang="en" href="https://topoxyapp.com/guides/dms-to-decimal-degrees/">
+    <link rel="alternate" hreflang="ro" href="https://topoxyapp.com/ro/ghiduri/grade-minute-secunde-in-zecimale/">
+    <link rel="alternate" hreflang="x-default" href="https://topoxyapp.com/guides/dms-to-decimal-degrees/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TopoXY">
+    <meta property="og:title" content="Grade, minute, secunde în grade zecimale">
+    <meta property="og:description" content="Transformă coordonatele din grade, minute și secunde în grade zecimale și invers: formula, un exemplu rezolvat și regulile pentru semn.">
+    <meta property="og:url" content="https://topoxyapp.com/ro/ghiduri/grade-minute-secunde-in-zecimale/">
+    <meta property="og:image" content="https://topoxyapp.com/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Aplicația TopoXY pe un iPhone.">
+    <meta property="og:locale" content="ro_RO">
+    <meta property="og:locale:alternate" content="en_GB">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Grade, minute, secunde în grade zecimale">
+    <meta name="twitter:description" content="Transformă coordonatele din grade, minute și secunde în grade zecimale și invers: formula, un exemplu rezolvat și regulile pentru semn.">
+    <meta name="twitter:image" content="https://topoxyapp.com/og-image.jpg">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta name="theme-color" content="#0d3e3e">
+    <link rel="preload" href="/assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/styles.css?v=20261213g">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://topoxyapp.com/ro/ghiduri/grade-minute-secunde-in-zecimale/#article", "headline": "Cum transformi grade, minute și secunde în grade zecimale", "description": "Transformă coordonatele din grade, minute și secunde în grade zecimale și invers: formula, un exemplu rezolvat și regulile pentru semn.", "inLanguage": "ro", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "mainEntityOfPage": "https://topoxyapp.com/ro/ghiduri/grade-minute-secunde-in-zecimale/", "image": "https://topoxyapp.com/og-image.jpg", "author": {"@id": "https://vistoapps.com/#org"}, "publisher": {"@id": "https://vistoapps.com/#org"}, "about": {"@type": "MobileApplication", "name": "TopoXY", "operatingSystem": "iOS", "applicationCategory": "UtilitiesApplication", "installUrl": "https://apps.apple.com/app/id6758582908", "url": "https://topoxyapp.com/"}}, {"@type": "HowTo", "@id": "https://topoxyapp.com/ro/ghiduri/grade-minute-secunde-in-zecimale/#howto", "name": "Cum transformi grade, minute și secunde în grade zecimale", "inLanguage": "ro", "step": [{"@type": "HowToStep", "position": 1, "name": "Împarte minutele la 60", "text": "26 ÷ 60 = 0,433333"}, {"@type": "HowToStep", "position": 2, "name": "Împarte secundele la 3600", "text": "7,08 ÷ 3600 = 0,001967"}, {"@type": "HowToStep", "position": 3, "name": "Adună-le la grade", "text": "44 + 0,433333 + 0,001967 = 44,4353"}, {"@type": "HowToStep", "position": 4, "name": "Pune semnul", "text": "Rămâne pozitiv pentru N și E, devine negativ pentru S și V."}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Cum transform grade, minute și secunde în grade zecimale?", "acceptedAnswer": {"@type": "Answer", "text": "Aduni gradele, minutele împărțite la 60 și secundele împărțite la 3600. Pentru sud sau vest, rezultatul devine negativ. 44° 26′ 07,08″ N înseamnă 44,4353."}}, {"@type": "Question", "name": "Cum transform coordonate zecimale în grade, minute și secunde?", "acceptedAnswer": {"@type": "Answer", "text": "Partea întreagă sunt gradele. Înmulțește partea zecimală cu 60: partea întreagă sunt minutele. Înmulțește ce rămâne din nou cu 60 și obții secundele."}}, {"@type": "Question", "name": "Ce înseamnă o coordonată negativă?", "acceptedAnswer": {"@type": "Answer", "text": "O latitudine negativă e la sud de ecuator, o longitudine negativă e la vest de Greenwich. În DMS se scrie la fel, dar cu S sau V în loc de minus."}}, {"@type": "Question", "name": "Câte zecimale trebuie să aibă coordonatele GPS?", "acceptedAnswer": {"@type": "Answer", "text": "Cinci zecimale înseamnă cam 1 m, șase cam 11 cm. GPS-ul telefonului e bun doar la câțiva metri, așa că cinci sau șase zecimale sunt de ajuns."}}, {"@type": "Question", "name": "Ce format folosește Google Maps?", "acceptedAnswer": {"@type": "Answer", "text": "Grade zecimale cu punct zecimal, întâi latitudinea, de exemplu 44.4353, 26.098. Acceptă și grade, minute și secunde scrise în caseta de căutare."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "TopoXY", "item": "https://topoxyapp.com/ro/"}, {"@type": "ListItem", "position": 2, "name": "Ghiduri", "item": "https://topoxyapp.com/ro/ghiduri/"}, {"@type": "ListItem", "position": 3, "name": "Cum transformi grade, minute și secunde în grade zecimale", "item": "https://topoxyapp.com/ro/ghiduri/grade-minute-secunde-in-zecimale/"}]}, {"@type": "Organization", "@id": "https://vistoapps.com/#org", "name": "Visto Apps", "url": "https://vistoapps.com"}]}</script>
+</head>
+<body>
+    <div class="animated-bg" aria-hidden="true">
+    </div>
+
+    <a href="#main" class="skip-link">Sari la conținutul principal</a>
+
+    <header>
+        <div class="container">
+            <a href="/ro/" class="logo"><img src="/img/icon.webp" alt="" width="38" height="38">TopoXY</a>
+            <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <nav aria-label="Main">
+            <ul class="nav-links">
+                <li><a href="/ro/#features" data-en="Features" data-ro="Funcții">Funcții</a></li>
+                <li><a href="/ro/stereo-70-converter.html" data-en="Converter" data-ro="Convertor">Convertor</a></li>
+                <li><a href="/ro/ghiduri/" data-guides data-en="Guides" data-ro="Ghiduri">Ghiduri</a></li>
+                <li><a href="/ro/#countries" data-en="Countries" data-ro="Țări">Țări</a></li>
+                <li><a href="/ro/#faq" data-en="FAQ" data-ro="Întrebări">Întrebări</a></li>
+                <li><a href="/ro/about.html" data-en="About" data-ro="Despre">Despre</a></li>
+                <li><a href="/ro/privacy.html" data-en="Privacy" data-ro="Confidențialitate">Confidențialitate</a></li>
+                <li><a href="/ro/terms.html" data-en="Terms" data-ro="Termeni">Termeni</a></li>
+                <li><a href="/ro/support.html" data-en="Support" data-ro="Suport">Suport</a></li>
+                <li><button id="lang-toggle" class="lang-btn" title="Switch language · Schimbă limba">RO</button></li>
+            </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <article class="legal-page guide">
+            <nav class="crumbs" aria-label="Fir de navigare"><ol><li><a href="/ro/">TopoXY</a></li><li><a href="/ro/ghiduri/">Ghiduri</a></li><li aria-current="page">Cum transformi grade, minute și secunde în grade zecimale</li></ol></nav>
+            <h1>Cum transformi grade, minute și secunde în grade zecimale</h1>
+            <p class="last-updated">Actualizat <time datetime="2026-12-13">13 decembrie 2026</time></p>
+            <nav class="guide-langs" aria-label="Limbi"><span>Și în</span><ul><li><a href="/guides/dms-to-decimal-degrees/" hreflang="en" lang="en">English</a></li></ul></nav>
+<p class="guide-answer"><strong>Pe scurt:</strong> grade zecimale = grade + minute / 60 + secunde / 3600. Rezultatul devine negativ pentru latitudini sudice și longitudini vestice. Exemplu: 44° 26′ 07,08″ N înseamnă 44 + 26/60 + 7,08/3600 = 44,4353. Invers, partea întreagă sunt gradele, partea zecimală înmulțită cu 60 dă minutele, iar ce rămâne, înmulțit din nou cu 60, dă secundele.</p>
+
+            <nav class="guide-toc" aria-label="Pe această pagină">
+                <ol>
+                    <li><a href="#formats">Trei feluri de a scrie același punct</a></li>
+                    <li><a href="#to-decimal">Din grade, minute, secunde în grade zecimale</a></li>
+                    <li><a href="#to-dms">Din grade zecimale în grade, minute, secunde</a></li>
+                    <li><a href="#signs">Nord, sud, est, vest</a></li>
+                    <li><a href="#iphone">Pe iPhone</a></li>
+                    <li><a href="#faq">Întrebări</a></li>
+                </ol>
+            </nav>
+
+            <section id="formats">
+                <h2>Trei feluri de a scrie același punct</h2>
+                <ul>
+                    <li><strong>DMS, grade minute secunde:</strong> 44° 26′ 07,08″ N, 26° 05′ 52,80″ E</li>
+                    <li><strong>DM, grade și minute zecimale:</strong> 44° 26,118′ N, 26° 05,880′ E</li>
+                    <li><strong>DD, grade zecimale:</strong> 44.4353, 26.098</li>
+                </ul>
+                <p>Un grad are 60 de minute, iar un minut are 60 de secunde, ca la ceas. Hărțile de pe internet și majoritatea fișierelor GPS folosesc grade zecimale, scrise cu punct zecimal; hărțile mai vechi, aviația și aplicația Busolă de pe iPhone folosesc grade, minute și secunde.</p>
+            </section>
+
+            <section id="to-decimal">
+                <h2>Din grade, minute, secunde în grade zecimale</h2>
+                <ol class="guide-steps" data-howto="Cum transformi grade, minute și secunde în grade zecimale">
+                    <li><h3>Împarte minutele la 60</h3><p>26 ÷ 60 = 0,433333</p></li>
+                    <li><h3>Împarte secundele la 3600</h3><p>7,08 ÷ 3600 = 0,001967</p></li>
+                    <li><h3>Adună-le la grade</h3><p>44 + 0,433333 + 0,001967 = 44,4353</p></li>
+                    <li><h3>Pune semnul</h3><p>Rămâne pozitiv pentru N și E, devine negativ pentru S și V.</p></li>
+                </ol>
+                <p class="guide-formula">DD = G + M/60 + S/3600<br>Excel: =A2+B2/60+C2/3600 (gradele în A, minutele în B, secundele în C)</p>
+                <p>În Google Maps scrii rezultatul cu punct zecimal: 44.4353. Pentru grade și minute zecimale nu există secunde: DD = G + M/60. Deci 26° 05,880′ înseamnă 26 + 5,88/60 = 26,098.</p>
+            </section>
+
+            <section id="to-dms">
+                <h2>Din grade zecimale în grade, minute, secunde</h2>
+                <p class="guide-formula">26,098<br>grade = 26<br>0,098 × 60 = 5,88 → minute = 5<br>0,88 × 60 = 52,8 → secunde = 52,8<br>= 26° 05′ 52,8″ E</p>
+                <p>Lucrează cu numărul fără semn, apoi pune litera la loc: o longitudine negativă ca -73,9857 devine 73° 59′ 08,52″ V.</p>
+                <p>Păstrează destule zecimale. În grade zecimale, a patra zecimală înseamnă cam 11 m pe teren, iar a șasea cam 11 cm; în DMS, o secundă întreagă înseamnă cam 31 m pe latitudine. Dacă rotunjești secundele la numere întregi, punctul se poate muta cu zeci de metri.</p>
+            </section>
+
+            <section id="signs">
+                <h2>Nord, sud, est, vest</h2>
+                <ul>
+                    <li>Latitudinea merge de la -90 (polul sud) la 90 (polul nord). N e pozitiv, S e negativ.</li>
+                    <li>Longitudinea merge de la -180 la 180. E e pozitiv, V (W în engleză) e negativ.</li>
+                    <li>Folosește fie o literă, fie semnul minus, nu amândouă: „-45° S” e ambiguu.</li>
+                    <li>De obicei latitudinea vine prima. Unele fișiere, de exemplu GeoJSON, pun întâi longitudinea, o cauză frecventă pentru puncte care ajung în mare.</li>
+                </ul>
+            </section>
+
+            <section id="iphone">
+                <h2>Pe iPhone</h2>
+                <p>Aplicația Busolă îți arată poziția în grade, minute și secunde, iar tu o poți transforma de mână cu pașii de mai sus. Pentru punctele pe care le scrii sau le lipești, TopoXY citește toate cele trei formate în fila Conversie: grade zecimale, grade și minute zecimale sau grade, minute și secunde, cu literele N, S, E, W sau cu semnul minus, cu virgulă sau cu punct zecimal. Îți spune când a trebuit să ghicească, de exemplu când valorile par inversate.</p>
+                <p>După conversie, rezultatul poate fi afișat ca DD, DM sau DMS dintr-o atingere. Conversiile sunt o funcție plătită în TopoXY; pentru punctele Stereo 70, <a href="/ro/stereo-70-converter.html">convertorul Stereo 70 online</a>, gratuit, îți dă latitudinea și longitudinea atât în grade zecimale, cât și în grade, minute și secunde.</p>
+            </section>
+
+            <section id="faq">
+                <h2>Întrebări</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Cum transform grade, minute și secunde în grade zecimale?</summary>
+                        <p>Aduni gradele, minutele împărțite la 60 și secundele împărțite la 3600. Pentru sud sau vest, rezultatul devine negativ. 44° 26′ 07,08″ N înseamnă 44,4353.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Cum transform coordonate zecimale în grade, minute și secunde?</summary>
+                        <p>Partea întreagă sunt gradele. Înmulțește partea zecimală cu 60: partea întreagă sunt minutele. Înmulțește ce rămâne din nou cu 60 și obții secundele.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Ce înseamnă o coordonată negativă?</summary>
+                        <p>O latitudine negativă e la sud de ecuator, o longitudine negativă e la vest de Greenwich. În DMS se scrie la fel, dar cu S sau V în loc de minus.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Câte zecimale trebuie să aibă coordonatele GPS?</summary>
+                        <p>Cinci zecimale înseamnă cam 1 m, șase cam 11 cm. GPS-ul telefonului e bun doar la câțiva metri, așa că cinci sau șase zecimale sunt de ajuns.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Ce format folosește Google Maps?</summary>
+                        <p>Grade zecimale cu punct zecimal, întâi latitudinea, de exemplu 44.4353, 26.098. Acceptă și grade, minute și secunde scrise în caseta de căutare.</p>
+                    </details>
+                </div>
+            </section>
+
+            <section class="guide-cta" aria-labelledby="cta-title">
+                <h2 id="cta-title">Coordonate pe teren, <em>pe iPhone.</em></h2>
+                <p>TopoXY convertește și măsoară coordonate pe iPhone, fără cont. Descărcarea este gratuită.</p>
+                <a class="btn-glow" href="https://apps.apple.com/app/apple-store/id6758582908?pt=127986706&amp;ct=g-dms-ro&amp;mt=8" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5C17.88 20.74 17 21.95 15.66 21.97C14.32 22 13.89 21.18 12.37 21.18C10.84 21.18 10.37 21.95 9.1 22C7.79 22.05 6.8 20.68 5.96 19.47C4.25 17 2.94 12.45 4.7 9.39C5.57 7.87 7.13 6.91 8.82 6.88C10.1 6.86 11.32 7.75 12.11 7.75C12.89 7.75 14.37 6.68 15.92 6.84C16.57 6.87 18.39 7.1 19.56 8.82C19.47 8.88 17.39 10.1 17.41 12.63C17.44 15.65 20.06 16.66 20.09 16.67C20.06 16.74 19.67 18.11 18.71 19.5ZM13 3.5C13.73 2.67 14.94 2.04 15.94 2C16.07 3.17 15.6 4.35 14.9 5.19C14.21 6.04 13.07 6.7 11.95 6.61C11.8 5.46 12.36 4.26 13 3.5Z"/></svg><span>Descarcă din App Store</span></a>
+            </section>
+            <section class="guide-related" aria-labelledby="more-title">
+                <h2 id="more-title">Alte ghiduri</h2>
+            <div class="guide-cards">
+                <a class="guide-card" href="/ro/ghiduri/conversie-coordonate-utm/"><h3>Cum transformi latitudinea și longitudinea în UTM</h3><p>Află zona UTM, citește coordonatele Est și Nord și fă conversia și în sens invers.</p><span class="guide-more" aria-hidden="true">Citește ghidul</span></a>
+                <a class="guide-card" href="/ro/ghiduri/coordonate-stereo-70-google-maps/"><h3>Cum pui coordonate Stereo 70 pe Google Maps</h3><p>Transformă X și Y de pe planul cadastral într-un punct pe Google Maps și mergi la el.</p><span class="guide-more" aria-hidden="true">Citește ghidul</span></a>
+                <a class="guide-card" href="/ro/ghiduri/coordonate-gps-in-stereo-70/"><h3>Cum transformi coordonate GPS în Stereo 70</h3><p>Dintr-un punct din Google Maps sau din poziția ta, în coordonate Stereo 70 X și Y.</p><span class="guide-more" aria-hidden="true">Citește ghidul</span></a>
+                <a class="guide-card" href="/ro/ghiduri/calcul-suprafata-teren-coordonate/"><h3>Cum calculezi suprafața unui teren din coordonate</h3><p>Formula pentru colțurile unei parcele, un exemplu rezolvat în Stereo 70 și varianta pe iPhone.</p><span class="guide-more" aria-hidden="true">Citește ghidul</span></a>
+                <a class="guide-card" href="/ro/ghiduri/coordonate-gps-iphone/"><h3>Cum afli coordonatele GPS pe iPhone</h3><p>Busolă și Hărți îți arată gratuit latitudinea și longitudinea. Iată unde și cât te poți baza pe ele.</p><span class="guide-more" aria-hidden="true">Citește ghidul</span></a>
+                <a class="guide-card" href="/ro/ghiduri/altitudine-iphone/"><h3>Cum vezi altitudinea pe iPhone</h3><p>Altitudinea ta în aplicația Busolă, altitudinea oricărui loc de pe hartă și cât de exactă e fiecare.</p><span class="guide-more" aria-hidden="true">Citește ghidul</span></a>
+            </div>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TopoXY</h3>
+                    <p data-en="Coordinate conversion for six EU national grids." data-ro="Conversie de coordonate pentru șase grile naționale UE.">Conversie de coordonate pentru șase grile naționale UE.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Product" data-ro="Produs">Produs</h4>
+                    <ul>
+                        <li><a href="/ro/#features" data-en="Features" data-ro="Funcții">Funcții</a></li>
+                        <li><a href="/ro/stereo-70-converter.html" data-en="Stereo 70 converter" data-ro="Convertor Stereo 70">Convertor Stereo 70</a></li>
+                        <li><a href="/ro/ghiduri/" data-guides data-en="Guides" data-ro="Ghiduri">Ghiduri</a></li>
+                        <li><a href="/ro/#faq" data-en="FAQ" data-ro="Întrebări">Întrebări</a></li>
+                        <li><a href="/ro/about.html" data-en="About" data-ro="Despre">Despre</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Legal" data-ro="Legal">Legal</h4>
+                    <ul>
+                        <li><a href="/ro/privacy.html" data-en="Privacy Policy" data-ro="Politica de Confidențialitate">Politica de Confidențialitate</a></li>
+                        <li><a href="/ro/terms.html" data-en="Terms of Service" data-ro="Termeni și Condiții">Termeni și Condiții</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Support" data-ro="Suport">Suport</h4>
+                    <ul>
+                        <li><a href="/ro/support.html" data-en="Help Center" data-ro="Centru de Ajutor">Centru de Ajutor</a></li>
+                        <li><a href="mailto:iosallapps@gmail.com">iosallapps@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-en="© 2026 Visto Apps, the brand of Darius Cirjan. All rights reserved." data-ro="© 2026 Visto Apps, marca lui Darius Cirjan. Toate drepturile rezervate.">© 2026 Visto Apps, marca lui Darius Cirjan. Toate drepturile rezervate.</p>
+                <p data-en="Made by &lt;a href=&quot;https://vistoapps.com&quot;&gt;Visto Apps&lt;/a&gt;. &lt;a href=&quot;https://vistoapps.com/apps.html&quot;&gt;More apps&lt;/a&gt;" data-ro="Făcută de &lt;a href=&quot;https://vistoapps.com/ro/&quot;&gt;Visto Apps&lt;/a&gt;. &lt;a href=&quot;https://vistoapps.com/ro/apps.html&quot;&gt;Alte aplicații&lt;/a&gt;">Făcută de <a href="https://vistoapps.com/ro/">Visto Apps</a>. <a href="https://vistoapps.com/ro/apps.html">Alte aplicații</a></p>
+            </div>
+        </div>
+    </footer>
+    <script src="/animations.js?v=20261213g" defer></script>
+</body>
+</html>

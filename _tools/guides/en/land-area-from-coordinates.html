@@ -1,0 +1,92 @@
+            <p class="guide-answer"><strong>Short answer:</strong> list the corners of the plot in order around the boundary, with coordinates in metres (a national grid such as Stereo 70, or UTM), and apply the shoelace formula: multiply each corner's X by the next corner's Y, subtract the reverse product, add everything up and halve it. Never use raw latitude and longitude for this: degrees are not metres. On iPhone, TopoXY does the sum for you from typed or imported corners.</p>
+
+            <nav class="guide-toc" aria-label="On this page">
+                <ol>
+                    <li><a href="#formula">The shoelace formula</a></li>
+                    <li><a href="#example">A worked example</a></li>
+                    <li><a href="#mistakes">Mistakes that skew the area</a></li>
+                    <li><a href="#iphone">On iPhone with TopoXY</a></li>
+                    <li><a href="#gps">Can you walk the boundary with GPS?</a></li>
+                    <li><a href="#faq">Questions</a></li>
+                </ol>
+            </nav>
+
+            <section id="formula">
+                <h2>The shoelace formula</h2>
+                <p>For a plot with corners 1, 2, 3 ... n, listed in order around the boundary, the area is:</p>
+                <p class="guide-formula">Area = ½ × | (X1·Y2 - X2·Y1) + (X2·Y3 - X3·Y2) + ... + (Xn·Y1 - X1·Yn) |</p>
+                <p>The last term closes the shape by going from the last corner back to the first. The result is in square metres when the coordinates are in metres. Divide by 10,000 for hectares.</p>
+                <ol class="guide-steps" data-howto="How to calculate land area from coordinates">
+                    <li><h3>Get the corner coordinates</h3><p>Take them from the survey or cadastral plan, which usually lists every corner point of the parcel with its X and Y.</p></li>
+                    <li><h3>Put them in order</h3><p>Go around the boundary, clockwise or counterclockwise, without skipping or crossing over.</p></li>
+                    <li><h3>Multiply across</h3><p>For each corner, multiply its X by the next corner's Y, and subtract the next corner's X times its own Y.</p></li>
+                    <li><h3>Add up and halve</h3><p>Add all the results, drop the minus sign if there is one, and divide by 2. That is the area in square metres.</p></li>
+                </ol>
+            </section>
+
+            <section id="example">
+                <h2>A worked example</h2>
+                <p>Four corners of a plot in Bucharest, in Stereo 70 (X is the northing, Y the easting, in metres):</p>
+                <ul>
+                    <li>P1: X 326700, Y 587500</li>
+                    <li>P2: X 326700, Y 587560</li>
+                    <li>P3: X 326740, Y 587555</li>
+                    <li>P4: X 326735, Y 587505</li>
+                </ul>
+                <p>Big numbers make the products unwieldy, so first subtract the same value from every corner (here X 326700 and Y 587500). Shifting the whole plot does not change its area. The corners become (0, 0), (0, 60), (40, 55) and (35, 5).</p>
+                <p class="guide-formula">(0·60 - 0·0) + (0·55 - 40·60) + (40·5 - 35·55) + (35·0 - 0·5)<br>= 0 - 2400 - 1725 + 0 = -4125<br>Area = 4125 / 2 = 2062.5 m² = 0.206 ha</p>
+                <p>The perimeter is the sum of the side lengths, each one the square root of ΔX² + ΔY². Here that gives about 185.9 m.</p>
+            </section>
+
+            <section id="mistakes">
+                <h2>Mistakes that skew the area</h2>
+                <ul>
+                    <li><strong>Corners out of order.</strong> Jumping across the plot makes the outline cross itself, and the formula subtracts part of the area.</li>
+                    <li><strong>Latitude and longitude used as metres.</strong> A degree of longitude is a different length at every latitude. Convert to a projected grid first (see <a href="/guides/lat-long-to-utm/">lat long to UTM</a>).</li>
+                    <li><strong>X and Y swapped on some rows.</strong> Romanian plans write X (north) first; many GIS files put easting first. Mixed rows give nonsense.</li>
+                    <li><strong>Two different grids.</strong> Corners from different systems, or from different UTM zones, cannot be mixed.</li>
+                </ul>
+            </section>
+
+            <section id="iphone">
+                <h2>On iPhone with TopoXY</h2>
+                <p>iPhone has no built-in tool for land area. The Measure app uses the camera for objects and rooms near you, not for a field. TopoXY works from coordinates instead:</p>
+                <ol class="guide-steps">
+                    <li><h3>Pick your grid</h3><p>Tap the country at the top of the screen and choose yours, for example Romania for Stereo 70, or Global UTM / MGRS.</p></li>
+                    <li><h3>Enter the corners</h3><p>In the Measure tab, open Points. Type the two coordinates of the first corner, tap the plus button for the next one, and repeat. Or tap Import file and pick a text file with two numbers per line, separated by a space, a tab or a comma.</p></li>
+                    <li><h3>Tap Area</h3><p>With at least three corners, tap Area. Perimeter works the same way; Distance and Bearing take two points.</p></li>
+                    <li><h3>Choose the unit</h3><p>Pick the area unit: square metres and hectares everywhere, plus the units used in your country (acres and square feet in the United Kingdom, for example). You can add your own local unit by giving its size in square metres.</p></li>
+                </ol>
+                <p>The result shows a <strong>Grid</strong> value and an <strong>Ellipsoidal</strong> value. Map projections stretch distances slightly: the grid value matches plans and cadastre in that system, the ellipsoidal one is the true size on the Earth model. The points also appear on a map, so you can see whether the outline looks right. Area, perimeter, distance and bearing are paid features in TopoXY.</p>
+            </section>
+
+            <section id="gps">
+                <h2>Can you walk the boundary with GPS?</h2>
+                <p>You can stand on each corner and read its position, but a phone's GPS is good to a few metres at best. On a small plot, a few metres at every corner changes the area noticeably. It is fine for a rough idea of a large field, not for a sale, a dispute or a building permit. For those, use the coordinates from the survey plan or hire a licensed surveyor.</p>
+            </section>
+
+            <section id="faq">
+                <h2>Questions</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>How do you calculate land area from coordinates?</summary>
+                        <p>List the corners in order around the boundary, in a grid measured in metres, and use the shoelace formula: sum each X times the next Y minus the next X times this Y, then halve the absolute value. The result is in square metres.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Can I calculate area from GPS latitude and longitude?</summary>
+                        <p>Not directly. Degrees are not a unit of length, so convert the points to a projected grid such as UTM or your national grid first, then use the formula.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>How many square metres are in a hectare?</summary>
+                        <p>10,000 square metres. An acre is about 4,047 square metres, so a hectare is about 2.47 acres.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Can I measure land area with my iPhone?</summary>
+                        <p>Not with the built-in apps. An app such as TopoXY computes the area from the corner coordinates you type or import, in the unit you choose.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Why does my result differ from the area on the land registry?</summary>
+                        <p>Check the order of the corners and that X and Y are not swapped. Small differences can come from rounding or from a grid versus true size difference; the registry value is the official one.</p>
+                    </details>
+                </div>
+            </section>

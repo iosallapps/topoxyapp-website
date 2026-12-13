@@ -1,0 +1,75 @@
+            <p class="guide-answer"><strong>Pe scurt:</strong> ia latitudinea și longitudinea punctului (din Google Maps, Apple Maps sau din GPS-ul telefonului), deschide <a href="/stereo-70-converter.html">convertorul Stereo 70</a> gratuit, schimbă direcția pe WGS 84 → Stereo 70, lipește cele două valori și apasă Convertește. Primești X (Nord) și Y (Est) în metri. Pe iPhone, TopoXY face același lucru dintr-o atingere pe hartă sau din locul în care stai.</p>
+
+            <nav class="guide-toc" aria-label="Pe această pagină">
+                <ol>
+                    <li><a href="#latlon">Ia latitudinea și longitudinea</a></li>
+                    <li><a href="#convert">Transformă gratuit în Stereo 70</a></li>
+                    <li><a href="#field">Poziția ta, pe teren</a></li>
+                    <li><a href="#accuracy">Cât de precis e rezultatul</a></li>
+                    <li><a href="#faq">Întrebări</a></li>
+                </ol>
+            </nav>
+
+            <section id="latlon">
+                <h2>Ia latitudinea și longitudinea</h2>
+                <ul>
+                    <li><strong>Google Maps:</strong> ține apăsat pe un loc de pe hartă care nu are nicio etichetă. Apare un reper roșu, iar coordonatele lui apar în caseta de căutare, de exemplu 44.4353, 26.098.</li>
+                    <li><strong>Apple Maps (Hărți):</strong> ține apăsat pe hartă până apare un reper, glisează în sus pe fișa lui până la Coordonate, apoi ține apăsat pe ele și atinge Copiați.</li>
+                    <li><strong>Locul în care stai:</strong> aplicația Busolă de pe iPhone îți arată coordonatele pe ecran. Vezi <a href="/guides/gps-coordinates-iphone/">cum afli coordonatele GPS pe iPhone</a>.</li>
+                </ul>
+                <p>Toate sunt în WGS 84, sistemul folosit de GPS, deci pot intra direct în convertor.</p>
+            </section>
+
+            <section id="convert">
+                <h2>Transformă gratuit în Stereo 70</h2>
+                <ol class="guide-steps" data-howto="Cum transformi coordonate GPS în Stereo 70">
+                    <li><h3>Deschide convertorul</h3><p>Deschide <a href="/stereo-70-converter.html">convertorul Stereo 70</a> gratuit de pe acest site.</p></li>
+                    <li><h3>Schimbă direcția</h3><p>Apasă WGS 84 → Stereo 70. Câmpurile devin latitudine și longitudine.</p></li>
+                    <li><h3>Lipește coordonatele</h3><p>Lipește „44.4353, 26.098” în primul câmp: se completează ambele valori. Sau scrie separat latitudinea și longitudinea, în grade zecimale.</p></li>
+                    <li><h3>Apasă Convertește</h3><p>Primești X (Nord) și Y (Est) în metri. Pentru exemplul de mai sus, cam X 326764, Y 587533.</p></li>
+                </ol>
+                <p>Pentru mai multe puncte, lipește o listă din Excel în caseta pentru listă, un punct pe rând, și apasă Convertește lista. Totul se calculează în browser.</p>
+            </section>
+
+            <section id="field">
+                <h2>Poziția ta, pe teren</h2>
+                <p>Când stai chiar în punct și ai nevoie de coordonatele lui Stereo 70, TopoXY pe iPhone te scapă de copiat:</p>
+                <ol class="guide-steps">
+                    <li><h3>Alege România</h3><p>Alege România la prima deschidere a aplicației TopoXY sau atinge țara din partea de sus a ecranului.</p></li>
+                    <li><h3>Ia poziția GPS</h3><p>În fila Conversie, atinge Locație. Așteaptă să se stabilizeze precizia, apoi atinge Folosește această poziție.</p></li>
+                    <li><h3>Convertește</h3><p>Cu Stereo 70 la În, atinge Conversie. Precizia GPS rămâne afișată lângă punct, iar punctul îl poți salva într-un proiect.</p></li>
+                </ol>
+                <p>Pentru un loc pe care îl vezi pe hartă, deschide fila Hartă și atinge-l: punctul plasat îți arată imediat latitudinea și longitudinea WGS 84, iar coordonatele Stereo 70 cu încă o atingere. Poziția GPS și coordonatele WGS 84 ale unui punct plasat sunt gratuite; conversiile sunt o funcție plătită.</p>
+            </section>
+
+            <section id="accuracy">
+                <h2>Cât de precis e rezultatul</h2>
+                <p>Se adună două lucruri. Transformarea din WGS 84 în Stereo 70 folosită aici, cea EPSG standard, fără grilă de corecție, are o precizie de circa 3 m. Poziția GPS a telefonului e bună la câțiva metri afară, și mai slabă lângă clădiri sau sub copaci.</p>
+                <div class="guide-note"><p>E suficient ca să găsești o parcelă sau să vezi cam unde e un punct, nu ca să trasezi un hotar. Pentru cadastru, referința este TransDatRO de la ANCPI și un topograf autorizat, cu aparatură de măsurare topografică.</p></div>
+            </section>
+
+            <section id="faq">
+                <h2>Întrebări</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Cum transform coordonatele din Google Maps în Stereo 70?</summary>
+                        <p>Copiază latitudinea și longitudinea din Google Maps, deschide convertorul Stereo 70 gratuit, alege WGS 84 → Stereo 70, lipește-le și apasă Convertește.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>WGS 84 e același lucru cu coordonatele GPS?</summary>
+                        <p>Da, în acest caz. Receptoarele GPS, telefoanele și Google Maps dau toate latitudine și longitudine în WGS 84.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Care este X și care este Y în rezultat?</summary>
+                        <p>X este coordonata Nord, iar Y coordonata Est, cum le scriu planurile românești. În București X e cam 327000, iar Y cam 587000.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Pot folosi rezultatul într-o documentație cadastrală?</summary>
+                        <p>Nu. Conversia are o precizie de circa 3 m, fără grila națională de corecție. Lucrările oficiale cer TransDatRO și un topograf autorizat.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Pot transforma o listă întreagă de puncte GPS?</summary>
+                        <p>Da. Lipește-le în caseta pentru listă a convertorului gratuit, un punct pe rând, și apasă Convertește lista. Rezultatul îl poți copia înapoi în Excel sau îl poți descărca în format CSV.</p>
+                    </details>
+                </div>
+            </section>

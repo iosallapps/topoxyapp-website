@@ -1,0 +1,92 @@
+            <p class="guide-answer"><strong>Pe scurt:</strong> scrie colțurile terenului în ordine, de jur împrejurul hotarului, cu coordonate în metri (un sistem național ca Stereo 70, sau UTM), și aplică formula lui Gauss: înmulțești X-ul fiecărui colț cu Y-ul colțului următor, scazi produsul invers, aduni totul și împarți la 2. Nu folosi direct latitudinea și longitudinea: gradele nu sunt metri. Pe iPhone, TopoXY face calculul din colțurile pe care le scrii sau le imporți.</p>
+
+            <nav class="guide-toc" aria-label="Pe această pagină">
+                <ol>
+                    <li><a href="#formula">Formula lui Gauss</a></li>
+                    <li><a href="#example">Un exemplu rezolvat</a></li>
+                    <li><a href="#mistakes">Greșeli care strică suprafața</a></li>
+                    <li><a href="#iphone">Pe iPhone cu TopoXY</a></li>
+                    <li><a href="#gps">Poți măsura terenul mergând cu GPS-ul?</a></li>
+                    <li><a href="#faq">Întrebări</a></li>
+                </ol>
+            </nav>
+
+            <section id="formula">
+                <h2>Formula lui Gauss</h2>
+                <p>Pentru un teren cu colțurile 1, 2, 3 ... n, luate în ordine pe contur, suprafața este:</p>
+                <p class="guide-formula">S = ½ × | (X1·Y2 - X2·Y1) + (X2·Y3 - X3·Y2) + ... + (Xn·Y1 - X1·Yn) |</p>
+                <p>Ultimul termen închide conturul, de la ultimul colț înapoi la primul. Rezultatul e în metri pătrați când coordonatele sunt în metri. Împarte la 10.000 ca să obții hectare.</p>
+                <ol class="guide-steps" data-howto="Cum calculezi suprafața unui teren din coordonate">
+                    <li><h3>Ia coordonatele colțurilor</h3><p>Le găsești pe planul de amplasament și delimitare sau pe planul cadastral, care are de obicei un tabel cu toate punctele de contur ale parcelei și coordonatele lor X și Y.</p></li>
+                    <li><h3>Pune-le în ordine</h3><p>Mergi pe contur, în sensul acelor de ceasornic sau invers, fără să sari peste un colț și fără să traversezi terenul.</p></li>
+                    <li><h3>Înmulțește în cruce</h3><p>Pentru fiecare colț, înmulțește X-ul lui cu Y-ul colțului următor și scade X-ul colțului următor înmulțit cu Y-ul lui.</p></li>
+                    <li><h3>Adună și împarte la 2</h3><p>Adună toate rezultatele, ignoră semnul minus dacă apare și împarte la 2. Asta e suprafața în metri pătrați.</p></li>
+                </ol>
+            </section>
+
+            <section id="example">
+                <h2>Un exemplu rezolvat</h2>
+                <p>Patru colțuri ale unui teren din București, în Stereo 70 (X este coordonata Nord, Y coordonata Est, în metri):</p>
+                <ul>
+                    <li>P1: X 326700, Y 587500</li>
+                    <li>P2: X 326700, Y 587560</li>
+                    <li>P3: X 326740, Y 587555</li>
+                    <li>P4: X 326735, Y 587505</li>
+                </ul>
+                <p>Numerele mari fac produsele greu de calculat, așa că scazi mai întâi aceeași valoare din toate colțurile (aici X 326700 și Y 587500). Dacă muți tot terenul, suprafața nu se schimbă. Colțurile devin (0, 0), (0, 60), (40, 55) și (35, 5).</p>
+                <p class="guide-formula">(0·60 - 0·0) + (0·55 - 40·60) + (40·5 - 35·55) + (35·0 - 0·5)<br>= 0 - 2400 - 1725 + 0 = -4125<br>S = 4125 / 2 = 2062,5 m² = 0,206 ha</p>
+                <p>Perimetrul e suma laturilor, fiecare egală cu rădăcina pătrată din ΔX² + ΔY². Aici iese aproximativ 185,9 m.</p>
+            </section>
+
+            <section id="mistakes">
+                <h2>Greșeli care strică suprafața</h2>
+                <ul>
+                    <li><strong>Colțuri în altă ordine.</strong> Dacă sari peste teren, conturul se intersectează cu el însuși, iar formula scade o parte din suprafață.</li>
+                    <li><strong>Latitudine și longitudine folosite ca metri.</strong> Un grad de longitudine are altă lungime la fiecare latitudine. Transformă mai întâi punctele într-un sistem proiectat (vezi <a href="/guides/lat-long-to-utm/">conversia în UTM</a>).</li>
+                    <li><strong>X și Y inversate pe unele rânduri.</strong> Planurile românești scriu întâi X (Nord); multe fișiere GIS pun întâi Est-ul. Rândurile amestecate dau un rezultat fără sens.</li>
+                    <li><strong>Două sisteme diferite.</strong> Colțuri din sisteme diferite sau din zone UTM diferite nu se pot amesteca.</li>
+                </ul>
+            </section>
+
+            <section id="iphone">
+                <h2>Pe iPhone cu TopoXY</h2>
+                <p>iPhone-ul nu are un instrument încorporat pentru suprafața unui teren. Aplicația de măsurare a telefonului folosește camera pentru obiecte și camere aflate aproape de tine, nu pentru un teren. TopoXY lucrează în schimb cu coordonate:</p>
+                <ol class="guide-steps">
+                    <li><h3>Alege sistemul</h3><p>Atinge țara din partea de sus a ecranului și alege-o pe a ta, de exemplu România pentru Stereo 70.</p></li>
+                    <li><h3>Introdu colțurile</h3><p>În fila Măsurare, deschide Puncte. Scrie cele două coordonate ale primului colț, atinge butonul plus pentru următorul și repetă. Sau atinge Importă fișier și alege un fișier text cu două numere pe rând, separate prin spațiu, tab sau virgulă.</p></li>
+                    <li><h3>Atinge Suprafață</h3><p>Cu cel puțin trei colțuri, atinge Suprafață. Perimetru merge la fel; Distanță și Orientare folosesc două puncte.</p></li>
+                    <li><h3>Alege unitatea</h3><p>Alege unitatea de suprafață: metri pătrați sau hectare. Poți adăuga și o unitate locală, de exemplu arul, dacă îi dai mărimea în metri pătrați.</p></li>
+                </ol>
+                <p>Rezultatul arată o valoare în <strong>Rețea</strong> și una <strong>Elipsoidal</strong>. Proiecțiile cartografice deformează ușor distanțele: valoarea din rețea corespunde planurilor și cadastrului în acel sistem, cea elipsoidală e dimensiunea reală pe modelul Pământului. Punctele apar și pe hartă, ca să vezi dacă conturul arată corect. Suprafața, perimetrul, distanța și orientarea sunt funcții plătite în TopoXY.</p>
+            </section>
+
+            <section id="gps">
+                <h2>Poți măsura terenul mergând cu GPS-ul?</h2>
+                <p>Poți sta în fiecare colț și să-i citești poziția, dar GPS-ul telefonului e bun la câțiva metri, în cel mai bun caz. Pe un teren mic, câțiva metri la fiecare colț schimbă vizibil suprafața. E suficient pentru o idee aproximativă despre o tarla mare, nu pentru o vânzare, un litigiu sau o autorizație de construire. Pentru acestea folosește coordonatele din documentația cadastrală sau apelează la un topograf autorizat.</p>
+            </section>
+
+            <section id="faq">
+                <h2>Întrebări</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Cum calculezi suprafața unui teren din coordonate?</summary>
+                        <p>Scrie colțurile în ordine pe contur, într-un sistem în metri, și folosește formula lui Gauss: aduni, pentru fiecare colț, X înmulțit cu Y-ul următor minus X-ul următor înmulțit cu Y, apoi împarți valoarea absolută la 2. Rezultatul e în metri pătrați.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Pot calcula suprafața din latitudine și longitudine?</summary>
+                        <p>Nu direct. Gradele nu sunt o unitate de lungime, așa că transformă mai întâi punctele într-un sistem proiectat, ca Stereo 70 sau UTM, apoi aplică formula.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Câți metri pătrați are un hectar?</summary>
+                        <p>10.000 de metri pătrați. Un ar are 100 de metri pătrați, deci un hectar are 100 de ari.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Pot măsura un teren cu telefonul?</summary>
+                        <p>Nu cu aplicațiile încorporate. O aplicație precum TopoXY calculează suprafața din coordonatele colțurilor pe care le scrii sau le imporți, în unitatea pe care o alegi.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>De ce îmi iese altă suprafață decât în cartea funciară?</summary>
+                        <p>Verifică ordinea colțurilor și ca X și Y să nu fie inversate. Diferențe mici pot veni din rotunjiri sau din diferența dintre valoarea în rețea și dimensiunea reală; valoarea din cartea funciară este cea oficială.</p>
+                    </details>
+                </div>
+            </section>

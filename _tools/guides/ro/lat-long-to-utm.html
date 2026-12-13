@@ -1,0 +1,86 @@
+            <p class="guide-answer"><strong>Pe scurt:</strong> UTM împarte globul în 60 de zone, fiecare lată de 6° de longitudine. Afli zona cu zona = parte întreagă((longitudine + 180) / 6) + 1, adaugi N sau S pentru emisferă, apoi proiectezi punctul ca să obții coordonatele Est și Nord, în metri. Proiecția are nevoie de un program, un GIS sau o aplicație ca TopoXY; zona o poți calcula de mână. Centrul Bucureștiului (44.4353, 26.098) e în zona 35N, Est 428214, Nord 4920618.</p>
+
+            <nav class="guide-toc" aria-label="Pe această pagină">
+                <ol>
+                    <li><a href="#what">Ce este o coordonată UTM</a></li>
+                    <li><a href="#zone">Află zona</a></li>
+                    <li><a href="#example">Un exemplu rezolvat</a></li>
+                    <li><a href="#back">Din UTM înapoi în latitudine și longitudine</a></li>
+                    <li><a href="#iphone">Pe iPhone cu TopoXY</a></li>
+                    <li><a href="#faq">Întrebări</a></li>
+                </ol>
+            </nav>
+
+            <section id="what">
+                <h2>Ce este o coordonată UTM</h2>
+                <p>Latitudinea și longitudinea sunt unghiuri. UTM (Universal Transverse Mercator) le transformă în coordonate plane, în metri, exact ce îți trebuie pentru distanțe, suprafețe și planuri. O coordonată UTM completă are patru părți:</p>
+                <ul>
+                    <li><strong>Numărul zonei,</strong> de la 1 la 60, fiecare acoperind 6° de longitudine.</li>
+                    <li><strong>Emisfera,</strong> N sau S.</li>
+                    <li><strong>Est (Easting),</strong> metri față de meridianul central al zonei, căruia i se dă valoarea 500000, ca valorile să rămână pozitive.</li>
+                    <li><strong>Nord (Northing),</strong> metri față de ecuator. În emisfera sudică, ecuatorul are valoarea 10000000.</li>
+                </ul>
+                <p>UTM acoperă latitudinile de la 80° S la 84° N. Mai departe se folosesc sisteme polare.</p>
+            </section>
+
+            <section id="zone">
+                <h2>Află zona</h2>
+                <ol class="guide-steps" data-howto="Cum transformi latitudinea și longitudinea în UTM">
+                    <li><h3>Scrie longitudinea în grade zecimale</h3><p>Vestul e negativ. Dacă ai grade, minute și secunde, transformă-le mai întâi (vezi <a href="/guides/dms-to-decimal-degrees/">grade, minute și secunde în grade zecimale</a>).</p></li>
+                    <li><h3>Calculează zona</h3><p>Adună 180 la longitudine, împarte la 6, păstrează doar partea întreagă și adună 1.</p></li>
+                    <li><h3>Notează emisfera</h3><p>N dacă latitudinea e pozitivă, S dacă e negativă.</p></li>
+                    <li><h3>Proiectează punctul</h3><p>Introdu latitudinea, longitudinea și zona într-un convertor ca să obții Est și Nord, în metri.</p></li>
+                </ol>
+                <p>Două excepții: sud-vestul Norvegiei folosește o zonă 32 lărgită, iar în jurul arhipelagului Svalbard zonele 32, 34 și 36 nu se folosesc. Un convertor bun le tratează pe amândouă singur.</p>
+            </section>
+
+            <section id="example">
+                <h2>Un exemplu rezolvat</h2>
+                <p>Centrul Bucureștiului: latitudine 44.4353, longitudine 26.098.</p>
+                <p class="guide-formula">zona = parte întreagă((26.098 + 180) / 6) + 1 = parte întreagă(34,35) + 1 = 35<br>latitudinea e pozitivă, deci emisfera e N<br>UTM: 35N  Est 428214  Nord 4920618</p>
+                <p>Valoarea Est e sub 500000 pentru că Bucureștiul e la vest de meridianul central al zonei 35, care trece pe la 27° E.</p>
+            </section>
+
+            <section id="back">
+                <h2>Din UTM înapoi în latitudine și longitudine</h2>
+                <p>Conversia inversă merge la fel, cu o condiție: ai nevoie de zonă și de emisferă. O pereche Est și Nord există o dată în fiecare zonă, așa că „428214, 4920618” fără „35N” poate fi în șaizeci de locuri. Păstrează mereu zona lângă numere.</p>
+                <div class="guide-note"><p>Nu orice UTM e WGS 84. Multe țări folosesc UTM pe propriul datum, de exemplu ETRS89 în Europa. Numerele arată la fel, dar pot diferi la nivel de metru, așa că verifică ce sistem folosește planul.</p></div>
+            </section>
+
+            <section id="iphone">
+                <h2>Pe iPhone cu TopoXY</h2>
+                <p>iPhone-ul nu are un convertor UTM încorporat. În TopoXY:</p>
+                <ol class="guide-steps">
+                    <li><h3>Alege UTM global / MGRS</h3><p>Atinge țara din partea de sus a ecranului și alege UTM global / MGRS. TopoXY alege zona după poziția ta. Dacă țara ta are propriul sistem sau propriul UTM, alege țara.</p></li>
+                    <li><h3>Introdu punctul</h3><p>În fila Conversie, cu WGS 84 la Din, scrie sau lipește latitudinea și longitudinea, în grade zecimale sau în grade, minute și secunde. Sau atinge Locație ca să folosești locul în care ești.</p></li>
+                    <li><h3>Atinge Conversie</h3><p>Primești coordonatele Est și Nord, plus referința MGRS a aceluiași punct.</p></li>
+                    <li><h3>Mai multe puncte deodată</h3><p>Treci la Listă de puncte ca să scrii sau să imporți o listă de puncte UTM și să le transformi pe toate în latitudine și longitudine.</p></li>
+                </ol>
+                <p>Atinge butonul de inversare dintre Din și În ca să treci din UTM înapoi în latitudine și longitudine. Conversiile rulează pe telefon, fără semnal. Din WGS 84 în UTM e doar o proiecție, așa că rezultatul e la fel de precis ca poziția introdusă. Conversiile sunt o funcție plătită în TopoXY.</p>
+            </section>
+
+            <section id="faq">
+                <h2>Întrebări</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Cum aflu în ce zonă UTM sunt?</summary>
+                        <p>Adună 180 la longitudinea ta în grade zecimale, împarte la 6, păstrează partea întreagă și adună 1. Apoi adaugă N pentru o latitudine pozitivă sau S pentru una negativă. România e în zonele 34N și 35N.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Pot face conversia în UTM în Excel?</summary>
+                        <p>Zona, da, cu =INT((longitudine+180)/6)+1. Est și Nord cer un șir lung de formule, așa că un convertor sau un GIS greșește mai rar.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Care e diferența dintre UTM și MGRS?</summary>
+                        <p>MGRS e UTM scris cu litere: zona, o literă pentru banda de latitudine și un cod pentru pătratul de 100 km, apoi cifre mai puține pentru Est și Nord. Descrie aceeași poziție.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>De ce îmi iese un Est negativ sau peste 1000000?</summary>
+                        <p>Punctul a fost proiectat în zona greșită. Valorile Est stau de obicei între aproximativ 160000 și 840000; valori mult în afara acestui interval înseamnă că zona nu se potrivește cu longitudinea.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Se folosește UTM pentru cadastru în România?</summary>
+                        <p>Nu. Cadastrul din România folosește Stereo 70. UTM e util pentru GIS, hărți și date internaționale; pentru planurile românești, vezi <a href="/guides/gps-to-stereo-70/">transformarea coordonatelor GPS în Stereo 70</a>.</p>
+                    </details>
+                </div>
+            </section>
