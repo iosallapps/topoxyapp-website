@@ -64,7 +64,7 @@ for p in pages + homes:
             try:
                 g = json.loads(m.group(1))
                 types = [n["@type"] for n in g["@graph"]]
-                need = {"BreadcrumbList"} | ({"Article", "FAQPage"} if p.parent.name not in ("guides", "ghiduri") else {"CollectionPage"})
+                need = {"BreadcrumbList"} | ({"Article", "FAQPage"} if p.parent.name not in ("guides", "ghiduri") else {"CollectionPage"}) | ({"HowTo"} if p.parent.name not in ("guides", "ghiduri") else set())
                 if not need <= set(types):
                     err(p, f"JSON-LD missing {need - set(types)}")
             except Exception as e:

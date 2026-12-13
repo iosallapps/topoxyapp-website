@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="it" data-lang-fixed="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-itunes-app" content="app-id=6758582908">
+    <title>Coordinate UTM: cosa sono e come convertirle</title>
+    <meta name="description" content="Coordinate UTM: cosa sono, come trovare la zona, leggere Est e Nord, convertire coordinate GPS WGS84 in UTM e tornare indietro, con un esempio.">
+    <meta name="author" content="Visto Apps">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://topoxyapp.com/it/guides/coordinate-utm/">
+    <link rel="alternate" hreflang="en" href="https://topoxyapp.com/guides/lat-long-to-utm/">
+    <link rel="alternate" hreflang="ro" href="https://topoxyapp.com/ro/ghiduri/conversie-coordonate-utm/">
+    <link rel="alternate" hreflang="de" href="https://topoxyapp.com/de/guides/utm-koordinaten-umrechnen/">
+    <link rel="alternate" hreflang="fr" href="https://topoxyapp.com/fr/guides/convertir-coordonnees-gps-utm/">
+    <link rel="alternate" hreflang="es" href="https://topoxyapp.com/es/guides/convertir-coordenadas-utm/">
+    <link rel="alternate" hreflang="it" href="https://topoxyapp.com/it/guides/coordinate-utm/">
+    <link rel="alternate" hreflang="pt-BR" href="https://topoxyapp.com/pt-br/guides/converter-coordenadas-utm/">
+    <link rel="alternate" hreflang="ja" href="https://topoxyapp.com/ja/guides/utm-zahyo/">
+    <link rel="alternate" hreflang="x-default" href="https://topoxyapp.com/guides/lat-long-to-utm/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TopoXY">
+    <meta property="og:title" content="Coordinate UTM: cosa sono e come convertirle">
+    <meta property="og:description" content="Coordinate UTM: cosa sono, come trovare la zona, leggere Est e Nord, convertire coordinate GPS WGS84 in UTM e tornare indietro, con un esempio.">
+    <meta property="og:url" content="https://topoxyapp.com/it/guides/coordinate-utm/">
+    <meta property="og:image" content="https://topoxyapp.com/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="L’app TopoXY su un iPhone.">
+    <meta property="og:locale" content="it_IT">
+    <meta property="og:locale:alternate" content="en_GB">
+    <meta property="og:locale:alternate" content="ro_RO">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Coordinate UTM: cosa sono e come convertirle">
+    <meta name="twitter:description" content="Coordinate UTM: cosa sono, come trovare la zona, leggere Est e Nord, convertire coordinate GPS WGS84 in UTM e tornare indietro, con un esempio.">
+    <meta name="twitter:image" content="https://topoxyapp.com/og-image.jpg">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta name="theme-color" content="#0d3e3e">
+    <link rel="preload" href="/assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/styles.css?v=20261213h">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://topoxyapp.com/it/guides/coordinate-utm/#article", "headline": "Coordinate UTM: come convertire latitudine e longitudine", "description": "Coordinate UTM: cosa sono, come trovare la zona, leggere Est e Nord, convertire coordinate GPS WGS84 in UTM e tornare indietro, con un esempio.", "inLanguage": "it", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "mainEntityOfPage": "https://topoxyapp.com/it/guides/coordinate-utm/", "image": "https://topoxyapp.com/og-image.jpg", "author": {"@id": "https://vistoapps.com/#org"}, "publisher": {"@id": "https://vistoapps.com/#org"}, "about": {"@type": "MobileApplication", "name": "TopoXY", "operatingSystem": "iOS", "applicationCategory": "UtilitiesApplication", "installUrl": "https://apps.apple.com/app/id6758582908", "url": "https://topoxyapp.com/"}}, {"@type": "HowTo", "@id": "https://topoxyapp.com/it/guides/coordinate-utm/#howto", "name": "Come convertire coordinate GPS in coordinate UTM", "inLanguage": "it", "step": [{"@type": "HowToStep", "position": 1, "name": "Scrivi la longitudine in gradi decimali", "text": "L’ovest è negativo. Se hai gradi, primi e secondi, convertili prima (vedi gradi primi secondi in decimali )."}, {"@type": "HowToStep", "position": 2, "name": "Calcola la zona", "text": "Somma 180 alla longitudine, dividi per 6, togli i decimali e aggiungi 1."}, {"@type": "HowToStep", "position": 3, "name": "Annota l’emisfero", "text": "N se la latitudine è positiva, S se è negativa."}, {"@type": "HowToStep", "position": 4, "name": "Proietta il punto", "text": "Inserisci latitudine, longitudine e zona in un convertitore per ottenere Est e Nord in metri."}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Come capisco in quale zona UTM mi trovo?", "acceptedAnswer": {"@type": "Answer", "text": "Somma 180 alla tua longitudine in gradi decimali, dividi per 6, togli i decimali e aggiungi 1. Poi aggiungi N per una latitudine positiva o S per una negativa."}}, {"@type": "Question", "name": "Posso convertire coordinate GPS in UTM con Excel?", "acceptedAnswer": {"@type": "Answer", "text": "La zona sì, con =INT((longitudine+180)/6)+1. Est e Nord richiedono una lunga serie di formule, quindi con un convertitore o un GIS si sbaglia meno."}}, {"@type": "Question", "name": "Che differenza c’è tra UTM e MGRS?", "acceptedAnswer": {"@type": "Answer", "text": "L’MGRS è l’UTM scritto con le lettere: la zona, una lettera della fascia di latitudine e un codice del quadrato di 100 km, poi cifre di Est e Nord più corte. Descrive la stessa posizione."}}, {"@type": "Question", "name": "Perché il mio Est UTM è negativo o superiore a 1000000?", "acceptedAnswer": {"@type": "Answer", "text": "Il punto è stato proiettato nella zona sbagliata. L’Est resta di norma tra circa 160000 e 840000; valori molto fuori da questo intervallo significano che la zona non corrisponde alla longitudine."}}, {"@type": "Question", "name": "L’UTM è abbastanza preciso per i rilievi topografici?", "acceptedAnswer": {"@type": "Answer", "text": "La proiezione è esatta; la precisione dipende dalle coordinate che inserisci. Il GPS del telefono è preciso entro pochi metri, quindi per i confini usa il sistema e i dati richiesti dal tuo catasto nazionale."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "TopoXY", "item": "https://topoxyapp.com/"}, {"@type": "ListItem", "position": 2, "name": "Guide", "item": "https://topoxyapp.com/it/guides/"}, {"@type": "ListItem", "position": 3, "name": "Coordinate UTM: come convertire latitudine e longitudine", "item": "https://topoxyapp.com/it/guides/coordinate-utm/"}]}, {"@type": "Organization", "@id": "https://vistoapps.com/#org", "name": "Visto Apps", "url": "https://vistoapps.com"}]}</script>
+</head>
+<body>
+    <div class="animated-bg" aria-hidden="true">
+    </div>
+
+    <a href="#main" class="skip-link">Vai al contenuto principale</a>
+
+    <header>
+        <div class="container">
+            <a href="/" class="logo"><img src="/img/icon.webp" alt="" width="38" height="38">TopoXY</a>
+            <button class="mobile-menu-btn" aria-label="Apri o chiudi il menu" aria-expanded="false">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <nav aria-label="Principale">
+            <ul class="nav-links">
+                <li><a href="/#features">Funzioni</a></li>
+                <li><a href="/stereo-70-converter.html">Convertitore</a></li>
+                <li><a href="/it/guides/" data-guides>Guide</a></li>
+                <li><a href="/#countries">Paesi</a></li>
+                <li><a href="/#faq">FAQ</a></li>
+                <li><a href="/about.html">Chi siamo</a></li>
+                <li><a href="/privacy.html">Privacy</a></li>
+                <li><a href="/terms.html">Termini</a></li>
+                <li><a href="/support.html">Assistenza</a></li>
+            </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <article class="legal-page guide">
+            <nav class="crumbs" aria-label="Percorso di navigazione"><ol><li><a href="/">TopoXY</a></li><li><a href="/it/guides/">Guide</a></li><li aria-current="page">Coordinate UTM: come convertire latitudine e longitudine</li></ol></nav>
+            <h1>Coordinate UTM: come convertire latitudine e longitudine</h1>
+            <p class="last-updated">Aggiornato il <time datetime="2026-12-13">13 dicembre 2026</time></p>
+            <nav class="guide-langs" aria-label="Lingue"><span>Anche in</span><ul><li><a href="/guides/lat-long-to-utm/" hreflang="en" lang="en">English</a></li><li><a href="/ro/ghiduri/conversie-coordonate-utm/" hreflang="ro" lang="ro">Română</a></li><li><a href="/de/guides/utm-koordinaten-umrechnen/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/guides/convertir-coordonnees-gps-utm/" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/guides/convertir-coordenadas-utm/" hreflang="es" lang="es">Español</a></li><li><a href="/pt-br/guides/converter-coordenadas-utm/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/ja/guides/utm-zahyo/" hreflang="ja" lang="ja">日本語</a></li></ul></nav>
+<p class="guide-answer"><strong>In breve:</strong> l’UTM divide il mondo in 60 zone, ognuna larga 6° di longitudine. Trova la zona con zona = INT((longitudine + 180) / 6) + 1, dove INT è la parte intera, aggiungi N o S per l’emisfero, poi proietta il punto per ottenere le coordinate UTM Est e Nord in metri. La proiezione vera e propria richiede un software, un GIS o un’app come TopoXY; la zona puoi calcolarla a mano. Bucarest (44,4353; 26,098) è nella zona 35N, Est 428214, Nord 4920618.</p>
+
+            <nav class="guide-toc" aria-label="In questa pagina">
+                <ol>
+                    <li><a href="#what">Cosa sono le coordinate UTM</a></li>
+                    <li><a href="#zone">Trova la zona</a></li>
+                    <li><a href="#example">Un esempio svolto</a></li>
+                    <li><a href="#back">Da UTM a latitudine e longitudine</a></li>
+                    <li><a href="#iphone">Su iPhone con TopoXY</a></li>
+                    <li><a href="#faq">Domande</a></li>
+                </ol>
+            </nav>
+
+            <section id="what">
+                <h2>Cosa sono le coordinate UTM</h2>
+                <p>Latitudine e longitudine sono angoli. L’UTM (Universal Transverse Mercator) le trasforma in coordinate piane in metri, quelle che servono per distanze, superfici e planimetrie. Una coordinata UTM completa ha quattro parti:</p>
+                <ul>
+                    <li><strong>Numero di zona,</strong> da 1 a 60, ciascuna ampia 6° di longitudine.</li>
+                    <li><strong>Emisfero,</strong> N o S.</li>
+                    <li><strong>Est,</strong> i metri dal meridiano centrale della zona, a cui si assegna il valore 500000 perché l’Est resti positivo.</li>
+                    <li><strong>Nord,</strong> i metri dall’equatore. Nell’emisfero sud l’equatore vale 10000000.</li>
+                </ul>
+                <p>L’UTM copre le latitudini da 80° S a 84° N. Oltre, subentrano i sistemi polari.</p>
+            </section>
+
+            <section id="zone">
+                <h2>Trova la zona</h2>
+                <ol class="guide-steps" data-howto="Come convertire coordinate GPS in coordinate UTM">
+                    <li><h3>Scrivi la longitudine in gradi decimali</h3><p>L’ovest è negativo. Se hai gradi, primi e secondi, convertili prima (vedi <a href="/it/guides/gradi-primi-secondi-in-decimali/">gradi primi secondi in decimali</a>).</p></li>
+                    <li><h3>Calcola la zona</h3><p>Somma 180 alla longitudine, dividi per 6, togli i decimali e aggiungi 1.</p></li>
+                    <li><h3>Annota l’emisfero</h3><p>N se la latitudine è positiva, S se è negativa.</p></li>
+                    <li><h3>Proietta il punto</h3><p>Inserisci latitudine, longitudine e zona in un convertitore per ottenere Est e Nord in metri.</p></li>
+                </ol>
+                <p>Due eccezioni: la Norvegia sudoccidentale usa una zona 32 allargata, e intorno alle Svalbard le zone 32, 34 e 36 non si usano. I buoni convertitori gestiscono entrambi i casi per te.</p>
+            </section>
+
+            <section id="example">
+                <h2>Un esempio svolto</h2>
+                <p>Centro di Bucarest: latitudine 44,4353, longitudine 26,098.</p>
+                <p class="guide-formula">zona = INT((26,098 + 180) / 6) + 1 = INT(34,35) + 1 = 35<br>la latitudine è positiva, quindi l’emisfero è N<br>UTM: 35N  E 428214  N 4920618</p>
+                <p>L’Est è sotto 500000 perché Bucarest si trova a ovest del meridiano centrale della zona 35, che passa per 27° E.</p>
+            </section>
+
+            <section id="back">
+                <h2>Da UTM a latitudine e longitudine</h2>
+                <p>La conversione inversa funziona allo stesso modo, con un’attenzione: ti servono la zona e l’emisfero. Una coppia Est e Nord da sola esiste una volta in ogni zona, quindi «428214, 4920618» senza «35N» potrebbe trovarsi in sessanta posti. Tieni sempre la zona insieme ai numeri.</p>
+                <div class="guide-note"><p>Non tutte le coordinate UTM sono in WGS 84. Molti Paesi usano l’UTM sul proprio datum, come ETRS89 in Europa. I numeri sembrano uguali ma possono differire a livello di metro, quindi controlla quale usa una planimetria.</p></div>
+            </section>
+
+            <section id="iphone">
+                <h2>Su iPhone con TopoXY</h2>
+                <p>L’iPhone non ha un convertitore UTM integrato. In TopoXY:</p>
+                <ol class="guide-steps">
+                    <li><h3>Scegli UTM globale / MGRS</h3><p>Tocca il Paese in alto nello schermo e scegli UTM globale / MGRS. TopoXY sceglie la zona in base alla tua posizione. Se il tuo Paese ha un proprio sistema di coordinate o un proprio UTM, scegli invece il Paese.</p></li>
+                    <li><h3>Inserisci il punto</h3><p>Nella scheda Converti, con WGS 84 sotto «Da», scrivi o incolla latitudine e longitudine, in gradi decimali o in gradi, primi e secondi. Oppure tocca «Posizione» per usare il punto in cui ti trovi.</p></li>
+                    <li><h3>Tocca Converti</h3><p>Ottieni Est e Nord, e il riferimento MGRS dello stesso punto.</p></li>
+                    <li><h3>Tanti punti insieme</h3><p>Passa a Elenco punti per scrivere o importare un elenco di punti UTM e convertirli tutti in latitudine e longitudine.</p></li>
+                </ol>
+                <p>Tocca il pulsante di inversione tra «Da» e «A» per tornare da UTM a latitudine e longitudine. Le conversioni avvengono sul telefono, senza rete. Da WGS 84 a UTM è solo una proiezione, quindi il risultato è preciso quanto la posizione che inserisci. Le conversioni sono una funzione a pagamento di TopoXY.</p>
+            </section>
+
+            <section id="faq">
+                <h2>Domande</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Come capisco in quale zona UTM mi trovo?</summary>
+                        <p>Somma 180 alla tua longitudine in gradi decimali, dividi per 6, togli i decimali e aggiungi 1. Poi aggiungi N per una latitudine positiva o S per una negativa.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Posso convertire coordinate GPS in UTM con Excel?</summary>
+                        <p>La zona sì, con =INT((longitudine+180)/6)+1. Est e Nord richiedono una lunga serie di formule, quindi con un convertitore o un GIS si sbaglia meno.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Che differenza c’è tra UTM e MGRS?</summary>
+                        <p>L’MGRS è l’UTM scritto con le lettere: la zona, una lettera della fascia di latitudine e un codice del quadrato di 100 km, poi cifre di Est e Nord più corte. Descrive la stessa posizione.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Perché il mio Est UTM è negativo o superiore a 1000000?</summary>
+                        <p>Il punto è stato proiettato nella zona sbagliata. L’Est resta di norma tra circa 160000 e 840000; valori molto fuori da questo intervallo significano che la zona non corrisponde alla longitudine.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>L’UTM è abbastanza preciso per i rilievi topografici?</summary>
+                        <p>La proiezione è esatta; la precisione dipende dalle coordinate che inserisci. Il GPS del telefono è preciso entro pochi metri, quindi per i confini usa il sistema e i dati richiesti dal tuo catasto nazionale.</p>
+                    </details>
+                </div>
+            </section>
+
+            <section class="guide-cta" aria-labelledby="cta-title">
+                <h2 id="cta-title">Coordinate sul campo, <em>sul tuo iPhone.</em></h2>
+                <p>TopoXY converte e misura coordinate sul tuo iPhone, senza account. Download gratuito.</p>
+                <a class="btn-glow" href="https://apps.apple.com/app/apple-store/id6758582908?pt=127986706&amp;ct=g-utm-it&amp;mt=8" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5C17.88 20.74 17 21.95 15.66 21.97C14.32 22 13.89 21.18 12.37 21.18C10.84 21.18 10.37 21.95 9.1 22C7.79 22.05 6.8 20.68 5.96 19.47C4.25 17 2.94 12.45 4.7 9.39C5.57 7.87 7.13 6.91 8.82 6.88C10.1 6.86 11.32 7.75 12.11 7.75C12.89 7.75 14.37 6.68 15.92 6.84C16.57 6.87 18.39 7.1 19.56 8.82C19.47 8.88 17.39 10.1 17.41 12.63C17.44 15.65 20.06 16.66 20.09 16.67C20.06 16.74 19.67 18.11 18.71 19.5ZM13 3.5C13.73 2.67 14.94 2.04 15.94 2C16.07 3.17 15.6 4.35 14.9 5.19C14.21 6.04 13.07 6.7 11.95 6.61C11.8 5.46 12.36 4.26 13 3.5Z"/></svg><span>Scarica su App Store</span></a>
+            </section>
+            <section class="guide-related" aria-labelledby="more-title">
+                <h2 id="more-title">Altre guide</h2>
+            <div class="guide-cards">
+                <a class="guide-card" href="/it/guides/gradi-primi-secondi-in-decimali/"><h3>Come convertire gradi primi secondi in decimali</h3><p>La formula nei due sensi, un esempio svolto e dove va il segno meno.</p><span class="guide-more" aria-hidden="true">Leggi la guida</span></a>
+                <a class="guide-card" href="/it/guides/coordinate-gps-iphone/"><h3>Come trovare le coordinate GPS su iPhone</h3><p>Bussola e Mappe mostrano gratis latitudine e longitudine. Ecco dove, e quanto puoi fidarti.</p><span class="guide-more" aria-hidden="true">Leggi la guida</span></a>
+                <a class="guide-card" href="/it/guides/altitudine-iphone/"><h3>Come vedere l’altitudine su iPhone</h3><p>La tua altitudine nell’app Bussola, la quota di qualsiasi luogo sulla mappa e quanto è precisa ciascuna.</p><span class="guide-more" aria-hidden="true">Leggi la guida</span></a>
+            </div>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TopoXY</h3>
+                    <p>Conversione di coordinate per i sistemi nazionali e UTM.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Prodotto</h4>
+                    <ul>
+                        <li><a href="/#features">Funzioni</a></li>
+                        <li><a href="/stereo-70-converter.html">Convertitore Stereo 70</a></li>
+                        <li><a href="/it/guides/" data-guides>Guide</a></li>
+                        <li><a href="/#faq">FAQ</a></li>
+                        <li><a href="/about.html">Chi siamo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Note legali</h4>
+                    <ul>
+                        <li><a href="/privacy.html">Informativa sulla privacy</a></li>
+                        <li><a href="/terms.html">Termini di servizio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Assistenza</h4>
+                    <ul>
+                        <li><a href="/support.html">Centro assistenza</a></li>
+                        <li><a href="mailto:iosallapps@gmail.com">iosallapps@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Visto Apps, il marchio di Darius Cirjan. Tutti i diritti riservati.</p>
+                <p>Realizzato da <a href="https://vistoapps.com">Visto Apps</a>. <a href="https://vistoapps.com/apps.html">Altre app</a></p>
+            </div>
+        </div>
+    </footer>
+    <script src="/animations.js?v=20261213h" defer></script>
+</body>
+</html>

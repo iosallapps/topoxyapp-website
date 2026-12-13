@@ -1,0 +1,77 @@
+{
+  "ui": {
+    "skip": "メインコンテンツへスキップ",
+    "updated": "更新日",
+    "date": "2026年12月13日",
+    "cta_h2": "現場の座標を、<em>iPhoneで。</em>",
+    "cta_lede": "TopoXYはiPhoneで座標を変換・計測できるアプリです。アカウント登録は不要で、ダウンロードは無料です。",
+    "download": "App Storeからダウンロード",
+    "more_guides": "ほかのガイド",
+    "read_guide": "ガイドを読む",
+    "crumb_guides": "ガイド",
+    "crumb_aria": "パンくずリスト",
+    "langs_label": "他の言語",
+    "langs_aria": "言語",
+    "nav": "ガイド",
+    "og_alt": "iPhoneに表示されたTopoXYアプリ。"
+  },
+  "chrome": {
+    "Features": "機能",
+    "Converter": "変換ツール",
+    "Guides": "ガイド",
+    "Countries": "対応国",
+    "FAQ": "よくある質問",
+    "About": "概要",
+    "Privacy": "プライバシー",
+    "Terms": "利用規約",
+    "Support": "サポート",
+    "Toggle menu": "メニューを開閉",
+    "Main": "メイン",
+    "Product": "製品",
+    "Stereo 70 converter": "Stereo 70変換ツール",
+    "Legal": "法的情報",
+    "Privacy Policy": "プライバシーポリシー",
+    "Terms of Service": "利用規約",
+    "Help Center": "ヘルプセンター",
+    "Made by": "制作",
+    "More apps": "ほかのアプリ",
+    "© 2026 Visto Apps, the brand of Darius Cirjan. All rights reserved.": "© 2026 Visto Apps（Darius Cirjanのブランド）。All rights reserved.",
+    "Coordinate conversion for six EU national grids.": "各国の座標系とUTMに対応した座標変換。"
+  },
+  "index": {
+    "title": "TopoXYガイド：iPhoneの緯度経度、標高、UTM座標",
+    "desc": "iPhoneで緯度経度や標高を調べる方法、UTM座標の見方と変換、度分秒と10進数の変換を、手順を追って解説します。",
+    "h1": "座標と現場作業のガイド",
+    "lede": "座標についてよく検索される疑問に、手順を追ってわかりやすく答えます。各ガイドでは、まずiPhoneや無料ツールでできることを紹介し、そのうえでTopoXYを使った現場でのやり方を説明します。"
+  },
+  "guides": {
+    "gps-coordinates-iphone": {
+      "slug": "iphone-ido-keido",
+      "title": "iPhoneで緯度経度（現在地の座標）を表示する方法",
+      "desc": "iPhoneの「コンパス」と「マップ」で現在地や好きな場所の緯度経度を表示してコピーする方法と、位置の精度を確かめるポイントを解説します。",
+      "h1": "iPhoneで緯度経度を表示する方法",
+      "card": "「コンパス」と「マップ」なら無料で緯度経度がわかります。表示場所と、どこまで信頼できるかを解説します。"
+    },
+    "elevation-iphone": {
+      "slug": "iphone-hyoko",
+      "title": "iPhoneで標高を調べる方法と精度",
+      "desc": "iPhoneの「コンパス」で現在地の標高を調べる方法、地図上の任意の地点の標高の読み方、GPSの高さが位置より不正確な理由を解説します。",
+      "h1": "iPhoneで標高を調べる方法",
+      "card": "「コンパス」で見る現在地の標高、地図上の任意の場所の標高、それぞれの精度を解説します。"
+    },
+    "lat-long-to-utm": {
+      "slug": "utm-zahyo",
+      "title": "UTM座標とは？見方と緯度経度からの変換方法",
+      "desc": "UTM座標の見方と、緯度経度からUTM座標への変換方法を解説。ゾーンの求め方、東距と北距、計算例、逆変換、MGRSとの違いまで。",
+      "h1": "UTM座標の見方と緯度経度からの変換方法",
+      "card": "UTMのゾーンを求め、東距と北距を読み、逆方向にも変換します。"
+    },
+    "dms-to-decimal-degrees": {
+      "slug": "dofunbyo-10shinsu",
+      "title": "度分秒を10進数に変換する方法（緯度経度）",
+      "desc": "緯度経度の度分秒を10進数に変換する方法と、その逆の計算を解説。計算式、計算例、エクセルの式、マイナス記号の付け方まで。",
+      "h1": "度分秒を10進数に変換する方法",
+      "card": "両方向の計算式、計算例、マイナス記号をどこに付けるかを解説します。"
+    }
+  }
+}

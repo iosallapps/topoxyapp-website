@@ -1,0 +1,86 @@
+            <p class="guide-answer"><strong>En bref :</strong> l’UTM découpe le monde en 60 fuseaux, larges chacun de 6° de longitude. Trouvez le fuseau avec fuseau = ent((longitude + 180) / 6) + 1, où ent est la partie entière, ajoutez N ou S pour l’hémisphère, puis projetez le point pour obtenir une coordonnée Est et une coordonnée Nord en mètres. La projection elle-même demande un logiciel, un SIG ou une app comme TopoXY ; le fuseau, vous pouvez le calculer à la main. Bucarest (44,4353 ; 26,098) se trouve dans le fuseau 35N, Est 428214, Nord 4920618.</p>
+
+            <nav class="guide-toc" aria-label="Sur cette page">
+                <ol>
+                    <li><a href="#what">Ce que sont des coordonnées UTM</a></li>
+                    <li><a href="#zone">Trouver le fuseau</a></li>
+                    <li><a href="#example">Un exemple détaillé</a></li>
+                    <li><a href="#back">De l’UTM vers la latitude et la longitude</a></li>
+                    <li><a href="#iphone">Sur iPhone avec TopoXY</a></li>
+                    <li><a href="#faq">Questions</a></li>
+                </ol>
+            </nav>
+
+            <section id="what">
+                <h2>Ce que sont des coordonnées UTM</h2>
+                <p>La latitude et la longitude sont des angles. L’UTM (Universal Transverse Mercator) les transforme en coordonnées planes en mètres, ce qu’il vous faut pour des distances, des surfaces et des plans. Une coordonnée UTM complète a quatre parties :</p>
+                <ul>
+                    <li><strong>Le numéro de fuseau,</strong> de 1 à 60, chaque fuseau couvrant 6° de longitude.</li>
+                    <li><strong>L’hémisphère,</strong> N ou S.</li>
+                    <li><strong>L’Est,</strong> en mètres depuis le méridien central du fuseau, auquel on donne la valeur 500000 pour que l’Est reste positif.</li>
+                    <li><strong>Le Nord,</strong> en mètres depuis l’équateur. Dans l’hémisphère sud, l’équateur vaut 10000000.</li>
+                </ul>
+                <p>L’UTM couvre les latitudes de 80° S à 84° N. Au-delà, des systèmes polaires prennent le relais.</p>
+            </section>
+
+            <section id="zone">
+                <h2>Trouver le fuseau</h2>
+                <ol class="guide-steps" data-howto="Comment convertir des coordonnées GPS en UTM">
+                    <li><h3>Écrivez la longitude en degrés décimaux</h3><p>L’ouest est négatif. Si vous avez des degrés, minutes et secondes, convertissez-les d’abord (voir <a href="/guides/dms-to-decimal-degrees/">degrés minutes secondes en décimal</a>).</p></li>
+                    <li><h3>Calculez le fuseau</h3><p>Ajoutez 180 à la longitude, divisez par 6, supprimez les décimales et ajoutez 1.</p></li>
+                    <li><h3>Notez l’hémisphère</h3><p>N si la latitude est positive, S si elle est négative.</p></li>
+                    <li><h3>Projetez le point</h3><p>Saisissez la latitude, la longitude et le fuseau dans un convertisseur pour obtenir l’Est et le Nord en mètres.</p></li>
+                </ol>
+                <p>Deux exceptions : le sud-ouest de la Norvège utilise un fuseau 32 élargi, et autour du Svalbard les fuseaux 32, 34 et 36 ne sont pas utilisés. Un bon convertisseur gère les deux pour vous.</p>
+            </section>
+
+            <section id="example">
+                <h2>Un exemple détaillé</h2>
+                <p>Le centre de Bucarest : latitude 44,4353, longitude 26,098.</p>
+                <p class="guide-formula">fuseau = ent((26,098 + 180) / 6) + 1 = ent(34,35) + 1 = 35<br>la latitude est positive, donc l’hémisphère est N<br>UTM : 35N  E 428214  N 4920618</p>
+                <p>L’Est est inférieur à 500000 parce que Bucarest se trouve à l’ouest du méridien central du fuseau 35, qui passe par 27° E.</p>
+            </section>
+
+            <section id="back">
+                <h2>De l’UTM vers la latitude et la longitude</h2>
+                <p>La conversion inverse fonctionne de la même façon, à une condition : il vous faut le fuseau et l’hémisphère. Un couple Est et Nord seul existe une fois dans chaque fuseau, donc « 428214, 4920618 » sans « 35N » peut désigner soixante endroits. Gardez toujours le fuseau avec les chiffres.</p>
+                <div class="guide-note"><p>Toutes les coordonnées UTM ne sont pas en WGS 84. Beaucoup de pays utilisent l’UTM sur leur propre système géodésique, comme ETRS89 en Europe. Les chiffres se ressemblent mais peuvent différer au niveau du mètre : vérifiez lequel utilise un plan.</p></div>
+            </section>
+
+            <section id="iphone">
+                <h2>Sur iPhone avec TopoXY</h2>
+                <p>L’iPhone n’a pas de convertisseur UTM intégré. Dans TopoXY :</p>
+                <ol class="guide-steps">
+                    <li><h3>Choisissez UTM / MGRS mondial</h3><p>Touchez le pays en haut de l’écran et choisissez UTM / MGRS mondial. TopoXY déduit le fuseau de votre position. Si votre pays a son propre système de coordonnées ou son propre UTM, choisissez plutôt le pays.</p></li>
+                    <li><h3>Saisissez le point</h3><p>Dans l’onglet Convertir, avec WGS 84 sous « De », saisissez ou collez la latitude et la longitude, en degrés décimaux ou en degrés, minutes et secondes. Ou touchez « Position » pour utiliser l’endroit où vous êtes.</p></li>
+                    <li><h3>Touchez Convertir</h3><p>Vous obtenez l’Est et le Nord, ainsi que la référence MGRS du même point.</p></li>
+                    <li><h3>Plusieurs points à la fois</h3><p>Passez en Liste de points pour saisir ou importer une liste de points UTM et les convertir tous en latitude et longitude.</p></li>
+                </ol>
+                <p>Touchez le bouton d’inversion entre « De » et « Vers » pour repasser de l’UTM à la latitude et la longitude. Les conversions se font sur le téléphone, sans réseau. Le passage de WGS 84 à l’UTM n’est qu’une projection : le résultat est aussi précis que la position que vous saisissez. Les conversions sont une fonction payante de TopoXY.</p>
+            </section>
+
+            <section id="faq">
+                <h2>Questions</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Comment savoir dans quel fuseau UTM je me trouve ?</summary>
+                        <p>Ajoutez 180 à votre longitude en degrés décimaux, divisez par 6, supprimez les décimales et ajoutez 1. Ajoutez ensuite N pour une latitude positive ou S pour une latitude négative.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Peut-on convertir des coordonnées GPS en UTM dans Excel ?</summary>
+                        <p>Le fuseau, oui, avec =ENT((longitude+180)/6)+1. L’Est et le Nord demandent une longue série de formules : un convertisseur ou un SIG laisse moins de place à l’erreur.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Quelle différence entre UTM et MGRS ?</summary>
+                        <p>Le MGRS, c’est l’UTM écrit avec des lettres : le fuseau, une lettre de bande de latitude et un code de carré de 100 km, puis des chiffres Est et Nord plus courts. Il décrit la même position.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Pourquoi ma coordonnée Est UTM est-elle négative ou supérieure à 1000000 ?</summary>
+                        <p>Le point a été projeté dans le mauvais fuseau. L’Est reste normalement entre environ 160000 et 840000 ; des valeurs très en dehors signifient que le fuseau ne correspond pas à la longitude.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>L’UTM est-il assez précis pour la topographie ?</summary>
+                        <p>La projection est exacte ; la précision dépend des coordonnées que vous saisissez. Le GPS d’un téléphone est juste à quelques mètres près : pour des limites de propriété, utilisez le système et les données qu’exige votre cadastre national.</p>
+                    </details>
+                </div>
+            </section>

@@ -1,0 +1,77 @@
+{
+  "ui": {
+    "skip": "Saltar al contenido principal",
+    "updated": "Actualizado el",
+    "date": "13 de diciembre de 2026",
+    "cta_h2": "Coordenadas en el campo, <em>en tu iPhone.</em>",
+    "cta_lede": "TopoXY convierte y mide coordenadas en tu iPhone, sin cuenta. Descarga gratuita.",
+    "download": "Descargar en el App Store",
+    "more_guides": "Más guías",
+    "read_guide": "Leer la guía",
+    "crumb_guides": "Guías",
+    "crumb_aria": "Ruta de navegación",
+    "langs_label": "También en",
+    "langs_aria": "Idiomas",
+    "nav": "Guías",
+    "og_alt": "La app TopoXY en un iPhone."
+  },
+  "chrome": {
+    "Features": "Funciones",
+    "Converter": "Conversor",
+    "Guides": "Guías",
+    "Countries": "Países",
+    "FAQ": "FAQ",
+    "About": "Acerca de",
+    "Privacy": "Privacidad",
+    "Terms": "Condiciones",
+    "Support": "Soporte",
+    "Toggle menu": "Abrir o cerrar el menú",
+    "Main": "Principal",
+    "Product": "Producto",
+    "Stereo 70 converter": "Conversor Stereo 70",
+    "Legal": "Legal",
+    "Privacy Policy": "Política de privacidad",
+    "Terms of Service": "Condiciones del servicio",
+    "Help Center": "Centro de ayuda",
+    "Made by": "Creado por",
+    "More apps": "Más apps",
+    "© 2026 Visto Apps, the brand of Darius Cirjan. All rights reserved.": "© 2026 Visto Apps, la marca de Darius Cirjan. Todos los derechos reservados.",
+    "Coordinate conversion for six EU national grids.": "Conversión de coordenadas para sistemas nacionales y UTM."
+  },
+  "index": {
+    "title": "Guías TopoXY: coordenadas GPS, altitud, UTM",
+    "desc": "Guías paso a paso: coordenadas GPS en el iPhone, altitud, convertir coordenadas UTM a latitud y longitud, y grados minutos y segundos a decimales.",
+    "h1": "Guías de coordenadas y de campo",
+    "lede": "Respuestas claras, paso a paso, a las dudas sobre coordenadas, altitud y UTM que más se buscan. Cada guía empieza por lo que ya hace tu iPhone o una herramienta gratuita y después muestra cómo lo hace TopoXY en el campo."
+  },
+  "guides": {
+    "gps-coordinates-iphone": {
+      "slug": "coordenadas-gps-iphone",
+      "title": "Coordenadas GPS en el iPhone: cómo verlas",
+      "desc": "Mira tus coordenadas GPS en el iPhone con Brújula y Mapas, cópialas y comprueba qué precisión tiene la posición antes de fiarte de ella.",
+      "h1": "Cómo ver las coordenadas GPS en el iPhone",
+      "card": "Brújula y Mapas te muestran gratis tu latitud y longitud. Aquí ves dónde y cuánto puedes fiarte de ellas."
+    },
+    "elevation-iphone": {
+      "slug": "altitud-iphone",
+      "title": "Altitud en el iPhone: cómo verla con Brújula",
+      "desc": "Ver la altitud en el iPhone con la app Brújula, consultar la de cualquier punto del mapa y entender por qué la altura GPS es menos exacta.",
+      "h1": "Cómo ver la altitud en el iPhone",
+      "card": "Tu altitud en la app Brújula, la de cualquier lugar del mapa y qué exactitud tiene cada una."
+    },
+    "lat-long-to-utm": {
+      "slug": "convertir-coordenadas-utm",
+      "title": "Convertir coordenadas UTM a latitud y longitud",
+      "desc": "Convertir coordenadas UTM a latitud y longitud y al revés: la zona, el Este y el Norte, un ejemplo resuelto y las coordenadas geográficas en decimales.",
+      "h1": "Cómo convertir coordenadas UTM a latitud y longitud, y al revés",
+      "card": "Halla la zona UTM, lee el Este y el Norte, y convierte también en el otro sentido."
+    },
+    "dms-to-decimal-degrees": {
+      "slug": "grados-minutos-segundos-a-decimales",
+      "title": "Grados, minutos y segundos a decimales: fórmula",
+      "desc": "Pasa grados minutos y segundos a decimales y al revés, con la fórmula, la versión para Excel, un ejemplo resuelto y las reglas del signo.",
+      "h1": "Cómo pasar grados, minutos y segundos a decimales",
+      "card": "La fórmula en los dos sentidos, un ejemplo resuelto y dónde va el signo menos."
+    }
+  }
+}

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ja" data-lang-fixed="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-itunes-app" content="app-id=6758582908">
+    <title>TopoXYガイド：iPhoneの緯度経度、標高、UTM座標</title>
+    <meta name="description" content="iPhoneで緯度経度や標高を調べる方法、UTM座標の見方と変換、度分秒と10進数の変換を、手順を追って解説します。">
+    <meta name="author" content="Visto Apps">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://topoxyapp.com/ja/guides/">
+    <link rel="alternate" hreflang="en" href="https://topoxyapp.com/guides/">
+    <link rel="alternate" hreflang="ro" href="https://topoxyapp.com/ro/ghiduri/">
+    <link rel="alternate" hreflang="de" href="https://topoxyapp.com/de/guides/">
+    <link rel="alternate" hreflang="fr" href="https://topoxyapp.com/fr/guides/">
+    <link rel="alternate" hreflang="es" href="https://topoxyapp.com/es/guides/">
+    <link rel="alternate" hreflang="it" href="https://topoxyapp.com/it/guides/">
+    <link rel="alternate" hreflang="pt-BR" href="https://topoxyapp.com/pt-br/guides/">
+    <link rel="alternate" hreflang="ja" href="https://topoxyapp.com/ja/guides/">
+    <link rel="alternate" hreflang="x-default" href="https://topoxyapp.com/guides/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="TopoXY">
+    <meta property="og:title" content="TopoXYガイド：iPhoneの緯度経度、標高、UTM座標">
+    <meta property="og:description" content="iPhoneで緯度経度や標高を調べる方法、UTM座標の見方と変換、度分秒と10進数の変換を、手順を追って解説します。">
+    <meta property="og:url" content="https://topoxyapp.com/ja/guides/">
+    <meta property="og:image" content="https://topoxyapp.com/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="iPhoneに表示されたTopoXYアプリ。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:locale:alternate" content="en_GB">
+    <meta property="og:locale:alternate" content="ro_RO">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="it_IT">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="TopoXYガイド：iPhoneの緯度経度、標高、UTM座標">
+    <meta name="twitter:description" content="iPhoneで緯度経度や標高を調べる方法、UTM座標の見方と変換、度分秒と10進数の変換を、手順を追って解説します。">
+    <meta name="twitter:image" content="https://topoxyapp.com/og-image.jpg">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta name="theme-color" content="#0d3e3e">
+    <link rel="preload" href="/assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/styles.css?v=20261213h">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://topoxyapp.com/ja/guides/#page", "url": "https://topoxyapp.com/ja/guides/", "name": "TopoXYガイド：iPhoneの緯度経度、標高、UTM座標", "inLanguage": "ja", "publisher": {"@id": "https://vistoapps.com/#org"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://topoxyapp.com/ja/guides/iphone-ido-keido/", "name": "iPhoneで緯度経度を表示する方法"}, {"@type": "ListItem", "position": 2, "url": "https://topoxyapp.com/ja/guides/iphone-hyoko/", "name": "iPhoneで標高を調べる方法"}, {"@type": "ListItem", "position": 3, "url": "https://topoxyapp.com/ja/guides/utm-zahyo/", "name": "UTM座標の見方と緯度経度からの変換方法"}, {"@type": "ListItem", "position": 4, "url": "https://topoxyapp.com/ja/guides/dofunbyo-10shinsu/", "name": "度分秒を10進数に変換する方法"}]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "TopoXY", "item": "https://topoxyapp.com/"}, {"@type": "ListItem", "position": 2, "name": "ガイド", "item": "https://topoxyapp.com/ja/guides/"}]}, {"@type": "Organization", "@id": "https://vistoapps.com/#org", "name": "Visto Apps", "url": "https://vistoapps.com"}]}</script>
+</head>
+<body>
+    <div class="animated-bg" aria-hidden="true">
+    </div>
+
+    <a href="#main" class="skip-link">メインコンテンツへスキップ</a>
+
+    <header>
+        <div class="container">
+            <a href="/" class="logo"><img src="/img/icon.webp" alt="" width="38" height="38">TopoXY</a>
+            <button class="mobile-menu-btn" aria-label="メニューを開閉" aria-expanded="false">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <nav aria-label="メイン">
+            <ul class="nav-links">
+                <li><a href="/#features">機能</a></li>
+                <li><a href="/stereo-70-converter.html">変換ツール</a></li>
+                <li><a href="/ja/guides/" aria-current="page" data-guides>ガイド</a></li>
+                <li><a href="/#countries">対応国</a></li>
+                <li><a href="/#faq">よくある質問</a></li>
+                <li><a href="/about.html">概要</a></li>
+                <li><a href="/privacy.html">プライバシー</a></li>
+                <li><a href="/terms.html">利用規約</a></li>
+                <li><a href="/support.html">サポート</a></li>
+            </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <article class="legal-page guide">
+            <nav class="crumbs" aria-label="パンくずリスト"><ol><li><a href="/">TopoXY</a></li><li aria-current="page">ガイド</li></ol></nav>
+            <h1>座標と現場作業のガイド</h1>
+            <nav class="guide-langs" aria-label="言語"><span>他の言語</span><ul><li><a href="/guides/" hreflang="en" lang="en">English</a></li><li><a href="/ro/ghiduri/" hreflang="ro" lang="ro">Română</a></li><li><a href="/de/guides/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/guides/" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/guides/" hreflang="es" lang="es">Español</a></li><li><a href="/it/guides/" hreflang="it" lang="it">Italiano</a></li><li><a href="/pt-br/guides/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li></ul></nav>
+            <p class="guide-lede">座標についてよく検索される疑問に、手順を追ってわかりやすく答えます。各ガイドでは、まずiPhoneや無料ツールでできることを紹介し、そのうえでTopoXYを使った現場でのやり方を説明します。</p>
+            <div class="guide-cards">
+                <a class="guide-card" href="/ja/guides/iphone-ido-keido/"><h2>iPhoneで緯度経度を表示する方法</h2><p>「コンパス」と「マップ」なら無料で緯度経度がわかります。表示場所と、どこまで信頼できるかを解説します。</p><span class="guide-more" aria-hidden="true">ガイドを読む</span></a>
+                <a class="guide-card" href="/ja/guides/iphone-hyoko/"><h2>iPhoneで標高を調べる方法</h2><p>「コンパス」で見る現在地の標高、地図上の任意の場所の標高、それぞれの精度を解説します。</p><span class="guide-more" aria-hidden="true">ガイドを読む</span></a>
+                <a class="guide-card" href="/ja/guides/utm-zahyo/"><h2>UTM座標の見方と緯度経度からの変換方法</h2><p>UTMのゾーンを求め、東距と北距を読み、逆方向にも変換します。</p><span class="guide-more" aria-hidden="true">ガイドを読む</span></a>
+                <a class="guide-card" href="/ja/guides/dofunbyo-10shinsu/"><h2>度分秒を10進数に変換する方法</h2><p>両方向の計算式、計算例、マイナス記号をどこに付けるかを解説します。</p><span class="guide-more" aria-hidden="true">ガイドを読む</span></a>
+            </div>
+
+            <section class="guide-cta" aria-labelledby="cta-title">
+                <h2 id="cta-title">現場の座標を、<em>iPhoneで。</em></h2>
+                <p>TopoXYはiPhoneで座標を変換・計測できるアプリです。アカウント登録は不要で、ダウンロードは無料です。</p>
+                <a class="btn-glow" href="https://apps.apple.com/app/apple-store/id6758582908?pt=127986706&amp;ct=guides-ja&amp;mt=8" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5C17.88 20.74 17 21.95 15.66 21.97C14.32 22 13.89 21.18 12.37 21.18C10.84 21.18 10.37 21.95 9.1 22C7.79 22.05 6.8 20.68 5.96 19.47C4.25 17 2.94 12.45 4.7 9.39C5.57 7.87 7.13 6.91 8.82 6.88C10.1 6.86 11.32 7.75 12.11 7.75C12.89 7.75 14.37 6.68 15.92 6.84C16.57 6.87 18.39 7.1 19.56 8.82C19.47 8.88 17.39 10.1 17.41 12.63C17.44 15.65 20.06 16.66 20.09 16.67C20.06 16.74 19.67 18.11 18.71 19.5ZM13 3.5C13.73 2.67 14.94 2.04 15.94 2C16.07 3.17 15.6 4.35 14.9 5.19C14.21 6.04 13.07 6.7 11.95 6.61C11.8 5.46 12.36 4.26 13 3.5Z"/></svg><span>App Storeからダウンロード</span></a>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TopoXY</h3>
+                    <p>各国の座標系とUTMに対応した座標変換。</p>
+                </div>
+                <div class="footer-section">
+                    <h4>製品</h4>
+                    <ul>
+                        <li><a href="/#features">機能</a></li>
+                        <li><a href="/stereo-70-converter.html">Stereo 70変換ツール</a></li>
+                        <li><a href="/ja/guides/" aria-current="page" data-guides>ガイド</a></li>
+                        <li><a href="/#faq">よくある質問</a></li>
+                        <li><a href="/about.html">概要</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>法的情報</h4>
+                    <ul>
+                        <li><a href="/privacy.html">プライバシーポリシー</a></li>
+                        <li><a href="/terms.html">利用規約</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>サポート</h4>
+                    <ul>
+                        <li><a href="/support.html">ヘルプセンター</a></li>
+                        <li><a href="mailto:iosallapps@gmail.com">iosallapps@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Visto Apps（Darius Cirjanのブランド）。All rights reserved.</p>
+                <p>制作 <a href="https://vistoapps.com">Visto Apps</a>. <a href="https://vistoapps.com/apps.html">ほかのアプリ</a></p>
+            </div>
+        </div>
+    </footer>
+    <script src="/animations.js?v=20261213h" defer></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+            <p class="guide-answer"><strong>Kurz gesagt:</strong> UTM teilt die Welt in 60 Zonen, jede 6° Länge breit. Die Zone findest du mit Zone = floor((Länge + 180) / 6) + 1, dazu N oder S für die Halbkugel. Dann projizierst du den Punkt und bekommst Ostwert und Nordwert in Metern. Die Projektion selbst braucht eine Software, ein GIS oder eine App wie TopoXY; die Zone kannst du von Hand ausrechnen. Bukarest (Breite 44,4353, Länge 26,098) liegt in Zone 35N, Ostwert 428214, Nordwert 4920618.</p>
+
+            <nav class="guide-toc" aria-label="Auf dieser Seite">
+                <ol>
+                    <li><a href="#what">Was eine UTM-Koordinate ist</a></li>
+                    <li><a href="#zone">Die Zone bestimmen</a></li>
+                    <li><a href="#example">Ein Rechenbeispiel</a></li>
+                    <li><a href="#back">Von UTM zurück zu Breite und Länge</a></li>
+                    <li><a href="#iphone">Auf dem iPhone mit TopoXY</a></li>
+                    <li><a href="#faq">Fragen</a></li>
+                </ol>
+            </nav>
+
+            <section id="what">
+                <h2>Was eine UTM-Koordinate ist</h2>
+                <p>Breite und Länge sind Winkel. UTM (Universal Transverse Mercator) macht daraus ebene Koordinaten in Metern, und genau die brauchst du für Strecken, Flächen und Pläne. Eine vollständige UTM-Koordinate hat vier Teile:</p>
+                <ul>
+                    <li><strong>Zonennummer,</strong> 1 bis 60, jede deckt 6° Länge ab.</li>
+                    <li><strong>Halbkugel,</strong> N oder S.</li>
+                    <li><strong>Ostwert,</strong> Meter vom Mittelmeridian der Zone, der den Wert 500000 bekommt, damit Ostwerte positiv bleiben.</li>
+                    <li><strong>Nordwert,</strong> Meter vom Äquator. Auf der Südhalbkugel zählt der Äquator als 10000000.</li>
+                </ul>
+                <p>UTM deckt die Breiten von 80° S bis 84° N ab. Jenseits davon übernehmen polare Systeme.</p>
+            </section>
+
+            <section id="zone">
+                <h2>Die Zone bestimmen</h2>
+                <ol class="guide-steps" data-howto="So rechnest du Breite und Länge in UTM um">
+                    <li><h3>Länge in Dezimalgrad schreiben</h3><p>West ist negativ. Hast du Grad, Minuten und Sekunden, rechne sie zuerst um (siehe <a href="/guides/dms-to-decimal-degrees/">Grad, Minuten, Sekunden in Dezimalgrad</a>).</p></li>
+                    <li><h3>Zone berechnen</h3><p>Addiere 180 zur Länge, teile durch 6, streich die Nachkommastellen und addiere 1.</p></li>
+                    <li><h3>Halbkugel notieren</h3><p>N, wenn die Breite positiv ist, S, wenn sie negativ ist.</p></li>
+                    <li><h3>Punkt projizieren</h3><p>Gib Breite, Länge und Zone in einen Umrechner ein, um Ostwert und Nordwert in Metern zu bekommen.</p></li>
+                </ol>
+                <p>Zwei Ausnahmen: Im Südwesten Norwegens gilt eine verbreiterte Zone 32, und rund um Spitzbergen werden die Zonen 32, 34 und 36 nicht verwendet. Gute Umrechner berücksichtigen beides von selbst.</p>
+            </section>
+
+            <section id="example">
+                <h2>Ein Rechenbeispiel</h2>
+                <p>Zentrum von Bukarest: Breite 44,4353, Länge 26,098.</p>
+                <p class="guide-formula">Zone = floor((26.098 + 180) / 6) + 1 = floor(34.35) + 1 = 35<br>die Breite ist positiv, also ist die Halbkugel N<br>UTM: 35N  E 428214  N 4920618</p>
+                <p>Der Ostwert liegt unter 500000, weil Bukarest westlich des Mittelmeridians von Zone 35 liegt, der bei 27° E (Ost) verläuft.</p>
+            </section>
+
+            <section id="back">
+                <h2>Von UTM zurück zu Breite und Länge</h2>
+                <p>Die Rückrechnung funktioniert genauso, nur umgekehrt, mit einem Haken: Du brauchst Zone und Halbkugel. Ein Ostwert und ein Nordwert allein kommen in jeder Zone einmal vor, also kann "428214, 4920618" ohne "35N" an sechzig Orten liegen. Behalte die Zone immer bei den Zahlen.</p>
+                <div class="guide-note"><p>Nicht jedes UTM ist WGS 84. Viele Länder nutzen UTM auf ihrem eigenen Datum, in Europa zum Beispiel ETRS89. Die Zahlen sehen gleich aus, können sich aber im Meterbereich unterscheiden, also prüf, welches ein Plan verwendet.</p></div>
+            </section>
+
+            <section id="iphone">
+                <h2>Auf dem iPhone mit TopoXY</h2>
+                <p>Das iPhone hat keinen eingebauten UTM-Umrechner. In TopoXY:</p>
+                <ol class="guide-steps">
+                    <li><h3>Globales UTM / MGRS wählen</h3><p>Tippe oben auf dem Bildschirm auf das Land und wähle Globales UTM / MGRS. TopoXY bestimmt die Zone anhand deiner Position. Hat dein Land ein eigenes Koordinatensystem oder ein eigenes UTM, wähle stattdessen das Land.</p></li>
+                    <li><h3>Punkt eingeben</h3><p>Gib im Tab Umrechnen, mit WGS 84 unter Von, Breite und Länge ein oder füge sie ein, in Dezimalgrad oder in Grad, Minuten und Sekunden. Oder tippe auf Standort, um deine aktuelle Position zu nutzen.</p></li>
+                    <li><h3>Auf Umrechnen tippen</h3><p>Du bekommst Ostwert und Nordwert und die MGRS-Angabe desselben Punkts.</p></li>
+                    <li><h3>Viele Punkte auf einmal</h3><p>Wechsle zu Punktliste, um eine Liste von UTM-Punkten einzugeben oder zu importieren und alle in Breite und Länge umzurechnen.</p></li>
+                </ol>
+                <p>Tippe auf die Taste zum Tauschen zwischen Von und Nach, um von UTM zurück zu Breite und Länge zu rechnen. Die Umrechnung läuft auf dem Handy, auch ohne Empfang. WGS 84 nach UTM ist nur eine Projektion, das Ergebnis ist also so genau wie die Position, die du eingibst. Umrechnungen sind in TopoXY eine kostenpflichtige Funktion.</p>
+            </section>
+
+            <section id="faq">
+                <h2>Fragen</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Woher weiß ich, in welcher UTM-Zone ich bin?</summary>
+                        <p>Addiere 180 zu deiner Länge in Dezimalgrad, teile durch 6, streich die Nachkommastellen und addiere 1. Dann hängst du N für eine positive Breite oder S für eine negative an.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Kann ich Breite und Länge in Excel in UTM umrechnen?</summary>
+                        <p>Die Zone ja, mit =GANZZAHL((Länge+180)/6)+1. Ostwert und Nordwert brauchen eine lange Reihe von Formeln, ein Umrechner oder ein GIS ist da weniger fehleranfällig.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Was ist der Unterschied zwischen UTM und MGRS?</summary>
+                        <p>MGRS ist UTM mit Buchstaben geschrieben: die Zone, ein Buchstabe für das Breitenband und ein Code für das 100 km große Quadrat, danach kürzere Ziffern für Ostwert und Nordwert. Es beschreibt dieselbe Position.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Warum ist mein UTM-Ostwert negativ oder größer als 1000000?</summary>
+                        <p>Der Punkt wurde in der falschen Zone projiziert. Ostwerte liegen normalerweise etwa zwischen 160000 und 840000; Werte weit außerhalb heißen, dass die Zone nicht zur Länge passt.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Ist UTM genau genug für die Vermessung von Grundstücken?</summary>
+                        <p>Die Projektion ist exakt; die Genauigkeit hängt von den Koordinaten ab, die du eingibst. Handy-GPS ist auf wenige Meter genau, für Grenzen nimmst du also das Koordinatensystem und die Daten, die dein Kataster vorschreibt.</p>
+                    </details>
+                </div>
+            </section>

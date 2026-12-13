@@ -438,3 +438,20 @@ h2 em { font-style: italic; color: color-mix(in srgb, var(--accent-b) 80%, white
   .guide .guide-cta { padding: 28px 18px; }
   .guides-teaser { padding: 46px 0; }
 }
+
+/* Longer nav labels (ro, de, fr, es, pt-BR) need the menu button earlier than English. */
+@media (max-width: 1000px) {
+  html:not([lang="en"]) .mobile-menu-btn { display: grid; }
+  html:not([lang="en"]) header nav { position: absolute; left: 16px; right: 16px; top: calc(100% + 4px); }
+  html:not([lang="en"]) .nav-links { display: none; flex-direction: column; align-items: stretch; gap: 2px; padding: 10px; border-radius: 22px; background: rgba(8, 26, 32, .97); }
+  html:not([lang="en"]) .nav-links.active { display: flex; }
+  html:not([lang="en"]) .nav-links a { padding: 13px 16px; font-size: 17px; border-radius: 14px; }
+  html:not([lang="en"]) .lang-btn { margin: 8px 0 4px 8px; align-self: flex-start; padding: 9px 16px; font-size: 14px; }
+}
+@media (max-width: 1180px) {
+  html[lang="de"] .mobile-menu-btn { display: grid; }
+  html[lang="de"] header nav { position: absolute; left: 16px; right: 16px; top: calc(100% + 4px); }
+  html[lang="de"] .nav-links { display: none; flex-direction: column; align-items: stretch; gap: 2px; padding: 10px; border-radius: 22px; background: rgba(8, 26, 32, .97); }
+  html[lang="de"] .nav-links.active { display: flex; }
+  html[lang="de"] .nav-links a { padding: 13px 16px; font-size: 17px; border-radius: 14px; }
+}

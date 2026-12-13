@@ -1,0 +1,83 @@
+            <p class="guide-answer"><strong>In breve:</strong> gradi decimali = gradi + primi / 60 + secondi / 3600. Rendi negativo il risultato per le latitudini sud e le longitudini ovest. Esempio: 44° 26′ 07,08″ N è 44 + 26/60 + 7,08/3600 = 44,4353. Per tornare indietro, la parte intera sono i gradi, la parte decimale per 60 dà i primi, e ciò che resta per 60 dà i secondi.</p>
+
+            <nav class="guide-toc" aria-label="In questa pagina">
+                <ol>
+                    <li><a href="#formats">Tre modi di scrivere lo stesso punto</a></li>
+                    <li><a href="#to-decimal">Da GMS a gradi decimali</a></li>
+                    <li><a href="#to-dms">Da gradi decimali a GMS</a></li>
+                    <li><a href="#signs">Nord, sud, est, ovest</a></li>
+                    <li><a href="#iphone">Su iPhone</a></li>
+                    <li><a href="#faq">Domande</a></li>
+                </ol>
+            </nav>
+
+            <section id="formats">
+                <h2>Tre modi di scrivere lo stesso punto</h2>
+                <ul>
+                    <li><strong>GMS (DMS), gradi primi secondi:</strong> 44° 26′ 07,08″ N, 26° 05′ 52,80″ E</li>
+                    <li><strong>GM (DM), gradi e primi decimali:</strong> 44° 26,118′ N, 26° 05,880′ E</li>
+                    <li><strong>GD (DD), gradi decimali:</strong> 44,4353; 26,098</li>
+                </ul>
+                <p>Un grado ha 60 primi e un primo 60 secondi, come un’ora sull’orologio. Le mappe sul web e la maggior parte dei file GPS usano i gradi decimali; le carte più vecchie, l’aviazione e l’app Bussola dell’iPhone usano gradi, primi e secondi.</p>
+            </section>
+
+            <section id="to-decimal">
+                <h2>Da GMS a gradi decimali</h2>
+                <ol class="guide-steps" data-howto="Come convertire gradi primi secondi in decimali">
+                    <li><h3>Dividi i primi per 60</h3><p>26 ÷ 60 = 0,433333</p></li>
+                    <li><h3>Dividi i secondi per 3600</h3><p>7,08 ÷ 3600 = 0,001967</p></li>
+                    <li><h3>Sommali ai gradi</h3><p>44 + 0,433333 + 0,001967 = 44,4353</p></li>
+                    <li><h3>Metti il segno</h3><p>Lascialo positivo per N ed E, rendilo negativo per S e W.</p></li>
+                </ol>
+                <p class="guide-formula">GD = G + P/60 + S/3600<br>Excel: =A2+B2/60+C2/3600 (gradi in A, primi in B, secondi in C)</p>
+                <p>Con gradi e primi decimali non ci sono secondi: GD = G + P/60. Quindi 26° 05,880′ è 26 + 5,88/60 = 26,098.</p>
+            </section>
+
+            <section id="to-dms">
+                <h2>Da gradi decimali a GMS</h2>
+                <p class="guide-formula">26,098<br>gradi = 26<br>0,098 × 60 = 5,88 → primi = 5<br>0,88 × 60 = 52,8 → secondi = 52,8<br>= 26° 05′ 52,8″ E</p>
+                <p>Lavora sul numero senza segno, poi rimetti la lettera: una longitudine negativa come -73,9857 diventa 73° 59′ 08,52″ W.</p>
+                <p>Tieni abbastanza decimali. In gradi decimali, la quarta cifra decimale vale circa 11 m sul terreno e la sesta circa 11 cm; in GMS, un secondo intero vale circa 31 m di latitudine. Arrotondare i secondi all’intero può spostare un punto di decine di metri.</p>
+            </section>
+
+            <section id="signs">
+                <h2>Nord, sud, est, ovest</h2>
+                <ul>
+                    <li>La latitudine va da -90 (polo sud) a 90 (polo nord). N è positivo, S è negativo.</li>
+                    <li>La longitudine va da -180 a 180. E è positivo, W è negativo.</li>
+                    <li>Usa una lettera oppure il segno meno, mai entrambi: «-45° S» è ambiguo.</li>
+                    <li>Di solito la latitudine viene prima. Alcuni file, come GeoJSON, mettono prima la longitudine, ed è una causa frequente di punti che finiscono in mare.</li>
+                </ul>
+            </section>
+
+            <section id="iphone">
+                <h2>Su iPhone</h2>
+                <p>L’app Bussola mostra la tua posizione in gradi, primi e secondi, e puoi convertirla a mano con i passaggi qui sopra. Per i punti che scrivi o incolli, TopoXY legge tutti e tre i formati nella scheda Converti: gradi decimali, gradi e primi decimali, o gradi, primi e secondi, con le lettere N, S, E, W o con il segno meno, e con la virgola o il punto decimale. Ti avvisa quando ha dovuto indovinare, per esempio quando i valori sembrano invertiti.</p>
+                <p>Dopo una conversione, il risultato si può mostrare come DD, DM o DMS con un tocco. Le conversioni sono una funzione a pagamento di TopoXY; per i punti in Stereo 70 rumeno, il <a href="/stereo-70-converter.html">convertitore Stereo 70 online</a> gratuito mostra latitudine e longitudine sia in gradi decimali sia in GMS.</p>
+            </section>
+
+            <section id="faq">
+                <h2>Domande</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Come si convertono gradi primi secondi in decimali?</summary>
+                        <p>Somma i gradi, i primi divisi per 60 e i secondi divisi per 3600. Rendi negativo il risultato per sud o ovest. 44° 26′ 07,08″ N è 44,4353.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Come converto i gradi decimali in gradi, primi e secondi?</summary>
+                        <p>La parte intera sono i gradi. Moltiplica la parte decimale per 60: la parte intera sono i primi. Moltiplica ancora per 60 ciò che resta per avere i secondi.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Cosa significa una coordinata negativa?</summary>
+                        <p>Una latitudine negativa è a sud dell’equatore, una longitudine negativa a ovest di Greenwich. In GMS la stessa cosa si scrive con S oppure W al posto del segno meno.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Quanti decimali servono alle coordinate GPS?</summary>
+                        <p>Cinque decimali sono circa 1 m, sei circa 11 cm. Il GPS del telefono è preciso solo entro pochi metri, quindi cinque o sei decimali bastano e avanzano.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Quale formato usa Google Maps?</summary>
+                        <p>I gradi decimali, con la latitudine per prima, per esempio 44.4353, 26.098. Accetta anche gradi, primi e secondi scritti nella casella di ricerca.</p>
+                    </details>
+                </div>
+            </section>

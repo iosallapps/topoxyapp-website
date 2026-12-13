@@ -1,0 +1,83 @@
+            <p class="guide-answer"><strong>Kurz gesagt:</strong> Dezimalgrad = Grad + Minuten / 60 + Sekunden / 3600. Für südliche Breiten und westliche Längen wird das Ergebnis negativ. Beispiel: 44° 26′ 07,08″ N ist 44 + 26/60 + 7,08/3600 = 44,4353. Für den Rückweg ergibt der ganzzahlige Teil die Grad, der Nachkommaanteil mal 60 ergibt die Minuten, und der Rest noch einmal mal 60 ergibt die Sekunden.</p>
+
+            <nav class="guide-toc" aria-label="Auf dieser Seite">
+                <ol>
+                    <li><a href="#formats">Drei Schreibweisen für denselben Punkt</a></li>
+                    <li><a href="#to-decimal">Grad, Minuten, Sekunden in Dezimalgrad</a></li>
+                    <li><a href="#to-dms">Dezimalgrad in Grad, Minuten, Sekunden</a></li>
+                    <li><a href="#signs">Nord, Süd, Ost, West</a></li>
+                    <li><a href="#iphone">Auf dem iPhone</a></li>
+                    <li><a href="#faq">Fragen</a></li>
+                </ol>
+            </nav>
+
+            <section id="formats">
+                <h2>Drei Schreibweisen für denselben Punkt</h2>
+                <ul>
+                    <li><strong>DMS, Grad, Minuten, Sekunden:</strong> 44° 26′ 07,08″ N, 26° 05′ 52,80″ E</li>
+                    <li><strong>DM, Grad und Dezimalminuten:</strong> 44° 26,118′ N, 26° 05,880′ E</li>
+                    <li><strong>DD, Dezimalgrad:</strong> 44.4353, 26.098</li>
+                </ul>
+                <p>Ein Grad hat 60 Minuten und eine Minute 60 Sekunden, wie eine Stunde auf der Uhr. Karten im Web und die meisten GPS-Dateien nutzen Dezimalgrad; ältere Karten, die Luftfahrt und die App Kompass auf dem iPhone nutzen Grad, Minuten und Sekunden.</p>
+            </section>
+
+            <section id="to-decimal">
+                <h2>Grad, Minuten, Sekunden in Dezimalgrad</h2>
+                <ol class="guide-steps" data-howto="So rechnest du Grad, Minuten und Sekunden in Dezimalgrad um">
+                    <li><h3>Minuten durch 60 teilen</h3><p>26 ÷ 60 = 0,433333</p></li>
+                    <li><h3>Sekunden durch 3600 teilen</h3><p>7,08 ÷ 3600 = 0,001967</p></li>
+                    <li><h3>Zu den Grad addieren</h3><p>44 + 0,433333 + 0,001967 = 44,4353</p></li>
+                    <li><h3>Vorzeichen setzen</h3><p>Positiv lassen für N und E (Ost), negativ machen für S und W.</p></li>
+                </ol>
+                <p class="guide-formula">DD = G + M/60 + S/3600<br>Excel: =A2+B2/60+C2/3600 (Grad in A, Minuten in B, Sekunden in C)</p>
+                <p>Bei Grad und Dezimalminuten gibt es keine Sekunden: DD = G + M/60. Also ist 26° 05,880′ gleich 26 + 5,88/60 = 26,098.</p>
+            </section>
+
+            <section id="to-dms">
+                <h2>Dezimalgrad in Grad, Minuten, Sekunden</h2>
+                <p class="guide-formula">26,098<br>Grad = 26<br>0,098 × 60 = 5,88 → Minuten = 5<br>0,88 × 60 = 52,8 → Sekunden = 52,8<br>= 26° 05′ 52,8″ E</p>
+                <p>Rechne mit der Zahl ohne Vorzeichen und häng danach den Buchstaben an: Eine negative Länge wie -73,9857 wird zu 73° 59′ 08,52″ W.</p>
+                <p>Behalte genug Nachkommastellen. In Dezimalgrad entspricht die vierte Nachkommastelle etwa 11 m im Gelände und die sechste etwa 11 cm; in DMS ist eine ganze Sekunde etwa 31 m in Nord-Süd-Richtung. Rundest du die Sekunden auf ganze Zahlen, kann sich ein Punkt um mehrere Dutzend Meter verschieben.</p>
+            </section>
+
+            <section id="signs">
+                <h2>Nord, Süd, Ost, West</h2>
+                <ul>
+                    <li>Die Breite reicht von -90 (Südpol) bis 90 (Nordpol). N ist positiv, S ist negativ.</li>
+                    <li>Die Länge reicht von -180 bis 180. E (Ost) ist positiv, W ist negativ.</li>
+                    <li>Nimm entweder einen Buchstaben oder ein Minuszeichen, nie beides: "-45° S" ist mehrdeutig.</li>
+                    <li>Meist kommt die Breite zuerst. Manche Dateien, etwa GeoJSON, schreiben die Länge zuerst, und das ist ein häufiger Grund dafür, dass Punkte im Meer landen.</li>
+                </ul>
+            </section>
+
+            <section id="iphone">
+                <h2>Auf dem iPhone</h2>
+                <p>Die App Kompass zeigt deine eigene Position in Grad, Minuten und Sekunden, und du kannst sie mit den Schritten oben von Hand umrechnen. Für Punkte, die du eingibst oder einfügst, liest TopoXY im Tab Umrechnen alle drei Formate: Dezimalgrad, Grad und Dezimalminuten oder Grad, Minuten und Sekunden, mit den Buchstaben N, S, E, W oder mit Minuszeichen, und mit Dezimalkomma oder Dezimalpunkt. Es sagt dir Bescheid, wenn es raten musste, zum Beispiel wenn die Werte vertauscht aussehen.</p>
+                <p>Nach einer Umrechnung kannst du das Ergebnis mit einem Tipp als DD, DM oder DMS anzeigen. Umrechnungen sind in TopoXY eine kostenpflichtige Funktion; für rumänische Stereo-70-Punkte zeigt der kostenlose <a href="/stereo-70-converter.html">Stereo-70-Umrechner online</a> Breite und Länge in Dezimalgrad und in DMS.</p>
+            </section>
+
+            <section id="faq">
+                <h2>Fragen</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Wie rechnet man Grad, Minuten, Sekunden in Dezimalgrad um?</summary>
+                        <p>Addiere die Grad, die Minuten geteilt durch 60 und die Sekunden geteilt durch 3600. Für Süd oder West wird das Ergebnis negativ. 44° 26′ 07,08″ N ist 44,4353.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Wie rechne ich Dezimalgrad in Grad, Minuten, Sekunden um?</summary>
+                        <p>Die ganze Zahl sind die Grad. Multipliziere den Nachkommaanteil mit 60: Die ganze Zahl davon sind die Minuten. Multipliziere den Rest noch einmal mit 60 für die Sekunden.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Was bedeutet eine negative Koordinate?</summary>
+                        <p>Eine negative Breite liegt südlich des Äquators, eine negative Länge westlich von Greenwich. In DMS schreibt man dasselbe mit S oder W statt mit Minuszeichen.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Wie viele Nachkommastellen brauchen GPS-Koordinaten?</summary>
+                        <p>Fünf Nachkommastellen sind etwa 1 m, sechs etwa 11 cm. Handy-GPS ist nur auf wenige Meter genau, fünf oder sechs Nachkommastellen reichen also völlig.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Welches Format nutzt Google Maps?</summary>
+                        <p>Dezimalgrad, Breite zuerst, zum Beispiel 44.4353, 26.098. Grad, Minuten und Sekunden kannst du aber auch ins Suchfeld eintippen.</p>
+                    </details>
+                </div>
+            </section>

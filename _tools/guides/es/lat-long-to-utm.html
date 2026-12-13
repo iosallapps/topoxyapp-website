@@ -1,0 +1,86 @@
+            <p class="guide-answer"><strong>Respuesta corta:</strong> UTM divide el mundo en 60 zonas, cada una de 6° de longitud de ancho. Halla la zona con zona = ent((longitud + 180) / 6) + 1, donde ent es la parte entera, añade N o S según el hemisferio y proyecta el punto para obtener un Este y un Norte en metros. La proyección en sí necesita un programa, un SIG o una app como TopoXY; la zona la puedes calcular a mano. Bucarest (44,4353; 26,098) está en la zona 35N, Este 428214, Norte 4920618.</p>
+
+            <nav class="guide-toc" aria-label="En esta página">
+                <ol>
+                    <li><a href="#what">Qué es una coordenada UTM</a></li>
+                    <li><a href="#zone">Halla la zona</a></li>
+                    <li><a href="#example">Un ejemplo resuelto</a></li>
+                    <li><a href="#back">De UTM a latitud y longitud</a></li>
+                    <li><a href="#iphone">En el iPhone con TopoXY</a></li>
+                    <li><a href="#faq">Preguntas</a></li>
+                </ol>
+            </nav>
+
+            <section id="what">
+                <h2>Qué es una coordenada UTM</h2>
+                <p>La latitud y la longitud son coordenadas geográficas: ángulos. UTM (Universal Transverse Mercator) las convierte en coordenadas planas en metros, que es lo que necesitas para distancias, superficies y planos. Una coordenada UTM completa tiene cuatro partes:</p>
+                <ul>
+                    <li><strong>Número de zona,</strong> de 1 a 60, cada una de 6° de longitud.</li>
+                    <li><strong>Hemisferio,</strong> N o S.</li>
+                    <li><strong>Este,</strong> metros desde el meridiano central de la zona, al que se da el valor 500000 para que el Este sea siempre positivo.</li>
+                    <li><strong>Norte,</strong> metros desde el ecuador. En el hemisferio sur, el ecuador vale 10000000.</li>
+                </ul>
+                <p>UTM cubre las latitudes de 80° S a 84° N. Más allá se usan sistemas polares.</p>
+            </section>
+
+            <section id="zone">
+                <h2>Halla la zona</h2>
+                <ol class="guide-steps" data-howto="Cómo convertir latitud y longitud a coordenadas UTM">
+                    <li><h3>Escribe la longitud en grados decimales</h3><p>El oeste es negativo. Si la tienes en grados, minutos y segundos, conviértela antes (consulta <a href="/guides/dms-to-decimal-degrees/">grados, minutos y segundos a decimales</a>).</p></li>
+                    <li><h3>Calcula la zona</h3><p>Suma 180 a la longitud, divide entre 6, quita los decimales y suma 1.</p></li>
+                    <li><h3>Anota el hemisferio</h3><p>N si la latitud es positiva, S si es negativa.</p></li>
+                    <li><h3>Proyecta el punto</h3><p>Introduce la latitud, la longitud y la zona en un conversor para obtener el Este y el Norte en metros.</p></li>
+                </ol>
+                <p>Dos excepciones: el suroeste de Noruega usa una zona 32 ampliada, y alrededor de Svalbard no se usan las zonas 32, 34 y 36. Un buen conversor tiene en cuenta las dos por ti.</p>
+            </section>
+
+            <section id="example">
+                <h2>Un ejemplo resuelto</h2>
+                <p>Centro de Bucarest: latitud 44,4353, longitud 26,098.</p>
+                <p class="guide-formula">zona = ent((26,098 + 180) / 6) + 1 = ent(34,35) + 1 = 35<br>la latitud es positiva, así que el hemisferio es N<br>UTM: 35N  E 428214  N 4920618</p>
+                <p>El Este es menor que 500000 porque Bucarest está al oeste del meridiano central de la zona 35, que pasa por 27° E.</p>
+            </section>
+
+            <section id="back">
+                <h2>De UTM a latitud y longitud</h2>
+                <p>Para convertir coordenadas UTM a latitud y longitud se sigue el camino inverso, con una condición: necesitas la zona y el hemisferio. Un Este y un Norte por sí solos existen una vez en cada zona, así que «428214, 4920618» sin «35N» podría estar en sesenta sitios. Guarda siempre la zona junto a los números.</p>
+                <div class="guide-note"><p>No todo UTM es WGS 84. Muchos países usan UTM sobre su propio datum, como ETRS89 en Europa. Los números parecen iguales pero pueden diferir a nivel de metro, así que comprueba cuál usa un plano.</p></div>
+            </section>
+
+            <section id="iphone">
+                <h2>En el iPhone con TopoXY</h2>
+                <p>El iPhone no trae ningún conversor UTM. En TopoXY:</p>
+                <ol class="guide-steps">
+                    <li><h3>Elige UTM / MGRS global</h3><p>Toca el país en la parte superior de la pantalla y elige UTM / MGRS global. TopoXY elige la zona según tu posición. Si tu país tiene su propio sistema de coordenadas o su propio UTM, elige el país.</p></li>
+                    <li><h3>Introduce el punto</h3><p>En la pestaña Convertir, con WGS 84 en «De», escribe o pega la latitud y la longitud, en grados decimales o en grados, minutos y segundos. O toca «Ubicación» para usar el sitio donde estás.</p></li>
+                    <li><h3>Toca Convertir</h3><p>Obtienes el Este y el Norte, y la referencia MGRS del mismo punto.</p></li>
+                    <li><h3>Muchos puntos a la vez</h3><p>Cambia a Lista de puntos para escribir o importar una lista de puntos UTM y convertirlos todos a latitud y longitud.</p></li>
+                </ol>
+                <p>Toca el botón de invertir entre «De» y «A» para pasar de UTM a latitud y longitud. Las conversiones se hacen en el teléfono, sin cobertura. De WGS 84 a UTM es solo una proyección, así que el resultado es tan preciso como la posición que introduces. Las conversiones son una función de pago en TopoXY.</p>
+            </section>
+
+            <section id="faq">
+                <h2>Preguntas</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>¿Cómo sé en qué zona UTM estoy?</summary>
+                        <p>Suma 180 a tu longitud en grados decimales, divide entre 6, quita los decimales y suma 1. Después añade N si la latitud es positiva o S si es negativa.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>¿Puedo convertir latitud y longitud a UTM en Excel?</summary>
+                        <p>La zona, sí, con =ENTERO((longitud+180)/6)+1. El Este y el Norte necesitan una larga serie de fórmulas, así que con un conversor o un SIG es más difícil equivocarse.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>¿Qué diferencia hay entre UTM y MGRS?</summary>
+                        <p>MGRS es UTM escrito con letras: la zona, una letra de banda de latitud y un código de cuadrado de 100 km, y luego cifras más cortas de Este y Norte. Describe la misma posición.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>¿Por qué mi Este UTM es negativo o mayor que 1000000?</summary>
+                        <p>El punto se proyectó en la zona equivocada. El Este suele quedar entre unos 160000 y 840000; valores muy fuera de ese rango indican que la zona no corresponde a la longitud.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>¿UTM es lo bastante preciso para la topografía de un terreno?</summary>
+                        <p>La proyección es exacta; la precisión depende de las coordenadas que introduces. El GPS del teléfono acierta con un margen de pocos metros, así que para linderos usa el sistema y los datos que exija tu catastro nacional.</p>
+                    </details>
+                </div>
+            </section>

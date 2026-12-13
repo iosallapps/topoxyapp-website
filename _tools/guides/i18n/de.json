@@ -1,0 +1,70 @@
+{
+  "ui": {
+    "skip": "Zum Hauptinhalt springen",
+    "updated": "Aktualisiert am",
+    "date": "13. Dezember 2026",
+    "cta_h2": "Koordinaten im Gelände, <em>auf deinem iPhone.</em>",
+    "cta_lede": "TopoXY rechnet Koordinaten um und misst sie auf deinem iPhone, ganz ohne Konto. Der Download ist kostenlos.",
+    "download": "Laden im App Store",
+    "more_guides": "Weitere Anleitungen",
+    "read_guide": "Anleitung lesen",
+    "crumb_guides": "Anleitungen",
+    "crumb_aria": "Brotkrümelnavigation",
+    "langs_label": "Auch auf",
+    "langs_aria": "Sprachen",
+    "nav": "Anleitungen",
+    "og_alt": "Die App TopoXY auf einem iPhone."
+  },
+  "chrome": {
+    "Features": "Funktionen",
+    "Converter": "Umrechner",
+    "Guides": "Anleitungen",
+    "Countries": "Länder",
+    "FAQ": "FAQ",
+    "About": "Über uns",
+    "Privacy": "Datenschutz",
+    "Terms": "Nutzungsbedingungen",
+    "Support": "Support",
+    "Toggle menu": "Menü ein- oder ausblenden",
+    "Main": "Hauptmenü",
+    "Product": "Produkt",
+    "Stereo 70 converter": "Stereo-70-Umrechner",
+    "Legal": "Rechtliches",
+    "Privacy Policy": "Datenschutzerklärung",
+    "Terms of Service": "Nutzungsbedingungen",
+    "Help Center": "Hilfe-Center",
+    "Made by": "Entwickelt von",
+    "More apps": "Weitere Apps",
+    "© 2026 Visto Apps, the brand of Darius Cirjan. All rights reserved.": "© 2026 Visto Apps, die Marke von Darius Cirjan. Alle Rechte vorbehalten.",
+    "Coordinate conversion for six EU national grids.": "Koordinatenumrechnung für nationale Systeme und UTM."
+  },
+  "index": {
+    "title": "TopoXY-Anleitungen: GPS-Koordinaten, UTM, Dezimalgrad",
+    "desc": "Schritt für Schritt: GPS-Koordinaten auf dem iPhone anzeigen, UTM-Koordinaten umrechnen und Grad, Minuten, Sekunden in Dezimalgrad umrechnen.",
+    "h1": "Anleitungen zu Koordinaten und Arbeit im Gelände",
+    "lede": "Klare Antworten Schritt für Schritt auf die Fragen zu Koordinaten, nach denen am häufigsten gesucht wird. Jede Anleitung zeigt zuerst, was dein iPhone oder ein kostenloses Tool schon kann, und dann, wie TopoXY das im Gelände erledigt."
+  },
+  "guides": {
+    "gps-coordinates-iphone": {
+      "slug": "gps-koordinaten-iphone",
+      "title": "GPS-Koordinaten auf dem iPhone anzeigen",
+      "desc": "GPS-Koordinaten auf dem iPhone anzeigen: mit Kompass und Karten Breite und Länge ablesen, kopieren und die Genauigkeit der Position prüfen.",
+      "h1": "So zeigst du GPS-Koordinaten auf dem iPhone an",
+      "card": "Kompass und Karten zeigen dir Breite und Länge kostenlos. Hier steht, wo, und wie weit du ihnen trauen kannst."
+    },
+    "lat-long-to-utm": {
+      "slug": "utm-koordinaten-umrechnen",
+      "title": "UTM-Koordinaten umrechnen: Breite und Länge in UTM",
+      "desc": "UTM-Koordinaten umrechnen: Zone bestimmen, Ostwert und Nordwert ablesen, ein Rechenbeispiel und der Weg von UTM zurück zu Breite und Länge.",
+      "h1": "So rechnest du Breite und Länge in UTM-Koordinaten um",
+      "card": "UTM-Zone bestimmen, Ostwert und Nordwert ablesen und in die andere Richtung zurückrechnen."
+    },
+    "dms-to-decimal-degrees": {
+      "slug": "grad-minuten-sekunden-in-dezimalgrad",
+      "title": "Grad, Minuten, Sekunden in Dezimalgrad umrechnen",
+      "desc": "Grad, Minuten, Sekunden in Dezimalgrad umrechnen und zurück: die Formel, auch für Excel, ein Rechenbeispiel und die Regeln für das Vorzeichen.",
+      "h1": "So rechnest du Grad, Minuten und Sekunden in Dezimalgrad um",
+      "card": "Die Formel in beide Richtungen, ein Rechenbeispiel und wohin das Minuszeichen gehört."
+    }
+  }
+}

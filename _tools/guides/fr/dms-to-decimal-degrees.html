@@ -1,0 +1,83 @@
+            <p class="guide-answer"><strong>En bref :</strong> degrés décimaux = degrés + minutes / 60 + secondes / 3600. Rendez le résultat négatif pour les latitudes sud et les longitudes ouest. Exemple : 44° 26′ 07,08″ N donne 44 + 26/60 + 7,08/3600 = 44,4353. Pour convertir dans l’autre sens, la partie entière donne les degrés, la partie décimale multipliée par 60 donne les minutes, et le reste multiplié par 60 donne les secondes.</p>
+
+            <nav class="guide-toc" aria-label="Sur cette page">
+                <ol>
+                    <li><a href="#formats">Trois façons d’écrire le même point</a></li>
+                    <li><a href="#to-decimal">Des DMS aux degrés décimaux</a></li>
+                    <li><a href="#to-dms">Des degrés décimaux aux DMS</a></li>
+                    <li><a href="#signs">Nord, sud, est, ouest</a></li>
+                    <li><a href="#iphone">Sur iPhone</a></li>
+                    <li><a href="#faq">Questions</a></li>
+                </ol>
+            </nav>
+
+            <section id="formats">
+                <h2>Trois façons d’écrire le même point</h2>
+                <ul>
+                    <li><strong>DMS, degrés minutes secondes :</strong> 44° 26′ 07,08″ N, 26° 05′ 52,80″ E</li>
+                    <li><strong>DM, degrés et minutes décimales :</strong> 44° 26,118′ N, 26° 05,880′ E</li>
+                    <li><strong>DD, degrés décimaux :</strong> 44,4353 ; 26,098</li>
+                </ul>
+                <p>Un degré compte 60 minutes et une minute 60 secondes, comme une heure sur une horloge. Les cartes en ligne et la plupart des fichiers GPS utilisent les degrés décimaux ; les cartes anciennes, l’aviation et l’app Boussole de l’iPhone utilisent les degrés, minutes et secondes.</p>
+            </section>
+
+            <section id="to-decimal">
+                <h2>Des DMS aux degrés décimaux</h2>
+                <ol class="guide-steps" data-howto="Comment convertir des degrés minutes secondes en décimal">
+                    <li><h3>Divisez les minutes par 60</h3><p>26 ÷ 60 = 0,433333</p></li>
+                    <li><h3>Divisez les secondes par 3600</h3><p>7,08 ÷ 3600 = 0,001967</p></li>
+                    <li><h3>Ajoutez-les aux degrés</h3><p>44 + 0,433333 + 0,001967 = 44,4353</p></li>
+                    <li><h3>Mettez le signe</h3><p>Gardez une valeur positive pour N et E, rendez-la négative pour S et W.</p></li>
+                </ol>
+                <p class="guide-formula">DD = D + M/60 + S/3600<br>Formule Excel : =A2+B2/60+C2/3600 (degrés en A, minutes en B, secondes en C)</p>
+                <p>Pour des degrés et minutes décimales, il n’y a pas de secondes : DD = D + M/60. Ainsi 26° 05,880′ donne 26 + 5,88/60 = 26,098.</p>
+            </section>
+
+            <section id="to-dms">
+                <h2>Des degrés décimaux aux DMS</h2>
+                <p class="guide-formula">26,098<br>degrés = 26<br>0,098 × 60 = 5,88 → minutes = 5<br>0,88 × 60 = 52,8 → secondes = 52,8<br>= 26° 05′ 52,8″ E</p>
+                <p>Travaillez sur le nombre sans son signe, puis remettez la lettre : une longitude négative comme -73,9857 devient 73° 59′ 08,52″ W.</p>
+                <p>Gardez assez de décimales. En degrés décimaux, la quatrième décimale représente environ 11 m sur le terrain et la sixième environ 11 cm ; en DMS, une seconde entière vaut environ 31 m de latitude. Arrondir les secondes à l’entier peut déplacer un point de plusieurs dizaines de mètres.</p>
+            </section>
+
+            <section id="signs">
+                <h2>Nord, sud, est, ouest</h2>
+                <ul>
+                    <li>La latitude va de -90 (pôle Sud) à 90 (pôle Nord). N est positif, S est négatif.</li>
+                    <li>La longitude va de -180 à 180. E est positif, W est négatif.</li>
+                    <li>Utilisez soit une lettre, soit un signe moins, jamais les deux : « -45° S » est ambigu.</li>
+                    <li>La latitude vient en général en premier. Certains fichiers, comme le GeoJSON, mettent la longitude d’abord, ce qui explique souvent des points qui atterrissent en pleine mer.</li>
+                </ul>
+            </section>
+
+            <section id="iphone">
+                <h2>Sur iPhone</h2>
+                <p>L’app Boussole affiche votre propre position en degrés, minutes et secondes, et vous pouvez la convertir à la main avec les étapes ci-dessus. Pour les points que vous saisissez ou collez, TopoXY lit les trois formats dans l’onglet Convertir : degrés décimaux, degrés et minutes décimales, ou degrés, minutes et secondes, avec les lettres N, S, E, W ou un signe moins, et avec une virgule ou un point décimal. Il vous prévient quand il a dû deviner, par exemple quand les valeurs semblent inversées.</p>
+                <p>Après une conversion, un seul toucher affiche le résultat en DD, DM ou DMS. Les conversions sont une fonction payante de TopoXY ; pour les points en Stereo 70 roumain, le <a href="/stereo-70-converter.html">convertisseur Stereo 70 en ligne</a> gratuit affiche la latitude et la longitude en degrés décimaux et en DMS.</p>
+            </section>
+
+            <section id="faq">
+                <h2>Questions</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Comment convertir des degrés minutes secondes en décimal ?</summary>
+                        <p>Additionnez les degrés, les minutes divisées par 60 et les secondes divisées par 3600. Rendez le résultat négatif pour le sud ou l’ouest. 44° 26′ 07,08″ N donne 44,4353.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Comment convertir des degrés décimaux en degrés minutes secondes ?</summary>
+                        <p>La partie entière donne les degrés. Multipliez la partie décimale par 60 : la partie entière donne les minutes. Multipliez encore le reste par 60 pour obtenir les secondes.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Que signifie une coordonnée négative ?</summary>
+                        <p>Une latitude négative est au sud de l’équateur, une longitude négative à l’ouest de Greenwich. En DMS, on écrit la même chose avec S ou W au lieu du signe moins.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Combien de décimales faut-il pour des coordonnées GPS ?</summary>
+                        <p>Cinq décimales représentent environ 1 m, six environ 11 cm. Le GPS d’un téléphone n’est juste qu’à quelques mètres près : cinq ou six décimales suffisent largement.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Quel format utilise Google Maps ?</summary>
+                        <p>Les degrés décimaux, latitude en premier, par exemple 44.4353, 26.098. Il accepte aussi les degrés, minutes et secondes saisis dans le champ de recherche.</p>
+                    </details>
+                </div>
+            </section>

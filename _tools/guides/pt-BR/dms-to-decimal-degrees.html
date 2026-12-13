@@ -1,0 +1,83 @@
+            <p class="guide-answer"><strong>Resposta rápida:</strong> graus decimais = graus + minutos / 60 + segundos / 3600. Deixe o resultado negativo para latitudes sul e longitudes oeste. Exemplo: 44° 26′ 07,08″ N é 44 + 26/60 + 7,08/3600 = 44,4353. Para voltar, a parte inteira são os graus, a parte decimal vezes 60 dá os minutos, e o que sobra vezes 60 dá os segundos.</p>
+
+            <nav class="guide-toc" aria-label="Nesta página">
+                <ol>
+                    <li><a href="#formats">Três formas de escrever o mesmo ponto</a></li>
+                    <li><a href="#to-decimal">De graus, minutos e segundos para decimal</a></li>
+                    <li><a href="#to-dms">De graus decimais para graus, minutos e segundos</a></li>
+                    <li><a href="#signs">Norte, sul, leste, oeste</a></li>
+                    <li><a href="#iphone">No iPhone</a></li>
+                    <li><a href="#faq">Perguntas</a></li>
+                </ol>
+            </nav>
+
+            <section id="formats">
+                <h2>Três formas de escrever o mesmo ponto</h2>
+                <ul>
+                    <li><strong>DMS, graus, minutos e segundos:</strong> 44° 26′ 07,08″ N, 26° 05′ 52,80″ E</li>
+                    <li><strong>DM, graus e minutos decimais:</strong> 44° 26,118′ N, 26° 05,880′ E</li>
+                    <li><strong>DD, graus decimais:</strong> 44.4353, 26.098</li>
+                </ul>
+                <p>Um grau tem 60 minutos e um minuto tem 60 segundos, como uma hora no relógio. Os mapas na internet e a maioria dos arquivos GPS usam graus decimais; mapas mais antigos, a aviação e o app Bússola do iPhone usam graus, minutos e segundos.</p>
+            </section>
+
+            <section id="to-decimal">
+                <h2>De graus, minutos e segundos para decimal</h2>
+                <ol class="guide-steps" data-howto="Como converter graus, minutos e segundos para graus decimais">
+                    <li><h3>Divida os minutos por 60</h3><p>26 ÷ 60 = 0,433333</p></li>
+                    <li><h3>Divida os segundos por 3600</h3><p>7,08 ÷ 3600 = 0,001967</p></li>
+                    <li><h3>Some tudo aos graus</h3><p>44 + 0,433333 + 0,001967 = 44,4353</p></li>
+                    <li><h3>Defina o sinal</h3><p>Mantenha positivo para N e E (leste), deixe negativo para S e W (oeste).</p></li>
+                </ol>
+                <p class="guide-formula">DD = G + M/60 + S/3600<br>Excel: =A2+B2/60+C2/3600 (graus em A, minutos em B, segundos em C)</p>
+                <p>Em graus e minutos decimais não há segundos: DD = G + M/60. Assim, 26° 05,880′ é 26 + 5,88/60 = 26,098.</p>
+            </section>
+
+            <section id="to-dms">
+                <h2>De graus decimais para graus, minutos e segundos</h2>
+                <p class="guide-formula">26,098<br>graus = 26<br>0,098 × 60 = 5,88 → minutos = 5<br>0,88 × 60 = 52,8 → segundos = 52,8<br>= 26° 05′ 52,8″ E</p>
+                <p>Trabalhe com o número sem o sinal e depois coloque a letra de volta: uma longitude negativa como -73,9857 vira 73° 59′ 08,52″ W.</p>
+                <p>Guarde casas decimais suficientes. Em graus decimais, a quarta casa decimal equivale a cerca de 11 m no terreno e a sexta a cerca de 11 cm; em DMS, um segundo inteiro equivale a cerca de 31 m de latitude. Arredondar os segundos para números inteiros pode deslocar um ponto em dezenas de metros.</p>
+            </section>
+
+            <section id="signs">
+                <h2>Norte, sul, leste, oeste</h2>
+                <ul>
+                    <li>A latitude vai de -90 (polo sul) a 90 (polo norte). N é positivo, S é negativo.</li>
+                    <li>A longitude vai de -180 a 180. E (leste) é positivo, W (oeste) é negativo.</li>
+                    <li>Use a letra ou o sinal de menos, nunca os dois: "-45° S" é ambíguo.</li>
+                    <li>A latitude costuma vir primeiro. Alguns arquivos, como o GeoJSON, colocam a longitude primeiro, o que é uma causa comum de pontos que vão parar no mar.</li>
+                </ul>
+            </section>
+
+            <section id="iphone">
+                <h2>No iPhone</h2>
+                <p>O app Bússola mostra a sua posição em graus, minutos e segundos, e você pode convertê-la à mão com os passos acima. Para pontos que você digita ou cola, o TopoXY lê os três formatos na aba Converter: graus decimais, graus e minutos decimais, ou graus, minutos e segundos, com as letras N, S, E, W ou com sinal de menos, e com vírgula ou ponto decimal. Ele avisa quando precisou adivinhar, por exemplo quando os valores parecem trocados.</p>
+                <p>Depois de uma conversão, o resultado pode ser mostrado em DD, DM ou DMS com um toque. As conversões são um recurso pago no TopoXY; para pontos em Stereo 70 da Romênia, o <a href="/stereo-70-converter.html">conversor Stereo 70 online</a> gratuito mostra a latitude e a longitude em graus decimais e em DMS.</p>
+            </section>
+
+            <section id="faq">
+                <h2>Perguntas</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Como converter graus, minutos e segundos para decimal?</summary>
+                        <p>Some os graus, os minutos divididos por 60 e os segundos divididos por 3600. Deixe o resultado negativo para sul ou oeste. 44° 26′ 07,08″ N é 44,4353.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Como converter graus decimais para graus, minutos e segundos?</summary>
+                        <p>A parte inteira são os graus. Multiplique a parte decimal por 60: a parte inteira do resultado são os minutos. Multiplique o que sobra por 60 de novo para ter os segundos.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>O que significa uma coordenada negativa?</summary>
+                        <p>Uma latitude negativa fica ao sul do equador, uma longitude negativa fica a oeste de Greenwich. Em DMS, a mesma coisa é escrita com S ou W no lugar do sinal de menos.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Quantas casas decimais as coordenadas GPS precisam ter?</summary>
+                        <p>Cinco casas decimais equivalem a cerca de 1 m, seis a cerca de 11 cm. O GPS do celular só tem precisão de poucos metros, então cinco ou seis casas decimais bastam.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Qual formato o Google Maps usa?</summary>
+                        <p>Graus decimais, com a latitude primeiro, por exemplo 44.4353, 26.098. Ele também aceita graus, minutos e segundos digitados na caixa de busca.</p>
+                    </details>
+                </div>
+            </section>

@@ -27,7 +27,9 @@
         // An explicit ?lang= or a choice the visitor made earlier, never the
         // browser language (that would send Googlebot away from /ro/).
         const want = (q === 'ro' || q === 'en') ? q : stored;
-        if (want && want !== fixed) {
+        // Only the EN/RO pair follows the stored choice: a guide in a third
+        // language (de, fr, ...) is a page the visitor picked on purpose.
+        if (want && want !== fixed && (fixed === 'en' || fixed === 'ro')) {
             const url = altUrl(want);
             if (url) { location.replace(url); return true; }
         }

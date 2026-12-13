@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang-fixed="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-itunes-app" content="app-id=6758582908">
+    <title>Degrés minutes secondes en décimal : la formule</title>
+    <meta name="description" content="Convertir des degrés minutes secondes en décimal et inversement : la formule, la version Excel, un exemple détaillé et les règles du signe moins.">
+    <meta name="author" content="Visto Apps">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://topoxyapp.com/fr/guides/degres-minutes-secondes-en-decimal/">
+    <link rel="alternate" hreflang="en" href="https://topoxyapp.com/guides/dms-to-decimal-degrees/">
+    <link rel="alternate" hreflang="ro" href="https://topoxyapp.com/ro/ghiduri/grade-minute-secunde-in-zecimale/">
+    <link rel="alternate" hreflang="de" href="https://topoxyapp.com/de/guides/grad-minuten-sekunden-in-dezimalgrad/">
+    <link rel="alternate" hreflang="fr" href="https://topoxyapp.com/fr/guides/degres-minutes-secondes-en-decimal/">
+    <link rel="alternate" hreflang="es" href="https://topoxyapp.com/es/guides/grados-minutos-segundos-a-decimales/">
+    <link rel="alternate" hreflang="it" href="https://topoxyapp.com/it/guides/gradi-primi-secondi-in-decimali/">
+    <link rel="alternate" hreflang="pt-BR" href="https://topoxyapp.com/pt-br/guides/graus-minutos-segundos-para-decimal/">
+    <link rel="alternate" hreflang="ja" href="https://topoxyapp.com/ja/guides/dofunbyo-10shinsu/">
+    <link rel="alternate" hreflang="x-default" href="https://topoxyapp.com/guides/dms-to-decimal-degrees/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TopoXY">
+    <meta property="og:title" content="Degrés minutes secondes en décimal : la formule">
+    <meta property="og:description" content="Convertir des degrés minutes secondes en décimal et inversement : la formule, la version Excel, un exemple détaillé et les règles du signe moins.">
+    <meta property="og:url" content="https://topoxyapp.com/fr/guides/degres-minutes-secondes-en-decimal/">
+    <meta property="og:image" content="https://topoxyapp.com/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="L’app TopoXY sur un iPhone.">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:locale:alternate" content="en_GB">
+    <meta property="og:locale:alternate" content="ro_RO">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="it_IT">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Degrés minutes secondes en décimal : la formule">
+    <meta name="twitter:description" content="Convertir des degrés minutes secondes en décimal et inversement : la formule, la version Excel, un exemple détaillé et les règles du signe moins.">
+    <meta name="twitter:image" content="https://topoxyapp.com/og-image.jpg">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta name="theme-color" content="#0d3e3e">
+    <link rel="preload" href="/assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/styles.css?v=20261213h">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://topoxyapp.com/fr/guides/degres-minutes-secondes-en-decimal/#article", "headline": "Comment convertir des degrés minutes secondes en décimal", "description": "Convertir des degrés minutes secondes en décimal et inversement : la formule, la version Excel, un exemple détaillé et les règles du signe moins.", "inLanguage": "fr", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "mainEntityOfPage": "https://topoxyapp.com/fr/guides/degres-minutes-secondes-en-decimal/", "image": "https://topoxyapp.com/og-image.jpg", "author": {"@id": "https://vistoapps.com/#org"}, "publisher": {"@id": "https://vistoapps.com/#org"}, "about": {"@type": "MobileApplication", "name": "TopoXY", "operatingSystem": "iOS", "applicationCategory": "UtilitiesApplication", "installUrl": "https://apps.apple.com/app/id6758582908", "url": "https://topoxyapp.com/"}}, {"@type": "HowTo", "@id": "https://topoxyapp.com/fr/guides/degres-minutes-secondes-en-decimal/#howto", "name": "Comment convertir des degrés minutes secondes en décimal", "inLanguage": "fr", "step": [{"@type": "HowToStep", "position": 1, "name": "Divisez les minutes par 60", "text": "26 ÷ 60 = 0,433333"}, {"@type": "HowToStep", "position": 2, "name": "Divisez les secondes par 3600", "text": "7,08 ÷ 3600 = 0,001967"}, {"@type": "HowToStep", "position": 3, "name": "Ajoutez-les aux degrés", "text": "44 + 0,433333 + 0,001967 = 44,4353"}, {"@type": "HowToStep", "position": 4, "name": "Mettez le signe", "text": "Gardez une valeur positive pour N et E, rendez-la négative pour S et W."}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Comment convertir des degrés minutes secondes en décimal ?", "acceptedAnswer": {"@type": "Answer", "text": "Additionnez les degrés, les minutes divisées par 60 et les secondes divisées par 3600. Rendez le résultat négatif pour le sud ou l’ouest. 44° 26′ 07,08″ N donne 44,4353."}}, {"@type": "Question", "name": "Comment convertir des degrés décimaux en degrés minutes secondes ?", "acceptedAnswer": {"@type": "Answer", "text": "La partie entière donne les degrés. Multipliez la partie décimale par 60 : la partie entière donne les minutes. Multipliez encore le reste par 60 pour obtenir les secondes."}}, {"@type": "Question", "name": "Que signifie une coordonnée négative ?", "acceptedAnswer": {"@type": "Answer", "text": "Une latitude négative est au sud de l’équateur, une longitude négative à l’ouest de Greenwich. En DMS, on écrit la même chose avec S ou W au lieu du signe moins."}}, {"@type": "Question", "name": "Combien de décimales faut-il pour des coordonnées GPS ?", "acceptedAnswer": {"@type": "Answer", "text": "Cinq décimales représentent environ 1 m, six environ 11 cm. Le GPS d’un téléphone n’est juste qu’à quelques mètres près : cinq ou six décimales suffisent largement."}}, {"@type": "Question", "name": "Quel format utilise Google Maps ?", "acceptedAnswer": {"@type": "Answer", "text": "Les degrés décimaux, latitude en premier, par exemple 44.4353, 26.098. Il accepte aussi les degrés, minutes et secondes saisis dans le champ de recherche."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "TopoXY", "item": "https://topoxyapp.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://topoxyapp.com/fr/guides/"}, {"@type": "ListItem", "position": 3, "name": "Comment convertir des degrés minutes secondes en décimal", "item": "https://topoxyapp.com/fr/guides/degres-minutes-secondes-en-decimal/"}]}, {"@type": "Organization", "@id": "https://vistoapps.com/#org", "name": "Visto Apps", "url": "https://vistoapps.com"}]}</script>
+</head>
+<body>
+    <div class="animated-bg" aria-hidden="true">
+    </div>
+
+    <a href="#main" class="skip-link">Aller au contenu principal</a>
+
+    <header>
+        <div class="container">
+            <a href="/" class="logo"><img src="/img/icon.webp" alt="" width="38" height="38">TopoXY</a>
+            <button class="mobile-menu-btn" aria-label="Ouvrir ou fermer le menu" aria-expanded="false">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <nav aria-label="Principal">
+            <ul class="nav-links">
+                <li><a href="/#features">Fonctions</a></li>
+                <li><a href="/stereo-70-converter.html">Convertisseur</a></li>
+                <li><a href="/fr/guides/" data-guides>Guides</a></li>
+                <li><a href="/#countries">Pays</a></li>
+                <li><a href="/#faq">FAQ</a></li>
+                <li><a href="/about.html">À propos</a></li>
+                <li><a href="/privacy.html">Confidentialité</a></li>
+                <li><a href="/terms.html">Conditions</a></li>
+                <li><a href="/support.html">Assistance</a></li>
+            </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <article class="legal-page guide">
+            <nav class="crumbs" aria-label="Fil d’Ariane"><ol><li><a href="/">TopoXY</a></li><li><a href="/fr/guides/">Guides</a></li><li aria-current="page">Comment convertir des degrés minutes secondes en décimal</li></ol></nav>
+            <h1>Comment convertir des degrés minutes secondes en décimal</h1>
+            <p class="last-updated">Mis à jour le <time datetime="2026-12-13">13 décembre 2026</time></p>
+            <nav class="guide-langs" aria-label="Langues"><span>Aussi en</span><ul><li><a href="/guides/dms-to-decimal-degrees/" hreflang="en" lang="en">English</a></li><li><a href="/ro/ghiduri/grade-minute-secunde-in-zecimale/" hreflang="ro" lang="ro">Română</a></li><li><a href="/de/guides/grad-minuten-sekunden-in-dezimalgrad/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/es/guides/grados-minutos-segundos-a-decimales/" hreflang="es" lang="es">Español</a></li><li><a href="/it/guides/gradi-primi-secondi-in-decimali/" hreflang="it" lang="it">Italiano</a></li><li><a href="/pt-br/guides/graus-minutos-segundos-para-decimal/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/ja/guides/dofunbyo-10shinsu/" hreflang="ja" lang="ja">日本語</a></li></ul></nav>
+<p class="guide-answer"><strong>En bref :</strong> degrés décimaux = degrés + minutes / 60 + secondes / 3600. Rendez le résultat négatif pour les latitudes sud et les longitudes ouest. Exemple : 44° 26′ 07,08″ N donne 44 + 26/60 + 7,08/3600 = 44,4353. Pour convertir dans l’autre sens, la partie entière donne les degrés, la partie décimale multipliée par 60 donne les minutes, et le reste multiplié par 60 donne les secondes.</p>
+
+            <nav class="guide-toc" aria-label="Sur cette page">
+                <ol>
+                    <li><a href="#formats">Trois façons d’écrire le même point</a></li>
+                    <li><a href="#to-decimal">Des DMS aux degrés décimaux</a></li>
+                    <li><a href="#to-dms">Des degrés décimaux aux DMS</a></li>
+                    <li><a href="#signs">Nord, sud, est, ouest</a></li>
+                    <li><a href="#iphone">Sur iPhone</a></li>
+                    <li><a href="#faq">Questions</a></li>
+                </ol>
+            </nav>
+
+            <section id="formats">
+                <h2>Trois façons d’écrire le même point</h2>
+                <ul>
+                    <li><strong>DMS, degrés minutes secondes :</strong> 44° 26′ 07,08″ N, 26° 05′ 52,80″ E</li>
+                    <li><strong>DM, degrés et minutes décimales :</strong> 44° 26,118′ N, 26° 05,880′ E</li>
+                    <li><strong>DD, degrés décimaux :</strong> 44,4353 ; 26,098</li>
+                </ul>
+                <p>Un degré compte 60 minutes et une minute 60 secondes, comme une heure sur une horloge. Les cartes en ligne et la plupart des fichiers GPS utilisent les degrés décimaux ; les cartes anciennes, l’aviation et l’app Boussole de l’iPhone utilisent les degrés, minutes et secondes.</p>
+            </section>
+
+            <section id="to-decimal">
+                <h2>Des DMS aux degrés décimaux</h2>
+                <ol class="guide-steps" data-howto="Comment convertir des degrés minutes secondes en décimal">
+                    <li><h3>Divisez les minutes par 60</h3><p>26 ÷ 60 = 0,433333</p></li>
+                    <li><h3>Divisez les secondes par 3600</h3><p>7,08 ÷ 3600 = 0,001967</p></li>
+                    <li><h3>Ajoutez-les aux degrés</h3><p>44 + 0,433333 + 0,001967 = 44,4353</p></li>
+                    <li><h3>Mettez le signe</h3><p>Gardez une valeur positive pour N et E, rendez-la négative pour S et W.</p></li>
+                </ol>
+                <p class="guide-formula">DD = D + M/60 + S/3600<br>Formule Excel : =A2+B2/60+C2/3600 (degrés en A, minutes en B, secondes en C)</p>
+                <p>Pour des degrés et minutes décimales, il n’y a pas de secondes : DD = D + M/60. Ainsi 26° 05,880′ donne 26 + 5,88/60 = 26,098.</p>
+            </section>
+
+            <section id="to-dms">
+                <h2>Des degrés décimaux aux DMS</h2>
+                <p class="guide-formula">26,098<br>degrés = 26<br>0,098 × 60 = 5,88 → minutes = 5<br>0,88 × 60 = 52,8 → secondes = 52,8<br>= 26° 05′ 52,8″ E</p>
+                <p>Travaillez sur le nombre sans son signe, puis remettez la lettre : une longitude négative comme -73,9857 devient 73° 59′ 08,52″ W.</p>
+                <p>Gardez assez de décimales. En degrés décimaux, la quatrième décimale représente environ 11 m sur le terrain et la sixième environ 11 cm ; en DMS, une seconde entière vaut environ 31 m de latitude. Arrondir les secondes à l’entier peut déplacer un point de plusieurs dizaines de mètres.</p>
+            </section>
+
+            <section id="signs">
+                <h2>Nord, sud, est, ouest</h2>
+                <ul>
+                    <li>La latitude va de -90 (pôle Sud) à 90 (pôle Nord). N est positif, S est négatif.</li>
+                    <li>La longitude va de -180 à 180. E est positif, W est négatif.</li>
+                    <li>Utilisez soit une lettre, soit un signe moins, jamais les deux : « -45° S » est ambigu.</li>
+                    <li>La latitude vient en général en premier. Certains fichiers, comme le GeoJSON, mettent la longitude d’abord, ce qui explique souvent des points qui atterrissent en pleine mer.</li>
+                </ul>
+            </section>
+
+            <section id="iphone">
+                <h2>Sur iPhone</h2>
+                <p>L’app Boussole affiche votre propre position en degrés, minutes et secondes, et vous pouvez la convertir à la main avec les étapes ci-dessus. Pour les points que vous saisissez ou collez, TopoXY lit les trois formats dans l’onglet Convertir : degrés décimaux, degrés et minutes décimales, ou degrés, minutes et secondes, avec les lettres N, S, E, W ou un signe moins, et avec une virgule ou un point décimal. Il vous prévient quand il a dû deviner, par exemple quand les valeurs semblent inversées.</p>
+                <p>Après une conversion, un seul toucher affiche le résultat en DD, DM ou DMS. Les conversions sont une fonction payante de TopoXY ; pour les points en Stereo 70 roumain, le <a href="/stereo-70-converter.html">convertisseur Stereo 70 en ligne</a> gratuit affiche la latitude et la longitude en degrés décimaux et en DMS.</p>
+            </section>
+
+            <section id="faq">
+                <h2>Questions</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Comment convertir des degrés minutes secondes en décimal ?</summary>
+                        <p>Additionnez les degrés, les minutes divisées par 60 et les secondes divisées par 3600. Rendez le résultat négatif pour le sud ou l’ouest. 44° 26′ 07,08″ N donne 44,4353.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Comment convertir des degrés décimaux en degrés minutes secondes ?</summary>
+                        <p>La partie entière donne les degrés. Multipliez la partie décimale par 60 : la partie entière donne les minutes. Multipliez encore le reste par 60 pour obtenir les secondes.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Que signifie une coordonnée négative ?</summary>
+                        <p>Une latitude négative est au sud de l’équateur, une longitude négative à l’ouest de Greenwich. En DMS, on écrit la même chose avec S ou W au lieu du signe moins.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Combien de décimales faut-il pour des coordonnées GPS ?</summary>
+                        <p>Cinq décimales représentent environ 1 m, six environ 11 cm. Le GPS d’un téléphone n’est juste qu’à quelques mètres près : cinq ou six décimales suffisent largement.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Quel format utilise Google Maps ?</summary>
+                        <p>Les degrés décimaux, latitude en premier, par exemple 44.4353, 26.098. Il accepte aussi les degrés, minutes et secondes saisis dans le champ de recherche.</p>
+                    </details>
+                </div>
+            </section>
+
+            <section class="guide-cta" aria-labelledby="cta-title">
+                <h2 id="cta-title">Vos coordonnées sur le terrain, <em>sur votre iPhone.</em></h2>
+                <p>TopoXY convertit et mesure des coordonnées sur votre iPhone, sans compte. Téléchargement gratuit.</p>
+                <a class="btn-glow" href="https://apps.apple.com/app/apple-store/id6758582908?pt=127986706&amp;ct=g-dms-fr&amp;mt=8" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5C17.88 20.74 17 21.95 15.66 21.97C14.32 22 13.89 21.18 12.37 21.18C10.84 21.18 10.37 21.95 9.1 22C7.79 22.05 6.8 20.68 5.96 19.47C4.25 17 2.94 12.45 4.7 9.39C5.57 7.87 7.13 6.91 8.82 6.88C10.1 6.86 11.32 7.75 12.11 7.75C12.89 7.75 14.37 6.68 15.92 6.84C16.57 6.87 18.39 7.1 19.56 8.82C19.47 8.88 17.39 10.1 17.41 12.63C17.44 15.65 20.06 16.66 20.09 16.67C20.06 16.74 19.67 18.11 18.71 19.5ZM13 3.5C13.73 2.67 14.94 2.04 15.94 2C16.07 3.17 15.6 4.35 14.9 5.19C14.21 6.04 13.07 6.7 11.95 6.61C11.8 5.46 12.36 4.26 13 3.5Z"/></svg><span>Télécharger dans l&#x27;App Store</span></a>
+            </section>
+            <section class="guide-related" aria-labelledby="more-title">
+                <h2 id="more-title">Autres guides</h2>
+            <div class="guide-cards">
+                <a class="guide-card" href="/fr/guides/coordonnees-gps-iphone/"><h3>Comment trouver les coordonnées GPS sur iPhone</h3><p>Boussole et Plans affichent gratuitement votre latitude et votre longitude : voici où, et jusqu’où leur faire confiance.</p><span class="guide-more" aria-hidden="true">Lire le guide</span></a>
+                <a class="guide-card" href="/fr/guides/altitude-iphone/"><h3>Comment voir l’altitude sur iPhone</h3><p>Votre altitude dans l’app Boussole, celle de n’importe quel lieu sur une carte, et la précision de chacune.</p><span class="guide-more" aria-hidden="true">Lire le guide</span></a>
+                <a class="guide-card" href="/fr/guides/convertir-coordonnees-gps-utm/"><h3>Comment convertir des coordonnées GPS en UTM</h3><p>Trouver le fuseau UTM, lire l’Est et le Nord, et faire la conversion dans l’autre sens.</p><span class="guide-more" aria-hidden="true">Lire le guide</span></a>
+            </div>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TopoXY</h3>
+                    <p>Conversion de coordonnées pour les systèmes nationaux et l’UTM.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Produit</h4>
+                    <ul>
+                        <li><a href="/#features">Fonctions</a></li>
+                        <li><a href="/stereo-70-converter.html">Convertisseur Stereo 70</a></li>
+                        <li><a href="/fr/guides/" data-guides>Guides</a></li>
+                        <li><a href="/#faq">FAQ</a></li>
+                        <li><a href="/about.html">À propos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Informations légales</h4>
+                    <ul>
+                        <li><a href="/privacy.html">Politique de confidentialité</a></li>
+                        <li><a href="/terms.html">Conditions d’utilisation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Assistance</h4>
+                    <ul>
+                        <li><a href="/support.html">Centre d’aide</a></li>
+                        <li><a href="mailto:iosallapps@gmail.com">iosallapps@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Visto Apps, la marque de Darius Cirjan. Tous droits réservés.</p>
+                <p>Créé par <a href="https://vistoapps.com">Visto Apps</a>. <a href="https://vistoapps.com/apps.html">Autres apps</a></p>
+            </div>
+        </div>
+    </footer>
+    <script src="/animations.js?v=20261213h" defer></script>
+</body>
+</html>

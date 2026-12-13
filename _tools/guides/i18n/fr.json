@@ -1,0 +1,77 @@
+{
+  "ui": {
+    "skip": "Aller au contenu principal",
+    "updated": "Mis à jour le",
+    "date": "13 décembre 2026",
+    "cta_h2": "Vos coordonnées sur le terrain, <em>sur votre iPhone.</em>",
+    "cta_lede": "TopoXY convertit et mesure des coordonnées sur votre iPhone, sans compte. Téléchargement gratuit.",
+    "download": "Télécharger dans l'App Store",
+    "more_guides": "Autres guides",
+    "read_guide": "Lire le guide",
+    "crumb_guides": "Guides",
+    "crumb_aria": "Fil d’Ariane",
+    "langs_label": "Aussi en",
+    "langs_aria": "Langues",
+    "nav": "Guides",
+    "og_alt": "L’app TopoXY sur un iPhone."
+  },
+  "chrome": {
+    "Features": "Fonctions",
+    "Converter": "Convertisseur",
+    "Guides": "Guides",
+    "Countries": "Pays",
+    "FAQ": "FAQ",
+    "About": "À propos",
+    "Privacy": "Confidentialité",
+    "Terms": "Conditions",
+    "Support": "Assistance",
+    "Toggle menu": "Ouvrir ou fermer le menu",
+    "Main": "Principal",
+    "Product": "Produit",
+    "Stereo 70 converter": "Convertisseur Stereo 70",
+    "Legal": "Informations légales",
+    "Privacy Policy": "Politique de confidentialité",
+    "Terms of Service": "Conditions d’utilisation",
+    "Help Center": "Centre d’aide",
+    "Made by": "Créé par",
+    "More apps": "Autres apps",
+    "© 2026 Visto Apps, the brand of Darius Cirjan. All rights reserved.": "© 2026 Visto Apps, la marque de Darius Cirjan. Tous droits réservés.",
+    "Coordinate conversion for six EU national grids.": "Conversion de coordonnées pour les systèmes nationaux et l’UTM."
+  },
+  "index": {
+    "title": "Guides TopoXY : coordonnées GPS, altitude, UTM",
+    "desc": "Guides pas à pas : coordonnées GPS sur iPhone, altitude, conversion des coordonnées GPS en UTM et degrés minutes secondes en décimal.",
+    "h1": "Guides des coordonnées et du terrain",
+    "lede": "Des réponses simples, pas à pas, aux questions les plus recherchées sur les coordonnées GPS, l’altitude, l’UTM et les degrés. Chaque guide part de ce que votre iPhone ou un outil gratuit sait déjà faire, puis montre comment TopoXY le fait sur le terrain."
+  },
+  "guides": {
+    "gps-coordinates-iphone": {
+      "slug": "coordonnees-gps-iphone",
+      "title": "Coordonnées GPS sur iPhone : où les trouver",
+      "desc": "Trouvez vos coordonnées GPS sur iPhone avec Boussole et Plans, obtenez celles de n’importe quel point GPS, copiez-les et vérifiez leur précision.",
+      "h1": "Comment trouver les coordonnées GPS sur iPhone",
+      "card": "Boussole et Plans affichent gratuitement votre latitude et votre longitude : voici où, et jusqu’où leur faire confiance."
+    },
+    "elevation-iphone": {
+      "slug": "altitude-iphone",
+      "title": "Altitude sur iPhone : où la voir, gratuitement",
+      "desc": "Voyez votre altitude sur iPhone dans l’app Boussole, lisez celle de n’importe quel point d’une carte, et sachez pourquoi la hauteur GPS est moins fiable.",
+      "h1": "Comment voir l’altitude sur iPhone",
+      "card": "Votre altitude dans l’app Boussole, celle de n’importe quel lieu sur une carte, et la précision de chacune."
+    },
+    "lat-long-to-utm": {
+      "slug": "convertir-coordonnees-gps-utm",
+      "title": "Convertir des coordonnées GPS en UTM (et inversement)",
+      "desc": "Convertir des coordonnées GPS en UTM : trouvez le fuseau, lisez les coordonnées UTM (Est et Nord), suivez un exemple et revenez en latitude et longitude.",
+      "h1": "Comment convertir des coordonnées GPS en UTM",
+      "card": "Trouver le fuseau UTM, lire l’Est et le Nord, et faire la conversion dans l’autre sens."
+    },
+    "dms-to-decimal-degrees": {
+      "slug": "degres-minutes-secondes-en-decimal",
+      "title": "Degrés minutes secondes en décimal : la formule",
+      "desc": "Convertir des degrés minutes secondes en décimal et inversement : la formule, la version Excel, un exemple détaillé et les règles du signe moins.",
+      "h1": "Comment convertir des degrés minutes secondes en décimal",
+      "card": "La formule dans les deux sens, un exemple détaillé, et où placer le signe moins."
+    }
+  }
+}
