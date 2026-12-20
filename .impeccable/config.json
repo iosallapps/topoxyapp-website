@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "**/*.html"
+        ],
+        "createdAt": "2026-12-20T23:55:59.718Z",
+        "reason": "Claude: .step has 1px divider border-left with own 26px padding (first-child border 0); .table-wrap cells carry their own padding"
+      }
+    ]
+  }
+}
