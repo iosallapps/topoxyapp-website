@@ -27,7 +27,7 @@ SRC = ROOT / "_tools" / "guides"
 BASE = "https://topoxyapp.com"
 APP_ID = "6758582908"
 STORE = f"https://apps.apple.com/app/id{APP_ID}"
-CSS_V = "20261221a"
+CSS_V = "20261222b"
 JS_V = "20261221a"
 LASTMOD = "2026-12-13"
 ORG_ID = "https://vistoapps.com/#org"
@@ -377,8 +377,6 @@ def render(lang, title, desc, url, alts, graph, crumbs, article, og_type, curren
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <meta name="theme-color" content="#0d3e3e">
-    <link rel="preload" href="/assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/styles.css?v={CSS_V}">
     <script type="application/ld+json">{ld}</script>
 </head>
